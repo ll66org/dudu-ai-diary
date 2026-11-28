@@ -1,41 +1,5 @@
 [
   {
-    "title": "Show HN: I gave my AI Agents Production backed Memory",
-    "summary": "<p>Hi HN, I’m building Codela to help coding agents learn from what happens after their code ships.\nI realized that my AI agent writes a change, the tests pass, and it gets deployed. Then in production a problem happens, I fix it, but what it did wrong and why never reaches the agent, so futures session usually make the same mistake.<p>So I built Codela which checks every deploy against how my app actually behaves in production (via my monitoring tool signoz) , learns from the ones that broke it",
-    "url": "https://usecodela.com/",
-    "published": "Fri, 27 Nov 2026 19:58:45 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Show HN: A local-first AI memory for your video footage",
-    "summary": "<p>I'm Ilias, the creator behind Orcah Studio (a local-first knowledge system that will transcribe, perform speaker diarization, analyse frames, and create multi-modal embeddings) using open-weight models<p>Demo video: <a href=\"https://youtu.be/9uUZrayDEgs\" rel=\"nofollow\">https://youtu.be/9uUZrayDEgs</a><p>I built a Docker-first solution, fully open source here: <a href=\"https://github.com/IliasHad/orcah-studio\" rel=\"nofollow\">https://github.com/IliasHad/orcah-studio</a><p>Plus, a desktop app th",
-    "url": "https://news.ycombinator.com/item?id=50670468",
-    "published": "Fri, 27 Nov 2026 19:02:01 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "The design philosophy behind Vulcan Veil",
-    "summary": "<p>Article URL: <a href=\"https://vulcanveil.com/blog/design-philosophy\">https://vulcanveil.com/blog/design-philosophy</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50670133\">https://news.ycombinator.com/item?id=50670133</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://vulcanveil.com/blog/design-philosophy",
-    "published": "Fri, 27 Nov 2026 18:31:30 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Woomool",
-    "summary": "<p>\n            AI Canvas where thinking becomes tangible\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/woomool?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1332846?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/woomool",
-    "published": "2026-11-26T21:09:46-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
     "title": "Things you’re not supposed to say on LinkedIn",
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1200/0*_AVuKoviXlIIw3W-\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">What happens to how people write about work when readers can hire (or fire) them?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a018",
     "url": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
@@ -72,37 +36,46 @@
     "category": "design_communities"
   },
   {
-    "title": "If you want to grow beyond Senior Designer, you have to address this one thing",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/if-you-want-to-grow-beyond-senior-designer-you-have-to-address-this-one-thing-15f94ba5b1f7?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*koO1yFwihVgzX778M7pQ9g.jpeg\" width=\"6000\" /></a></p><p class=\"medium-feed-snippet\">Why stepping back from the work feels like losing your career, in design and beyond</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/if-you-wan",
-    "url": "https://uxdesign.cc/if-you-want-to-grow-beyond-senior-designer-you-have-to-address-this-one-thing-15f94ba5b1f7?source=rss----138adf9c44c---4",
-    "published": "Tue, 24 Nov 2026 22:13:57 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Designing for the AI agent customer",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/designing-ux-for-agentic-commerce-digital-marketing-for-personal-ai-agents-c8c99e1b0b37?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1536/1*qHouttBKSwaei8bKaWAbsw.png\" width=\"1536\" /></a></p><p class=\"medium-feed-snippet\">Personal AI assistants already compare and buy on your behalf. But the marketing tactics designed to persuade humans don&#x2019;t work on agents.</p><p class=",
-    "url": "https://uxdesign.cc/designing-ux-for-agentic-commerce-digital-marketing-for-personal-ai-agents-c8c99e1b0b37?source=rss----138adf9c44c---4",
-    "published": "Tue, 24 Nov 2026 22:11:59 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "The design process is changing. Are we asking the right questions?",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-design-process-is-changing-are-we-asking-the-right-questions-c3c376cb7cb8?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*RlYhBX9D3pqbucklubaGyQ.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">What happens when the design process itself becomes intelligent?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-design-process-is-changing-are-we-askin",
-    "url": "https://uxdesign.cc/the-design-process-is-changing-are-we-asking-the-right-questions-c3c376cb7cb8?source=rss----138adf9c44c---4",
-    "published": "Tue, 24 Nov 2026 22:11:13 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
     "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
     "summary": "<h4>Intuition was always treated as the second-best kind of knowing. Now AI is learning it from itself; we’re learning from AI, and nobody’s minding the loop. Welp.</h4><figure><img alt=\"Image showing scrabble letters “Intuition”\" src=\"https://cdn-images-1.medium.com/max/1024/0*smZ6ATMVtUz6qucK.jpeg\" /><figcaption>By Edz Norton (<a href=\"https://unsplash.com/@edznorton\">source</a>)</figcaption></figure><p>I have a feeling about AI.</p><p>I know that’s an odd way to open an essay about AI, but he",
     "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4",
     "published": "Thu, 26 Nov 2026 12:18:31 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "What working with AI is doing to us",
+    "summary": "<h4>Essays from designers in the middle of the AI storm.</h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1000/1*iIsgJsUR2tTr7pFlGME8JQ.png\" /></figure><p>Most conversations about AI in design are about how. How other teams are prototyping with it, how AI is making them more productive, what it’s doing to user research, and what’s happening to the much-chased “design process.” <a href=\"https://www.doc.cc/humankind/\"><strong>Humankind</strong></a> goes the other way, and looks at ",
+    "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+    "published": "Sat, 28 Nov 2026 11:48:55 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1000/1*dHHsYcvh0MxbGbGYTVo0dg.png\" width=\"1000\" /></a></p><p class=\"medium-feed-snippet\">My story of building human-led process in design.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-pr",
+    "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+    "published": "Sat, 28 Nov 2026 10:08:00 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "The day after a holiday Japan doesn’t have",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/670/0*shPlqLhWmecjelde.jpg\" width=\"670\" /></a></p><p class=\"medium-feed-snippet\">Japan has over 2,600 registered anniversaries and keeps importing more.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss--",
+    "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+    "published": "Sat, 28 Nov 2026 10:06:49 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "The end of the interface is the beginning of design",
+    "summary": "<h4><strong><em>AI already builds interfaces without a designer pushing a single pixel. Soon, users will not even see the interfaces we design: their agents will. Design can burn out like a meteor, or go back to what it was always meant to be: solving problems.</em></strong></h4><p>Design is changing. DesignOps is changing.<br />Our role as humans is changing. Our brains are being rewired.</p><p>Our ways of working are reinvented every day. Like modern-day <a href=\"https://www.ebsco.com/research",
+    "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+    "published": "Sat, 28 Nov 2026 10:05:49 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -114,6 +87,24 @@
     "published": "Fri, 27 Nov 2026 11:22:26 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Using Fallbacks for a Robust Front-End",
+    "summary": "<p>It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.</p>\n<hr />\n<p><small><a href=\"https://css-tricks.com/using-frontend-fallbacks/\" rel=\"nofollow\">Using Fallbacks for a Robust Front-End</a> originally handwritten and published with love on <a href=\"https://css-tricks.com\" rel=\"nofollow\">CSS-Tricks</a>. You should really <a href=\"https://css-tricks.com/newsletters/\">get the newsletter</a> as well.</p>",
+    "url": "https://css-tricks.com/using-frontend-fallbacks/",
+    "published": "Mon, 23 Nov 2026 14:21:44 +0000",
+    "source": "CSS-Tricks",
+    "source_weight": "low",
+    "category": "design_communities"
+  },
+  {
+    "title": "Dev Material Archive",
+    "summary": "<p class=\"wp-block-paragraph\">A new <a href=\"https://dev-archive.org\" rel=\"nofollow noopener\">resource resurrecting lost web-dev articles and posts</a>:</p>\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to </p>\n</blockquote>\n<p>&#8230;</p>\n<hr />\n<p><small><a href=",
+    "url": "https://css-tricks.com/dev-material-archive/",
+    "published": "Mon, 23 Nov 2026 14:18:50 +0000",
+    "source": "CSS-Tricks",
+    "source_weight": "low",
     "category": "design_communities"
   }
 ]

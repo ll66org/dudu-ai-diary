@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-27T20:13:21.152057Z",
-  "total_candidates": 13,
+  "fetched_at": "2026-11-28T19:04:56.833221Z",
+  "total_candidates": 12,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
@@ -35,7 +35,7 @@
       "total": 40
     },
     "UX Collective": {
-      "found": 9,
+      "found": 10,
       "total": 10
     },
     "Designer News": {
@@ -43,19 +43,19 @@
       "total": 0
     },
     "CSS-Tricks": {
-      "found": 0,
-      "total": 0
+      "found": 2,
+      "total": 15
     },
     "A List Apart": {
       "found": 0,
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 3,
-      "total": 20
+      "found": 0,
+      "total": 0
     },
     "Product Hunt": {
-      "found": 1,
+      "found": 0,
       "total": 50
     },
     "Designer News (AI Design)": {
@@ -64,24 +64,24 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 218,
-  "today_date": "2026-11-27",
+  "dudu_day": 219,
+  "today_date": "2026-11-28",
   "used_titles": [
-    "If AI works from anywhere, why are we commuting to watch it?",
     "Everyone knows sparkles mean AI. Use them to make design audits easier",
     "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
     "FigmaMCP",
     "The attack of the giant AI design slop monster: a survivor's guide",
     "Standard builds for existing Pro teams have moved to usage-based billing",
-    "What a rule-based checker found in 561 public projects, mostly AI-built"
+    "What a rule-based checker found in 561 public projects, mostly AI-built",
+    "Show HN: I gave my AI Agents Production backed Memory"
   ],
   "used_tools": [
-    "UX Collective",
     "UX Collective",
     "Smashing Magazine",
     "Product Hunt",
     "UX Collective",
     "Vercel Blog (v0)",
+    "Hacker News (设计向)",
     "Hacker News (设计向)"
   ],
   "briefing_total": 0,

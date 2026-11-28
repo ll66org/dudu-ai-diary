@@ -1,5 +1,5 @@
 {
-  "day_count": 218,
+  "day_count": 219,
   "history": [
     {
       "day": 20,
@@ -1336,6 +1336,13 @@
       "date": "2026-11-27",
       "topic": "Show HN: I gave my AI Agents Production backed Memory",
       "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 219,
+      "date": "2026-11-28",
+      "topic": "Future-proofing is dead and AI killed it",
+      "source": "UX Collective",
       "mode": "rss"
     }
   ],
