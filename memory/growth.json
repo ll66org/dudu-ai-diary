@@ -1,5 +1,5 @@
 {
-  "day_count": 219,
+  "day_count": 220,
   "history": [
     {
       "day": 20,
@@ -1343,6 +1343,13 @@
       "date": "2026-11-28",
       "topic": "Future-proofing is dead and AI killed it",
       "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 220,
+      "date": "2026-11-29",
+      "topic": "Yalqen Browser",
+      "source": "Product Hunt",
       "mode": "rss"
     }
   ],

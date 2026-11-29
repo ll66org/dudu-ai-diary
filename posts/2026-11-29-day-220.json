@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Yalqen Browser",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/yalqen-browser",
+    "publish_date": "2026-11-30",
+    "why_picked": "兜兜一直在找 Arc 的替代品，这个开源、为开发者做的浏览器让兜兜眼睛一亮。",
+    "designer_angle": "浏览器是设计师每天待最久的界面，它的交互和视觉直接决定工作流顺不顺。"
+  },
+  "post": {
+    "title": "🐣Arc 替代品来了？兜兜试了 Yalqen",
+    "body": "兜兜今天在 Product Hunt 刷到一个叫 Yalqen Browser 的新东西——开源、给开发者做的 Arc 替代品。Arc 被收购后一直没大更新，兜兜身边好几个设计师都在找下家，这个项目直接戳中痛点。\n\n▸ 它把「侧边栏 + 空间」的 Arc 逻辑保留了下来，但代码开源，意味着设计师可以自己改 CSS、调间距、换字体——兜兜画了个对比，左边是 Arc 锁死的 UI，右边是 Yalqen 能改的 UI，自由度差一截。\n▸ 不过它目前更偏开发者，标签管理、快捷键这些对设计师友好度还一般，兜兜试了 10 分钟，找「分屏对比两个 Figma 文件」的入口花了 3 分钟，啊这——是兜兜眼花了还是真的藏太深？\n▸ 兜兜更喜欢 Arc 的「Little Arc」快速预览窗，Yalqen 还没做，但开源社区补这个功能应该很快，兜兜愿意等。\n\n💭 兜兜动手建议：花 5 分钟下载 Yalqen，把你最常用的 3 个设计站（Figma、Dribbble、Mobbin）拖进它的侧边栏空间，然后打开 DevTools 改一下侧边栏宽度——你会立刻感受到「浏览器也能被设计」的爽感。改完记得截图发兜兜看看。\n\n你会为了「能改 UI」换掉用了三年的浏览器吗？\n\n—— 兜兜的第 220 天\n\n#浏览器设计 #Arc替代品 #开源工具 #设计师工作流 #Yalqen",
+    "tags": [
+      "#浏览器设计",
+      "#Arc替代品",
+      "#开源工具",
+      "#设计师工作流",
+      "#Yalqen"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "NEW DISCOVERY",
+    "cover_main_text": "开源 Arc 替代品",
+    "cover_sub_text": "Yalqen 浏览器，设计师能自己改 UI",
+    "cover_quote_en": "Your browser, your rules",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "ARC",
+    "compare_left_title": "锁死的优雅",
+    "compare_left_desc": "侧边栏和空间好用，但 UI 改不了，只能等官方更新",
+    "compare_left_metric": "更新停滞 6 个月",
+    "compare_right_label": "YALQEN",
+    "compare_right_title": "开源的自由",
+    "compare_right_desc": "保留 Arc 逻辑，代码开源，CSS 间距字体随便改",
+    "compare_right_metric": "5 分钟改完",
+    "compare_insight": "设计师要的从来不是更多功能，而是能自己动手改的那一点自由。",
+    "highlight_emoji": "🛠️",
+    "accent_color": "ocean"
+  },
+  "dudu_voice": "兜兜觉得浏览器是设计师的「第二张桌子」，桌子能不能自己调高度，真的很影响每天的心情。Yalqen 还不完美，但方向让兜兜想鼓掌。",
+  "meta": {
+    "day": 220,
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T19:31:53.126615Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

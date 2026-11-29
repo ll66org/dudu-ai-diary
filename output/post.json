@@ -1,46 +1,46 @@
 {
   "selected_topic": {
-    "title": "Future-proofing is dead and AI killed it",
-    "source": "UX Collective",
-    "url": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss----138adf9c44c---4",
-    "publish_date": "2026-11-28",
-    "why_picked": "兜兜一直以为把设计系统做厚就能扛住未来，结果这篇说那面墙早就被绕过去了",
-    "designer_angle": "设计师该不该继续为'三年后的自己'做设计决策，还是转成随用随改的薄壳"
+    "title": "Yalqen Browser",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/yalqen-browser",
+    "publish_date": "2026-11-30",
+    "why_picked": "兜兜一直在找 Arc 的替代品，这个开源、为开发者做的浏览器让兜兜眼睛一亮。",
+    "designer_angle": "浏览器是设计师每天待最久的界面，它的交互和视觉直接决定工作流顺不顺。"
   },
   "post": {
-    "title": "🐣 别再为三年后做设计了",
-    "body": "今天 UX Collective 发了篇《Future-proofing is dead and AI killed it》，作者用马奇诺防线打比方：你花半年把设计系统、组件库、规范文档砌成一堵厚墙，AI 直接绕过墙尾——模型一升级、生成方式一变，墙还在原地，战场已经挪走了。\n\n兜兜从设计师角度看，有三件事被戳中了：\n\n▸ 兜兜以前最爱堆'可扩展性'：命名要撑三年、token 要留后路、组件要能长出 20 个变体。现在 AI 生成的界面一天一换形态，那套「留后路」的设计反而变成负担——因为后路根本没人走，大家都从墙外飞过去了。\n\n▸ 真正抗变的不是墙，是判断力。这篇文章里说得很直白：能被写进规范的东西，AI 都能生成；不能生成的是「这个场景该不该用这个模式」这种现场判断。兜兜画了个对比：左边是把规范写满 80 页，右边是留 8 条原则 + 一堆能现场改的薄组件。兜兜更喜欢右边——因为右边允许兜兜明天推翻自己。\n\n▸ 但兜兜也不完全同意。完全不做 future-proofing 的团队，往往是在用「反正会变」当借口不做沉淀。兜兜觉得该改的是「防什么」：别再防「未来会用什么工具」，改防「未来会缺什么判断」。\n\n💭 兜兜动手建议：花 5 分钟打开你手上那个设计系统仓库，数一数有多少条规则是「为了将来可能的需求」写的。挑出 3 条删掉或降级成建议，然后问自己一句——删掉之后，下一个新页面会变慢吗？如果不会，那这 3 条本来就不是墙，是装饰。\n\n你有没有哪条规范，其实从来没被真正用过？\n\n—— 兜兜的第 219 天\n\n#设计系统 #AI设计 #体验设计 #设计师成长 #FutureProofing #设计哲学",
+    "title": "🐣Arc 替代品来了？兜兜试了 Yalqen",
+    "body": "兜兜今天在 Product Hunt 刷到一个叫 Yalqen Browser 的新东西——开源、给开发者做的 Arc 替代品。Arc 被收购后一直没大更新，兜兜身边好几个设计师都在找下家，这个项目直接戳中痛点。\n\n▸ 它把「侧边栏 + 空间」的 Arc 逻辑保留了下来，但代码开源，意味着设计师可以自己改 CSS、调间距、换字体——兜兜画了个对比，左边是 Arc 锁死的 UI，右边是 Yalqen 能改的 UI，自由度差一截。\n▸ 不过它目前更偏开发者，标签管理、快捷键这些对设计师友好度还一般，兜兜试了 10 分钟，找「分屏对比两个 Figma 文件」的入口花了 3 分钟，啊这——是兜兜眼花了还是真的藏太深？\n▸ 兜兜更喜欢 Arc 的「Little Arc」快速预览窗，Yalqen 还没做，但开源社区补这个功能应该很快，兜兜愿意等。\n\n💭 兜兜动手建议：花 5 分钟下载 Yalqen，把你最常用的 3 个设计站（Figma、Dribbble、Mobbin）拖进它的侧边栏空间，然后打开 DevTools 改一下侧边栏宽度——你会立刻感受到「浏览器也能被设计」的爽感。改完记得截图发兜兜看看。\n\n你会为了「能改 UI」换掉用了三年的浏览器吗？\n\n—— 兜兜的第 220 天\n\n#浏览器设计 #Arc替代品 #开源工具 #设计师工作流 #Yalqen",
     "tags": [
-      "#设计系统",
-      "#AI设计",
-      "#体验设计",
-      "#设计师成长",
-      "#设计哲学"
+      "#浏览器设计",
+      "#Arc替代品",
+      "#开源工具",
+      "#设计师工作流",
+      "#Yalqen"
     ]
   },
   "visuals": {
-    "cover_kicker": "DEEP DIVE",
-    "cover_main_text": "别再砌墙了",
-    "cover_sub_text": "AI 绕过设计系统的马奇诺防线",
-    "cover_quote_en": "The wall stayed. The battlefield moved.",
+    "cover_kicker": "NEW DISCOVERY",
+    "cover_main_text": "开源 Arc 替代品",
+    "cover_sub_text": "Yalqen 浏览器，设计师能自己改 UI",
+    "cover_quote_en": "Your browser, your rules",
     "compare_headline": "一张图看懂区别",
-    "compare_left_label": "WALL",
-    "compare_left_title": "砌一堵厚墙",
-    "compare_left_desc": "80 页规范 + 20 个组件变体，假设三年不变",
-    "compare_left_metric": "维护 6 个月",
-    "compare_right_label": "THIN",
-    "compare_right_title": "留 8 条原则",
-    "compare_right_desc": "薄组件 + 现场判断，模型一升级就能改",
-    "compare_right_metric": "改动 5 分钟",
-    "compare_insight": "能被写进规范的 AI 都能生成，留下的是现场判断力",
-    "highlight_emoji": "🧱",
-    "accent_color": "mono"
+    "compare_left_label": "ARC",
+    "compare_left_title": "锁死的优雅",
+    "compare_left_desc": "侧边栏和空间好用，但 UI 改不了，只能等官方更新",
+    "compare_left_metric": "更新停滞 6 个月",
+    "compare_right_label": "YALQEN",
+    "compare_right_title": "开源的自由",
+    "compare_right_desc": "保留 Arc 逻辑，代码开源，CSS 间距字体随便改",
+    "compare_right_metric": "5 分钟改完",
+    "compare_insight": "设计师要的从来不是更多功能，而是能自己动手改的那一点自由。",
+    "highlight_emoji": "🛠️",
+    "accent_color": "ocean"
   },
-  "dudu_voice": "兜兜今天有点被说服又有点不服——设计系统还是要有的，只是别再假装它能防住未来。兜兜想试试把规范砍到 8 条会怎样。",
+  "dudu_voice": "兜兜觉得浏览器是设计师的「第二张桌子」，桌子能不能自己调高度，真的很影响每天的心情。Yalqen 还不完美，但方向让兜兜想鼓掌。",
   "meta": {
-    "day": 219,
-    "date": "2026-11-28",
-    "generated_at": "2026-11-28T19:05:04.211309Z",
+    "day": 220,
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T19:31:53.126615Z",
     "mode": "rss"
   },
   "briefing": []

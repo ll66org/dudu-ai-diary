@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T19:04:56.833221Z",
+  "fetched_at": "2026-11-29T19:31:46.827352Z",
   "total_candidates": 12,
   "source_stats": {
     "Figma Blog": {
@@ -55,7 +55,7 @@
       "total": 0
     },
     "Product Hunt": {
-      "found": 0,
+      "found": 1,
       "total": 50
     },
     "Designer News (AI Design)": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 219,
-  "today_date": "2026-11-28",
+  "dudu_day": 220,
+  "today_date": "2026-11-29",
   "used_titles": [
-    "Everyone knows sparkles mean AI. Use them to make design audits easier",
     "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
     "FigmaMCP",
     "The attack of the giant AI design slop monster: a survivor's guide",
     "Standard builds for existing Pro teams have moved to usage-based billing",
     "What a rule-based checker found in 561 public projects, mostly AI-built",
-    "Show HN: I gave my AI Agents Production backed Memory"
+    "Show HN: I gave my AI Agents Production backed Memory",
+    "Future-proofing is dead and AI killed it"
   ],
   "used_tools": [
-    "UX Collective",
     "Smashing Magazine",
     "Product Hunt",
     "UX Collective",
     "Vercel Blog (v0)",
     "Hacker News (设计向)",
-    "Hacker News (设计向)"
+    "Hacker News (设计向)",
+    "UX Collective"
   ],
   "briefing_total": 0,
   "briefing_design": 0,
