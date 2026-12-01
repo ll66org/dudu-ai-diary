@@ -1,36 +1,36 @@
 [
   {
-    "title": "Yalqen Browser",
-    "summary": "<p>\n            An open-source Arc alternative built for developers\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/yalqen-browser?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1334942?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/yalqen-browser",
-    "published": "2026-11-28T11:46:05-08:00",
+    "title": "Parallel AI for Google Ads",
+    "summary": "<p>\n            Stop burning ad spend. Audit, build & run campaigns safely\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/parallel-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1336340?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/parallel-4",
+    "published": "2026-11-29T18:55:07-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
+  },
+  {
+    "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+    "summary": "<p>The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets.</p><h3>Investigate traffic </h3><p>From a project directory linked with <code>vercel link</code>, run:</p><div></div><p>Each command supports <code>--json</code> for structured output.</p><div></div><h3>Configure managed rulesets </h3><p><code>vercel firewall managed-rulesets</code> lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or",
+    "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "Stream a Vercel Sandbox desktop to your browser",
+    "summary": "<p>You can now stream the desktop of a Vercel Sandbox to your browser with <a href=\"https://github.com/vercel-labs/screen-relay\">screen-relay</a>, an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI.</p><div></div><p>To try it from your terminal, install and sign in to <a href=\"https://vercel.com/docs/sandbox/",
+    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
   },
   {
     "title": "Things you’re not supposed to say on LinkedIn",
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1200/0*_AVuKoviXlIIw3W-\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">What happens to how people write about work when readers can hire (or fire) them?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a018",
     "url": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
     "published": "Wed, 25 Nov 2026 22:34:52 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Futures thinking as an everyday design practice",
-    "summary": "<h4>Revisiting Three Horizons and exploring how we organize for what’s next</h4><figure><img alt=\"Minimalist black-and-white abstract landscape with geometric architectural forms and human figures moving through layered horizon lines\" src=\"https://cdn-images-1.medium.com/max/1024/1*iFnTPmilWyRlempO2F6pHg.png\" /><figcaption>Illustration created with Gemini</figcaption></figure><p>Throughout my career, I’ve used design practices to help organizations navigate change and deliver new capabilities an",
-    "url": "https://uxdesign.cc/futures-thinking-as-an-everyday-design-practice-465146ee6db8?source=rss----138adf9c44c---4",
-    "published": "Tue, 24 Nov 2026 22:16:19 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Four hidden dimensions of effective teams",
-    "summary": "<h4><em>Company success isn’t about following a magic formula or hacking the corporate game; it’s about using the context and information around us with purpose.</em></h4><figure><img alt=\"tool built by kikyhey.com\" src=\"https://cdn-images-1.medium.com/max/1024/1*jqMb68bYFQP35rg_Ssomcg.jpeg\" /><figcaption>Building this simple new tool helped me validate a long-standing personal belief: stop accepting that designers only generate value through “cosmetics.”</figcaption></figure><p>This year, I had",
-    "url": "https://uxdesign.cc/four-hidden-dimensions-of-effective-teams-be268c61cf44?source=rss----138adf9c44c---4",
-    "published": "Tue, 24 Nov 2026 22:15:00 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -81,30 +81,39 @@
     "category": "design_communities"
   },
   {
+    "title": "We’ve designed away the disagreement",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*P1ti1iQluD3wij0m5bTp-Q.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">What happens when algorithms and AI assistants stop challenging the way we think?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source",
+    "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+    "published": "Mon, 30 Nov 2026 22:28:09 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "What AI is doing to us, How to write skills, Are we building better things",
+    "summary": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?postPublishedType=repub\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*YdxYgb09OqmTYShG.png\" /></a></figure><p>This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publ",
+    "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+    "published": "Mon, 30 Nov 2026 13:57:47 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Shut up and drive",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*WwA7dr62mBODuJsV.jpg\" width=\"2600\" /></a></p><p class=\"medium-feed-snippet\">Our obsession with conversational AI in cars might be making driving less safe; here&#x2019;s why.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4\">",
+    "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+    "published": "Mon, 30 Nov 2026 11:06:53 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
     "title": "How I use AI as a solo designer",
     "summary": "<h4>Things that work well, and things that kind of failed.</h4><p>I’ve been part of a growing 30+ strong design team for 6 years — a great team with a wide skill set, within a large organization. When AI became popular, Figma Make was the natural thing to try, as it lived within Figma, with a few specks of usage in Gemini and assisted user interviews (Maze), resulting in tiny glimpses of impact. Things changed quite a lot in January, as I’ve decided to take on a new challenge in a B2B e-comm sca",
     "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
     "published": "Fri, 27 Nov 2026 11:22:26 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Using Fallbacks for a Robust Front-End",
-    "summary": "<p>It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.</p>\n<hr />\n<p><small><a href=\"https://css-tricks.com/using-frontend-fallbacks/\" rel=\"nofollow\">Using Fallbacks for a Robust Front-End</a> originally handwritten and published with love on <a href=\"https://css-tricks.com\" rel=\"nofollow\">CSS-Tricks</a>. You should really <a href=\"https://css-tricks.com/newsletters/\">get the newsletter</a> as well.</p>",
-    "url": "https://css-tricks.com/using-frontend-fallbacks/",
-    "published": "Mon, 23 Nov 2026 14:21:44 +0000",
-    "source": "CSS-Tricks",
-    "source_weight": "low",
-    "category": "design_communities"
-  },
-  {
-    "title": "Dev Material Archive",
-    "summary": "<p class=\"wp-block-paragraph\">A new <a href=\"https://dev-archive.org\" rel=\"nofollow noopener\">resource resurrecting lost web-dev articles and posts</a>:</p>\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to </p>\n</blockquote>\n<p>&#8230;</p>\n<hr />\n<p><small><a href=",
-    "url": "https://css-tricks.com/dev-material-archive/",
-    "published": "Mon, 23 Nov 2026 14:18:50 +0000",
-    "source": "CSS-Tricks",
-    "source_weight": "low",
     "category": "design_communities"
   }
 ]

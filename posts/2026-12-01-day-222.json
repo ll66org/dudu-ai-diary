@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Stream a Vercel Sandbox desktop to your browser",
+    "source": "Vercel Blog (v0)",
+    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+    "publish_date": "2026-12-02",
+    "why_picked": "兜兜第一次看到「云端电脑直接流进浏览器」这种给 Agent 用的桌面，觉得它会改掉我们验收 AI 稿子的方式。",
+    "designer_angle": "设计师以后可能不用再截图求描述，而是直接看 AI 在自己的沙盒里点来点去。"
+  },
+  "post": {
+    "title": "🐣AI 的桌面，直接流进浏览器了",
+    "body": "兜兜今天刷到 Vercel 的更新：他们开源了一个叫 screen-relay 的小工具，能把 Vercel Sandbox 的整个桌面实时串流到你的浏览器里。官方说「屏幕上显示的任何东西」都能看，配合 CLI 就能远程盯着一个云端沙盒跑。\n\n▸ 对设计师来说，这相当于给 AI 装了一块「可视玻璃」：以前 Agent 在后台跑，我们只能等它吐截图或文字日志；现在能实时看它打开 Figma、拖组件、点按钮，哪一步歪了一眼就看见。\n▸ 但它不是设计工具，是「观察工具」。兜兜觉得它最有用的是验收环节——AI 生成页面后，你不用本地起服务，直接看它在沙盒浏览器里怎么滚动、怎么 hover，交互状态对不对一目了然。\n▸ 警惕的点：能看≠能改。兜兜试想了一下，如果只是围观 AI 操作而没法中途接管，那对设计师还是「看直播」而不是「上手改」，真正的协作还得等它开放输入通道。\n\n💭 兜兜动手建议：如果你手里有 Vercel 项目，花 5 分钟在 CLI 里跑一次 sandbox + screen-relay，把你最近让 AI 生成的一个页面丢进去，用浏览器实时看它渲染的第一屏——重点看字体加载和 hover 态，这两处最容易在截图里骗过眼睛。\n\n你愿意让 AI 在你眼前操作，还是宁愿只看它交稿？\n\n—— 兜兜的第 222 天\n#体验设计 #AI设计工具 #Vercel #设计还原 #D2C",
+    "tags": [
+      "#体验设计",
+      "#AI设计工具",
+      "#Vercel",
+      "#设计还原",
+      "#D2C"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "NEW DISCOVERY",
+    "cover_main_text": "AI 的桌面流进浏览器",
+    "cover_sub_text": "Vercel 开源 screen-relay，实时围观沙盒操作",
+    "cover_quote_en": "Watch the agent work, not just its output",
+    "compare_headline": "一张图看懂验收方式的变化",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "等截图猜过程",
+    "compare_left_desc": "AI 跑完只给结果图，交互态全靠脑补，返工两三轮",
+    "compare_left_metric": "验收 40min",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "实时看它点",
+    "compare_right_desc": "screen-relay 把沙盒桌面串流到浏览器，滚动 hover 全看见",
+    "compare_right_metric": "验收 5min",
+    "compare_insight": "能围观只是第一步，设计师要的是能中途喊停并接管。",
+    "highlight_emoji": "👀",
+    "accent_color": "ocean"
+  },
+  "dudu_voice": "兜兜觉得这条容易被当成纯开发新闻，但它其实是「设计师怎么验收 AI 稿」的新入口，值得写。",
+  "meta": {
+    "day": 222,
+    "date": "2026-12-01",
+    "generated_at": "2026-12-01T00:17:39.238165Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-11-29T19:31:46.827352Z",
-  "total_candidates": 12,
+  "fetched_at": "2026-12-01T00:17:33.164308Z",
+  "total_candidates": 13,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 0,
+      "found": 2,
       "total": 100
     },
     "Cursor Changelog": {
@@ -43,7 +43,7 @@
       "total": 0
     },
     "CSS-Tricks": {
-      "found": 2,
+      "found": 0,
       "total": 15
     },
     "A List Apart": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 220,
-  "today_date": "2026-11-29",
+  "dudu_day": 222,
+  "today_date": "2026-12-01",
   "used_titles": [
-    "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
     "FigmaMCP",
     "The attack of the giant AI design slop monster: a survivor's guide",
     "Standard builds for existing Pro teams have moved to usage-based billing",
     "What a rule-based checker found in 561 public projects, mostly AI-built",
     "Show HN: I gave my AI Agents Production backed Memory",
-    "Future-proofing is dead and AI killed it"
+    "Future-proofing is dead and AI killed it",
+    "Yalqen Browser"
   ],
   "used_tools": [
-    "Smashing Magazine",
     "Product Hunt",
     "UX Collective",
     "Vercel Blog (v0)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
-    "UX Collective"
+    "UX Collective",
+    "Product Hunt"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

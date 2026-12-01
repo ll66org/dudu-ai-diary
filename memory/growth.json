@@ -1,5 +1,5 @@
 {
-  "day_count": 220,
+  "day_count": 222,
   "history": [
     {
       "day": 20,
@@ -1350,6 +1350,13 @@
       "date": "2026-11-29",
       "topic": "Yalqen Browser",
       "source": "Product Hunt",
+      "mode": "rss"
+    },
+    {
+      "day": 222,
+      "date": "2026-12-01",
+      "topic": "Stream a Vercel Sandbox desktop to your browser",
+      "source": "Vercel Blog (v0)",
       "mode": "rss"
     }
   ],
