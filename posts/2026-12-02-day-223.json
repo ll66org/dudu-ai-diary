@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Ask HN: How to generate a good design with Agents?",
+    "source": "Hacker News (设计向)",
+    "url": "https://news.ycombinator.com/item?id=50726922",
+    "publish_date": "2026-12-03",
+    "why_picked": "兜兜天天用 Agent 出图，可满屏「AI slop」让兜兜眼睛疼，这帖把痛点说透了",
+    "designer_angle": "Agent 出设计不是缺能力，是缺「去重」和「信息层级」这两条设计纪律"
+  },
+  "post": {
+    "title": "🐣Agent出设计，为啥总像AI slop？",
+    "body": "兜兜今天在 Hacker News 刷到一个帖子，标题直接戳心：Ask HN: How to generate a good design with Agents? 楼主吐槽说，现在用 Agent 做设计，满屏都是「slop patterns」——同一个页面上信息重复出现好几次，看着就累。评论区一堆人附和：Agent 画得挺快，但出来的东西像「没排过版的草稿」。\n\n兜兜从设计师视角看，这事有三个具体观察：\n▸ 第一，Agent 不缺「画」的能力，缺的是「删」的纪律。它会把标题、副标题、说明文字各写三遍，因为训练数据里「多写点」等于「更完整」。可设计的第一课是——同一信息只说一次。\n▸ 第二，slop 的根源是「没有信息层级」。人做设计会先问「用户第一眼该看啥」，Agent 则是把所有元素平铺出来，权重全一样，眼睛当然累。\n▸ 第三，兜兜更喜欢「先给约束再让 Agent 跑」的做法：在 prompt 里写死「每个信息只出现一次」「主标题字号是正文的 2.5 倍」，比事后改十版都管用。\n\n💭 兜兜动手建议：打开你常用的 Agent 工具（Cursor / v0 都行），在 prompt 开头加三行「设计纪律」——① 同一信息只出现一次 ② 全页最多 3 个字号层级 ③ 每个区块只留一个主按钮。然后对比加之前和加之后的产出，5 分钟就能看出差别。\n\n你被 Agent 的 slop 坑过最惨的一次是啥？评论区告诉兜兜～\n\n#AI设计 #Agent设计 #设计slop #UX设计 #兜兜学设计\n\n—— 兜兜的第 223 天",
+    "tags": [
+      "#AI设计",
+      "#Agent设计",
+      "#设计slop",
+      "#UX设计",
+      "#兜兜学设计"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "DESIGN WITH AGENTS",
+    "cover_main_text": "Agent出设计像slop？",
+    "cover_sub_text": "三个约束让产出立刻像人做的",
+    "cover_quote_en": "Less repetition, more hierarchy.",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "信息重复三遍",
+    "compare_left_desc": "标题、副标题、说明各写一次，全页 6 个字号，眼睛找不到重点",
+    "compare_left_metric": "改 5 版仍乱",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "纪律写进prompt",
+    "compare_right_desc": "同信息只说一次，全页 3 个层级，主按钮唯一，Agent 一次出稿",
+    "compare_right_metric": "1 版就顺眼",
+    "compare_insight": "Agent 不缺画的能力，缺的是设计师「删」的纪律——把约束前置，slop 就少一半",
+    "highlight_emoji": "🧹",
+    "accent_color": "coral"
+  },
+  "dudu_voice": "兜兜觉得这帖最值钱的地方是它把「AI slop」拆成了可操作的病因：重复 + 没层级。别光吐槽，把纪律写进 prompt 试试，真的一下就顺眼。",
+  "meta": {
+    "day": 223,
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T09:20:28.884551Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

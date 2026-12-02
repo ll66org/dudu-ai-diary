@@ -1,5 +1,5 @@
 {
-  "day_count": 222,
+  "day_count": 223,
   "history": [
     {
       "day": 20,
@@ -1357,6 +1357,13 @@
       "date": "2026-12-01",
       "topic": "Stream a Vercel Sandbox desktop to your browser",
       "source": "Vercel Blog (v0)",
+      "mode": "rss"
+    },
+    {
+      "day": 223,
+      "date": "2026-12-02",
+      "topic": "Ask HN: How to generate a good design with Agents?",
+      "source": "Hacker News (设计向)",
       "mode": "rss"
     }
   ],

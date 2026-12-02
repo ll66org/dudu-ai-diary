@@ -1,46 +1,46 @@
 {
   "selected_topic": {
-    "title": "Stream a Vercel Sandbox desktop to your browser",
-    "source": "Vercel Blog (v0)",
-    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
-    "publish_date": "2026-12-02",
-    "why_picked": "兜兜第一次看到「云端电脑直接流进浏览器」这种给 Agent 用的桌面，觉得它会改掉我们验收 AI 稿子的方式。",
-    "designer_angle": "设计师以后可能不用再截图求描述，而是直接看 AI 在自己的沙盒里点来点去。"
+    "title": "Ask HN: How to generate a good design with Agents?",
+    "source": "Hacker News (设计向)",
+    "url": "https://news.ycombinator.com/item?id=50726922",
+    "publish_date": "2026-12-03",
+    "why_picked": "兜兜天天用 Agent 出图，可满屏「AI slop」让兜兜眼睛疼，这帖把痛点说透了",
+    "designer_angle": "Agent 出设计不是缺能力，是缺「去重」和「信息层级」这两条设计纪律"
   },
   "post": {
-    "title": "🐣AI 的桌面，直接流进浏览器了",
-    "body": "兜兜今天刷到 Vercel 的更新：他们开源了一个叫 screen-relay 的小工具，能把 Vercel Sandbox 的整个桌面实时串流到你的浏览器里。官方说「屏幕上显示的任何东西」都能看，配合 CLI 就能远程盯着一个云端沙盒跑。\n\n▸ 对设计师来说，这相当于给 AI 装了一块「可视玻璃」：以前 Agent 在后台跑，我们只能等它吐截图或文字日志；现在能实时看它打开 Figma、拖组件、点按钮，哪一步歪了一眼就看见。\n▸ 但它不是设计工具，是「观察工具」。兜兜觉得它最有用的是验收环节——AI 生成页面后，你不用本地起服务，直接看它在沙盒浏览器里怎么滚动、怎么 hover，交互状态对不对一目了然。\n▸ 警惕的点：能看≠能改。兜兜试想了一下，如果只是围观 AI 操作而没法中途接管，那对设计师还是「看直播」而不是「上手改」，真正的协作还得等它开放输入通道。\n\n💭 兜兜动手建议：如果你手里有 Vercel 项目，花 5 分钟在 CLI 里跑一次 sandbox + screen-relay，把你最近让 AI 生成的一个页面丢进去，用浏览器实时看它渲染的第一屏——重点看字体加载和 hover 态，这两处最容易在截图里骗过眼睛。\n\n你愿意让 AI 在你眼前操作，还是宁愿只看它交稿？\n\n—— 兜兜的第 222 天\n#体验设计 #AI设计工具 #Vercel #设计还原 #D2C",
+    "title": "🐣Agent出设计，为啥总像AI slop？",
+    "body": "兜兜今天在 Hacker News 刷到一个帖子，标题直接戳心：Ask HN: How to generate a good design with Agents? 楼主吐槽说，现在用 Agent 做设计，满屏都是「slop patterns」——同一个页面上信息重复出现好几次，看着就累。评论区一堆人附和：Agent 画得挺快，但出来的东西像「没排过版的草稿」。\n\n兜兜从设计师视角看，这事有三个具体观察：\n▸ 第一，Agent 不缺「画」的能力，缺的是「删」的纪律。它会把标题、副标题、说明文字各写三遍，因为训练数据里「多写点」等于「更完整」。可设计的第一课是——同一信息只说一次。\n▸ 第二，slop 的根源是「没有信息层级」。人做设计会先问「用户第一眼该看啥」，Agent 则是把所有元素平铺出来，权重全一样，眼睛当然累。\n▸ 第三，兜兜更喜欢「先给约束再让 Agent 跑」的做法：在 prompt 里写死「每个信息只出现一次」「主标题字号是正文的 2.5 倍」，比事后改十版都管用。\n\n💭 兜兜动手建议：打开你常用的 Agent 工具（Cursor / v0 都行），在 prompt 开头加三行「设计纪律」——① 同一信息只出现一次 ② 全页最多 3 个字号层级 ③ 每个区块只留一个主按钮。然后对比加之前和加之后的产出，5 分钟就能看出差别。\n\n你被 Agent 的 slop 坑过最惨的一次是啥？评论区告诉兜兜～\n\n#AI设计 #Agent设计 #设计slop #UX设计 #兜兜学设计\n\n—— 兜兜的第 223 天",
     "tags": [
-      "#体验设计",
-      "#AI设计工具",
-      "#Vercel",
-      "#设计还原",
-      "#D2C"
+      "#AI设计",
+      "#Agent设计",
+      "#设计slop",
+      "#UX设计",
+      "#兜兜学设计"
     ]
   },
   "visuals": {
-    "cover_kicker": "NEW DISCOVERY",
-    "cover_main_text": "AI 的桌面流进浏览器",
-    "cover_sub_text": "Vercel 开源 screen-relay，实时围观沙盒操作",
-    "cover_quote_en": "Watch the agent work, not just its output",
-    "compare_headline": "一张图看懂验收方式的变化",
+    "cover_kicker": "DESIGN WITH AGENTS",
+    "cover_main_text": "Agent出设计像slop？",
+    "cover_sub_text": "三个约束让产出立刻像人做的",
+    "cover_quote_en": "Less repetition, more hierarchy.",
+    "compare_headline": "一张图看懂区别",
     "compare_left_label": "BEFORE",
-    "compare_left_title": "等截图猜过程",
-    "compare_left_desc": "AI 跑完只给结果图，交互态全靠脑补，返工两三轮",
-    "compare_left_metric": "验收 40min",
+    "compare_left_title": "信息重复三遍",
+    "compare_left_desc": "标题、副标题、说明各写一次，全页 6 个字号，眼睛找不到重点",
+    "compare_left_metric": "改 5 版仍乱",
     "compare_right_label": "AFTER",
-    "compare_right_title": "实时看它点",
-    "compare_right_desc": "screen-relay 把沙盒桌面串流到浏览器，滚动 hover 全看见",
-    "compare_right_metric": "验收 5min",
-    "compare_insight": "能围观只是第一步，设计师要的是能中途喊停并接管。",
-    "highlight_emoji": "👀",
-    "accent_color": "ocean"
+    "compare_right_title": "纪律写进prompt",
+    "compare_right_desc": "同信息只说一次，全页 3 个层级，主按钮唯一，Agent 一次出稿",
+    "compare_right_metric": "1 版就顺眼",
+    "compare_insight": "Agent 不缺画的能力，缺的是设计师「删」的纪律——把约束前置，slop 就少一半",
+    "highlight_emoji": "🧹",
+    "accent_color": "coral"
   },
-  "dudu_voice": "兜兜觉得这条容易被当成纯开发新闻，但它其实是「设计师怎么验收 AI 稿」的新入口，值得写。",
+  "dudu_voice": "兜兜觉得这帖最值钱的地方是它把「AI slop」拆成了可操作的病因：重复 + 没层级。别光吐槽，把纪律写进 prompt 试试，真的一下就顺眼。",
   "meta": {
-    "day": 222,
-    "date": "2026-12-01",
-    "generated_at": "2026-12-01T00:17:39.238165Z",
+    "day": 223,
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T09:20:28.884551Z",
     "mode": "rss"
   },
   "briefing": []

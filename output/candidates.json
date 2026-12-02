@@ -1,46 +1,127 @@
 [
   {
-    "title": "Parallel AI for Google Ads",
-    "summary": "<p>\n            Stop burning ad spend. Audit, build & run campaigns safely\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/parallel-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1336340?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/parallel-4",
-    "published": "2026-11-29T18:55:07-08:00",
+    "title": "Ask HN: How to generate a good design with Agents?",
+    "summary": "<p>I wonder what are your approaches to have good designs when working with agents. There are so many slop patterns that are emerging. For instance, information shown multiple times on the same page, accordion used to hide wall of text, average colors and fonts, etc.<p>My take is that a good design is made of several things: putting yourself in the shoes of the user to reduce friction in the common user journeys, having a consistent experience across the product, and ideally distinguish yourself",
+    "url": "https://news.ycombinator.com/item?id=50726922",
+    "published": "Wed, 02 Dec 2026 09:17:42 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Advent of System Design",
+    "summary": "<p>Article URL: <a href=\"https://www.devmaxx.dev/advent\">https://www.devmaxx.dev/advent</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50726664\">https://news.ycombinator.com/item?id=50726664</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://www.devmaxx.dev/advent",
+    "published": "Wed, 02 Dec 2026 08:33:33 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "GLM-5.4 API Now Available on Z.ai API Platform",
+    "summary": "<p>Article URL: <a href=\"https://docs.z.ai/guides/llm/glm-5.4\">https://docs.z.ai/guides/llm/glm-5.4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50726600\">https://news.ycombinator.com/item?id=50726600</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "url": "https://docs.z.ai/guides/llm/glm-5.4",
+    "published": "Wed, 02 Dec 2026 08:24:05 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Show HN: Biviu – AI list builder powered by Jev",
+    "summary": "<p>Article URL: <a href=\"https://biviu.com\">https://biviu.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50726093\">https://news.ycombinator.com/item?id=50726093</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://biviu.com",
+    "published": "Wed, 02 Dec 2026 07:07:13 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+    "summary": "<p>Hi HN, I built a visual regression testing service called VisualCI. I'm the founder of DocSpring (a PDF generation service). We used to have all our PDF page images checked in to our repo, so I built this service to compare rendered page differences in a browser. We also use it for browser screenshots and snapshot tests (JSON, text, React components, etc.)<p>This is a fairly crowded market, but here's what makes VisualCI different:<p>- It's open source (Apache-2.0) and you can self-host it<p>",
+    "url": "https://visualci.com",
+    "published": "Wed, 02 Dec 2026 06:59:19 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Friday",
+    "summary": "<p>\n            Run an army of Claude Code, Codex, etc. on any task\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/friday-work?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1339402?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/friday-work",
+    "published": "2026-12-01T17:25:36-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
-    "summary": "<p>The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets.</p><h3>Investigate traffic </h3><p>From a project directory linked with <code>vercel link</code>, run:</p><div></div><p>Each command supports <code>--json</code> for structured output.</p><div></div><h3>Configure managed rulesets </h3><p><code>vercel firewall managed-rulesets</code> lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or",
-    "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+    "title": "Squire",
+    "summary": "<p>\n            Run a 24/7 company of AI agents in the cloud\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/squire-7?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1339155?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/squire-7",
+    "published": "2026-12-01T11:40:40-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Vercel CI now supports public GitHub repositories",
+    "summary": "<p>Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories.</p><p>From a local clone of your repository, run:</p><div></div><p>In <code>turbo.json</code>, tag the tasks you want to run in Vercel CI:</p><div></div><p>On each push, Vercel CI runs affected, uncached tasks tagged <code>ci</code> and any dependencies they need. It reuses cached results and skips unaffected tasks.</p><p>For pull requests from forks, Vercel CI does n",
+    "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
     "category": "design_tools"
   },
   {
-    "title": "Stream a Vercel Sandbox desktop to your browser",
-    "summary": "<p>You can now stream the desktop of a Vercel Sandbox to your browser with <a href=\"https://github.com/vercel-labs/screen-relay\">screen-relay</a>, an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI.</p><div></div><p>To try it from your terminal, install and sign in to <a href=\"https://vercel.com/docs/sandbox/",
-    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+    "title": "Streamlined domain setup and overview page",
+    "summary": "<p>When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider.</p><div></div><p>Once a domain is configured, its Overview page charts requests, error rate, and latency for the last 12 hours, and lists the domain's details and connected projects. DNS records, certificates, and nameservers now each have their own tab.</p",
+    "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
     "category": "design_tools"
   },
   {
-    "title": "Things you’re not supposed to say on LinkedIn",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1200/0*_AVuKoviXlIIw3W-\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">What happens to how people write about work when readers can hire (or fire) them?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a018",
-    "url": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
-    "published": "Wed, 25 Nov 2026 22:34:52 GMT",
+    "title": "Say it out loud: The answer to one of design’s most pressing problems",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1346/1*W-xnnLMMzGs7uvs0CFql3Q.png\" width=\"1346\" /></a></p><p class=\"medium-feed-snippet\">How the ironies of automation are changing design, and how to solve it</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/say-it-out-loud-the-answer-to-one-",
+    "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+    "published": "Tue, 01 Dec 2026 22:49:53 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "Machines are trying to get gut feelings while you’re telling me to ignore mine",
-    "summary": "<h4>Intuition was always treated as the second-best kind of knowing. Now AI is learning it from itself; we’re learning from AI, and nobody’s minding the loop. Welp.</h4><figure><img alt=\"Image showing scrabble letters “Intuition”\" src=\"https://cdn-images-1.medium.com/max/1024/0*smZ6ATMVtUz6qucK.jpeg\" /><figcaption>By Edz Norton (<a href=\"https://unsplash.com/@edznorton\">source</a>)</figcaption></figure><p>I have a feeling about AI.</p><p>I know that’s an odd way to open an essay about AI, but he",
-    "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d?source=rss----138adf9c44c---4",
-    "published": "Thu, 26 Nov 2026 12:18:31 GMT",
+    "title": "You’re living in a networking event that never ends",
+    "summary": "<h4>My audience doesn’t buy me happiness, but it’s my best investment to date</h4><figure><img alt=\"Made with Claude: sketch of person with price tag\" src=\"https://cdn-images-1.medium.com/max/1024/0*SiBLYyXReiiKPCqt.jpeg\" /><figcaption>Your followers are like a public price tag attached to you</figcaption></figure><h3>Follower count, aka the price tag everyone can see</h3><p>Nobody has ever asked to see my bank statement in a job interview. People are too polite for that. They don’t need to ask ",
+    "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+    "published": "Tue, 01 Dec 2026 22:49:37 GMT",
     "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+    "summary": "<figure><img alt=\"Isometric illustration of panels, the front one showing two purple bars on a baseline, with tags reading “Baseline”, “Angle” and “Shading”\" src=\"https://cdn-images-1.medium.com/max/1024/1*3lg2yliDKpI9EfY6G3Axew.jpeg\" /><figcaption>Cover image designed by the author</figcaption></figure><h4>Seeing is not reading.</h4><p>Whenever I work with data visualization, it strikes me at some point in the process that everything in a graph relies on a series of assumptions. The most obviou",
+    "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+    "published": "Tue, 01 Dec 2026 11:50:45 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "When GenAIs color brew for color deficiency",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1836/1*2HeaP8Djgt2QICRiBfw69A.png\" width=\"1836\" /></a></p><p class=\"medium-feed-snippet\">In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for&#x2026;</p><p class=\"medium-feed-link\"><a href=\"http",
+    "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+    "published": "Tue, 01 Dec 2026 11:49:00 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+    "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+    "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+    "published": "Tue, 01 Dec 2026 10:00:00 GMT",
+    "source": "Smashing Magazine",
     "source_weight": "medium",
     "category": "design_communities"
   },
@@ -58,24 +139,6 @@
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1000/1*dHHsYcvh0MxbGbGYTVo0dg.png\" width=\"1000\" /></a></p><p class=\"medium-feed-snippet\">My story of building human-led process in design.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-pr",
     "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
     "published": "Sat, 28 Nov 2026 10:08:00 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "The day after a holiday Japan doesn’t have",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/670/0*shPlqLhWmecjelde.jpg\" width=\"670\" /></a></p><p class=\"medium-feed-snippet\">Japan has over 2,600 registered anniversaries and keeps importing more.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss--",
-    "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
-    "published": "Sat, 28 Nov 2026 10:06:49 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "The end of the interface is the beginning of design",
-    "summary": "<h4><strong><em>AI already builds interfaces without a designer pushing a single pixel. Soon, users will not even see the interfaces we design: their agents will. Design can burn out like a meteor, or go back to what it was always meant to be: solving problems.</em></strong></h4><p>Design is changing. DesignOps is changing.<br />Our role as humans is changing. Our brains are being rewired.</p><p>Our ways of working are reinvented every day. Like modern-day <a href=\"https://www.ebsco.com/research",
-    "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
-    "published": "Sat, 28 Nov 2026 10:05:49 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -103,15 +166,6 @@
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*WwA7dr62mBODuJsV.jpg\" width=\"2600\" /></a></p><p class=\"medium-feed-snippet\">Our obsession with conversational AI in cars might be making driving less safe; here&#x2019;s why.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4\">",
     "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
     "published": "Mon, 30 Nov 2026 11:06:53 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "How I use AI as a solo designer",
-    "summary": "<h4>Things that work well, and things that kind of failed.</h4><p>I’ve been part of a growing 30+ strong design team for 6 years — a great team with a wide skill set, within a large organization. When AI became popular, Figma Make was the natural thing to try, as it lived within Figma, with a few specks of usage in Gemini and assisted user interviews (Maze), resulting in tiny glimpses of impact. Things changed quite a lot in January, as I’ve decided to take on a new challenge in a B2B e-comm sca",
-    "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
-    "published": "Fri, 27 Nov 2026 11:22:26 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
