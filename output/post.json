@@ -1,46 +1,46 @@
 {
   "selected_topic": {
-    "title": "Ask HN: How to generate a good design with Agents?",
+    "title": "Show HN: Terminal UI Examples and Themes",
     "source": "Hacker News (设计向)",
-    "url": "https://news.ycombinator.com/item?id=50726922",
-    "publish_date": "2026-12-03",
-    "why_picked": "兜兜天天用 Agent 出图，可满屏「AI slop」让兜兜眼睛疼，这帖把痛点说透了",
-    "designer_angle": "Agent 出设计不是缺能力，是缺「去重」和「信息层级」这两条设计纪律"
+    "url": "https://www.typeui.sh/terminal-ui",
+    "publish_date": "2026-12-04",
+    "why_picked": "兜兜一直觉得终端界面是设计师最不敢碰的地方，结果有人做了一整套 UI 示例和主题",
+    "designer_angle": "当终端也开始讲究配色和排版，设计系统的边界到底在哪"
   },
   "post": {
-    "title": "🐣Agent出设计，为啥总像AI slop？",
-    "body": "兜兜今天在 Hacker News 刷到一个帖子，标题直接戳心：Ask HN: How to generate a good design with Agents? 楼主吐槽说，现在用 Agent 做设计，满屏都是「slop patterns」——同一个页面上信息重复出现好几次，看着就累。评论区一堆人附和：Agent 画得挺快，但出来的东西像「没排过版的草稿」。\n\n兜兜从设计师视角看，这事有三个具体观察：\n▸ 第一，Agent 不缺「画」的能力，缺的是「删」的纪律。它会把标题、副标题、说明文字各写三遍，因为训练数据里「多写点」等于「更完整」。可设计的第一课是——同一信息只说一次。\n▸ 第二，slop 的根源是「没有信息层级」。人做设计会先问「用户第一眼该看啥」，Agent 则是把所有元素平铺出来，权重全一样，眼睛当然累。\n▸ 第三，兜兜更喜欢「先给约束再让 Agent 跑」的做法：在 prompt 里写死「每个信息只出现一次」「主标题字号是正文的 2.5 倍」，比事后改十版都管用。\n\n💭 兜兜动手建议：打开你常用的 Agent 工具（Cursor / v0 都行），在 prompt 开头加三行「设计纪律」——① 同一信息只出现一次 ② 全页最多 3 个字号层级 ③ 每个区块只留一个主按钮。然后对比加之前和加之后的产出，5 分钟就能看出差别。\n\n你被 Agent 的 slop 坑过最惨的一次是啥？评论区告诉兜兜～\n\n#AI设计 #Agent设计 #设计slop #UX设计 #兜兜学设计\n\n—— 兜兜的第 223 天",
+    "title": "🐣终端界面也开始卷设计了？",
+    "body": "兜兜今天刷 HN 看到一个叫 typeui.sh/terminal-ui 的项目，把终端 UI 拆成一堆示例和主题，从配色、边框、间距到组件状态全列出来，像一本终端设计手册。\n\n兜兜画了个对比，左边是兜兜平时打开终端的样子，右边是这个项目里的主题展示——啊这，同一个命令行，差距有点大。\n\n▸ 终端不再是「能用就行」：它开始有设计系统了，颜色 token、状态反馈、层次结构都在被标准化\n▸ 这对设计师是好事也是警钟：好事是终于有人把 CLI 当界面来对待，警钟是这套东西设计师大多没参与\n▸ 兜兜更喜欢带主题切换的做法，因为终端用户对配色的敏感度其实不比 App 用户低，只是以前没得选\n\n💭 兜兜动手建议：花 5 分钟打开你自己的终端配置文件，把默认配色换成项目里任意一个主题，然后截图对比——你会发现「好看」在命令行里也是能立刻感知的。\n\n你会为了好看去改终端主题吗？\n\n—— 兜兜的第 224 天\n#终端设计 #CLI #设计系统 #配色 #开发者体验",
     "tags": [
-      "#AI设计",
-      "#Agent设计",
-      "#设计slop",
-      "#UX设计",
-      "#兜兜学设计"
+      "#终端设计",
+      "#CLI",
+      "#设计系统",
+      "#配色",
+      "#开发者体验"
     ]
   },
   "visuals": {
-    "cover_kicker": "DESIGN WITH AGENTS",
-    "cover_main_text": "Agent出设计像slop？",
-    "cover_sub_text": "三个约束让产出立刻像人做的",
-    "cover_quote_en": "Less repetition, more hierarchy.",
+    "cover_kicker": "NEW DISCOVERY",
+    "cover_main_text": "终端也讲设计",
+    "cover_sub_text": "typeui.sh 把命令行拆成组件和主题",
+    "cover_quote_en": "Even the terminal wants to look good",
     "compare_headline": "一张图看懂区别",
-    "compare_left_label": "BEFORE",
-    "compare_left_title": "信息重复三遍",
-    "compare_left_desc": "标题、副标题、说明各写一次，全页 6 个字号，眼睛找不到重点",
-    "compare_left_metric": "改 5 版仍乱",
-    "compare_right_label": "AFTER",
-    "compare_right_title": "纪律写进prompt",
-    "compare_right_desc": "同信息只说一次，全页 3 个层级，主按钮唯一，Agent 一次出稿",
-    "compare_right_metric": "1 版就顺眼",
-    "compare_insight": "Agent 不缺画的能力，缺的是设计师「删」的纪律——把约束前置，slop 就少一半",
-    "highlight_emoji": "🧹",
-    "accent_color": "coral"
+    "compare_left_label": "DEFAULT",
+    "compare_left_title": "默认黑底白字",
+    "compare_left_desc": "能跑就行，配色全靠终端自带，状态全靠猜",
+    "compare_left_metric": "0 设计",
+    "compare_right_label": "THEMED",
+    "compare_right_title": "主题化组件",
+    "compare_right_desc": "配色 token、边框、状态色都按设计系统来",
+    "compare_right_metric": "一整套主题",
+    "compare_insight": "终端开始有设计系统了，设计师再不进场就晚了",
+    "highlight_emoji": "🖥️",
+    "accent_color": "forest"
   },
-  "dudu_voice": "兜兜觉得这帖最值钱的地方是它把「AI slop」拆成了可操作的病因：重复 + 没层级。别光吐槽，把纪律写进 prompt 试试，真的一下就顺眼。",
+  "dudu_voice": "兜兜觉得这个项目特别适合当设计系统案例看，终端这种「非设计区」都被规范了，说明设计边界真的在扩。",
   "meta": {
-    "day": 223,
-    "date": "2026-12-02",
-    "generated_at": "2026-12-02T09:20:28.884551Z",
+    "day": 224,
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T13:45:43.289873Z",
     "mode": "rss"
   },
   "briefing": []

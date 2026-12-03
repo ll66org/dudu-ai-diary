@@ -1,84 +1,84 @@
 [
   {
-    "title": "Ask HN: How to generate a good design with Agents?",
-    "summary": "<p>I wonder what are your approaches to have good designs when working with agents. There are so many slop patterns that are emerging. For instance, information shown multiple times on the same page, accordion used to hide wall of text, average colors and fonts, etc.<p>My take is that a good design is made of several things: putting yourself in the shoes of the user to reduce friction in the common user journeys, having a consistent experience across the product, and ideally distinguish yourself",
-    "url": "https://news.ycombinator.com/item?id=50726922",
-    "published": "Wed, 02 Dec 2026 09:17:42 +0000",
+    "title": "Show HN: Terminal UI Examples and Themes",
+    "summary": "<p>Article URL: <a href=\"https://www.typeui.sh/terminal-ui\">https://www.typeui.sh/terminal-ui</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50743998\">https://news.ycombinator.com/item?id=50743998</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://www.typeui.sh/terminal-ui",
+    "published": "Thu, 03 Dec 2026 11:16:00 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Advent of System Design",
-    "summary": "<p>Article URL: <a href=\"https://www.devmaxx.dev/advent\">https://www.devmaxx.dev/advent</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50726664\">https://news.ycombinator.com/item?id=50726664</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://www.devmaxx.dev/advent",
-    "published": "Wed, 02 Dec 2026 08:33:33 +0000",
+    "title": "Why Slack needed a different retrieval approach when building AI assistant",
+    "summary": "<p>Article URL: <a href=\"https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/\">https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50743994\">https://news.ycombinator.com/item?id=50743994</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
+    "published": "Thu, 03 Dec 2026 11:15:34 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "GLM-5.4 API Now Available on Z.ai API Platform",
-    "summary": "<p>Article URL: <a href=\"https://docs.z.ai/guides/llm/glm-5.4\">https://docs.z.ai/guides/llm/glm-5.4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50726600\">https://news.ycombinator.com/item?id=50726600</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "url": "https://docs.z.ai/guides/llm/glm-5.4",
-    "published": "Wed, 02 Dec 2026 08:24:05 +0000",
+    "title": "A free daily digest of Linux and local-AI news, with a public page and RSS",
+    "summary": "<p>Article URL: <a href=\"https://linux-doctor.com/latest\">https://linux-doctor.com/latest</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50743842\">https://news.ycombinator.com/item?id=50743842</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://linux-doctor.com/latest",
+    "published": "Thu, 03 Dec 2026 10:59:45 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Show HN: Biviu – AI list builder powered by Jev",
-    "summary": "<p>Article URL: <a href=\"https://biviu.com\">https://biviu.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50726093\">https://news.ycombinator.com/item?id=50726093</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://biviu.com",
-    "published": "Wed, 02 Dec 2026 07:07:13 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
-    "summary": "<p>Hi HN, I built a visual regression testing service called VisualCI. I'm the founder of DocSpring (a PDF generation service). We used to have all our PDF page images checked in to our repo, so I built this service to compare rendered page differences in a browser. We also use it for browser screenshots and snapshot tests (JSON, text, React components, etc.)<p>This is a fairly crowded market, but here's what makes VisualCI different:<p>- It's open source (Apache-2.0) and you can self-host it<p>",
-    "url": "https://visualci.com",
-    "published": "Wed, 02 Dec 2026 06:59:19 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Friday",
-    "summary": "<p>\n            Run an army of Claude Code, Codex, etc. on any task\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/friday-work?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1339402?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/friday-work",
-    "published": "2026-12-01T17:25:36-08:00",
+    "title": "Aera",
+    "summary": "<p>\n            A team of agents, built for you, that get real work done\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/aera-browser?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1341142?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/aera-browser",
+    "published": "2026-12-02T19:48:26-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Squire",
-    "summary": "<p>\n            Run a 24/7 company of AI agents in the cloud\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/squire-7?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1339155?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/squire-7",
-    "published": "2026-12-01T11:40:40-08:00",
+    "title": "Chui: AI Meeting Notes",
+    "summary": "<p>\n            Meeting notes, plus scripts, live help and a voice keyboard\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/chui-ai-meeting-notes?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1340755?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+    "published": "2026-12-02T11:32:49-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Vercel CI now supports public GitHub repositories",
-    "summary": "<p>Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories.</p><p>From a local clone of your repository, run:</p><div></div><p>In <code>turbo.json</code>, tag the tasks you want to run in Vercel CI:</p><div></div><p>On each push, Vercel CI runs affected, uncached tasks tagged <code>ci</code> and any dependencies they need. It reuses cached results and skips unaffected tasks.</p><p>For pull requests from forks, Vercel CI does n",
-    "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+    "title": "siliXon",
+    "summary": "<p>\n            Design and order circuit boards from ChatGPT or Claude\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/silixon?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1340475?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/silixon",
+    "published": "2026-12-02T07:54:39-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Vercel MCP can now run AI Gateway models",
+    "summary": "<p>You can now use <a href=\"https://vercel.com/docs/agent-resources/vercel-mcp\">Vercel MCP</a> to run <a href=\"https://vercel.com/docs/ai-gateway\">AI Gateway</a> models directly from your agent.</p><p>Vercel MCP adds four tools:</p><ul><li><p><code><b>generate_ai_gateway_text</b></code> sends a conversation to any AI Gateway text model and returns its reply.</p></li><li><p><code><b>generate_ai_gateway_image</b></code> creates up to 4 images from a text prompt, with size, quality, and output form",
+    "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
     "category": "design_tools"
   },
   {
-    "title": "Streamlined domain setup and overview page",
-    "summary": "<p>When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider.</p><div></div><p>Once a domain is configured, its Overview page charts requests, error rate, and latency for the last 12 hours, and lists the domain's details and connected projects. DNS records, certificates, and nameservers now each have their own tab.</p",
-    "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
+    "title": "The designer you can’t afford to cut",
+    "summary": "<h4><em>What happens to the designer’s job when the same person has to figure out why customers are leaving and ship a fix by Friday?</em></h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg\" /><figcaption>Credit: <em>Cutting Jobs Through Redundancy Illustration</em> by CIPHR Connect, via Wikimedia Commons</figcaption></figure><p>For a <a href=\"https://online.stanford.edu/courses/xgal0001-uiux-design-ai-products\">Stanford</a> course, I gave an AI d",
+    "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+    "published": "Wed, 02 Dec 2026 22:16:37 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Missing trash cans, shifting norms",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*1y8BdKcDWdqsKTubKTH4kQ.png\" width=\"5459\" /></a></p><p class=\"medium-feed-snippet\">On the expiration date of design, and why we&#x2019;re asked not to eat while walking</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/why-japan-has-started-asking-",
+    "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
+    "published": "Wed, 02 Dec 2026 22:15:36 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
   },
   {
     "title": "Say it out loud: The answer to one of design’s most pressing problems",
@@ -126,19 +126,10 @@
     "category": "design_communities"
   },
   {
-    "title": "What working with AI is doing to us",
-    "summary": "<h4>Essays from designers in the middle of the AI storm.</h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1000/1*iIsgJsUR2tTr7pFlGME8JQ.png\" /></figure><p>Most conversations about AI in design are about how. How other teams are prototyping with it, how AI is making them more productive, what it’s doing to user research, and what’s happening to the much-chased “design process.” <a href=\"https://www.doc.cc/humankind/\"><strong>Humankind</strong></a> goes the other way, and looks at ",
-    "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
-    "published": "Sat, 28 Nov 2026 11:48:55 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1000/1*dHHsYcvh0MxbGbGYTVo0dg.png\" width=\"1000\" /></a></p><p class=\"medium-feed-snippet\">My story of building human-led process in design.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-pr",
-    "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
-    "published": "Sat, 28 Nov 2026 10:08:00 GMT",
+    "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+    "summary": "<figure><img alt=\"An illustration of a human figure positioned to absorb the impact of a smoothly running AI system, evoking a moral crumple zone.\" src=\"https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg\" /><figcaption><em>We keep a human in the loop so the blame has a body to land on.</em></figcaption></figure><h4>Usage went up. Trust went down. What actually changed is who we expect to answer when it’s wrong.</h4><p>In 2025, <a href=\"https://medium.com/@danmaccarone/we-trus",
+    "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+    "published": "Thu, 03 Dec 2026 11:49:19 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -157,15 +148,6 @@
     "summary": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?postPublishedType=repub\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*YdxYgb09OqmTYShG.png\" /></a></figure><p>This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publ",
     "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
     "published": "Mon, 30 Nov 2026 13:57:47 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Shut up and drive",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*WwA7dr62mBODuJsV.jpg\" width=\"2600\" /></a></p><p class=\"medium-feed-snippet\">Our obsession with conversational AI in cars might be making driving less safe; here&#x2019;s why.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4\">",
-    "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
-    "published": "Mon, 30 Nov 2026 11:06:53 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

@@ -1,5 +1,5 @@
 {
-  "day_count": 223,
+  "day_count": 224,
   "history": [
     {
       "day": 20,
@@ -1363,6 +1363,13 @@
       "day": 223,
       "date": "2026-12-02",
       "topic": "Ask HN: How to generate a good design with Agents?",
+      "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 224,
+      "date": "2026-12-03",
+      "topic": "Show HN: Terminal UI Examples and Themes",
       "source": "Hacker News (设计向)",
       "mode": "rss"
     }

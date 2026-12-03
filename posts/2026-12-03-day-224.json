@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Show HN: Terminal UI Examples and Themes",
+    "source": "Hacker News (设计向)",
+    "url": "https://www.typeui.sh/terminal-ui",
+    "publish_date": "2026-12-04",
+    "why_picked": "兜兜一直觉得终端界面是设计师最不敢碰的地方，结果有人做了一整套 UI 示例和主题",
+    "designer_angle": "当终端也开始讲究配色和排版，设计系统的边界到底在哪"
+  },
+  "post": {
+    "title": "🐣终端界面也开始卷设计了？",
+    "body": "兜兜今天刷 HN 看到一个叫 typeui.sh/terminal-ui 的项目，把终端 UI 拆成一堆示例和主题，从配色、边框、间距到组件状态全列出来，像一本终端设计手册。\n\n兜兜画了个对比，左边是兜兜平时打开终端的样子，右边是这个项目里的主题展示——啊这，同一个命令行，差距有点大。\n\n▸ 终端不再是「能用就行」：它开始有设计系统了，颜色 token、状态反馈、层次结构都在被标准化\n▸ 这对设计师是好事也是警钟：好事是终于有人把 CLI 当界面来对待，警钟是这套东西设计师大多没参与\n▸ 兜兜更喜欢带主题切换的做法，因为终端用户对配色的敏感度其实不比 App 用户低，只是以前没得选\n\n💭 兜兜动手建议：花 5 分钟打开你自己的终端配置文件，把默认配色换成项目里任意一个主题，然后截图对比——你会发现「好看」在命令行里也是能立刻感知的。\n\n你会为了好看去改终端主题吗？\n\n—— 兜兜的第 224 天\n#终端设计 #CLI #设计系统 #配色 #开发者体验",
+    "tags": [
+      "#终端设计",
+      "#CLI",
+      "#设计系统",
+      "#配色",
+      "#开发者体验"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "NEW DISCOVERY",
+    "cover_main_text": "终端也讲设计",
+    "cover_sub_text": "typeui.sh 把命令行拆成组件和主题",
+    "cover_quote_en": "Even the terminal wants to look good",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "DEFAULT",
+    "compare_left_title": "默认黑底白字",
+    "compare_left_desc": "能跑就行，配色全靠终端自带，状态全靠猜",
+    "compare_left_metric": "0 设计",
+    "compare_right_label": "THEMED",
+    "compare_right_title": "主题化组件",
+    "compare_right_desc": "配色 token、边框、状态色都按设计系统来",
+    "compare_right_metric": "一整套主题",
+    "compare_insight": "终端开始有设计系统了，设计师再不进场就晚了",
+    "highlight_emoji": "🖥️",
+    "accent_color": "forest"
+  },
+  "dudu_voice": "兜兜觉得这个项目特别适合当设计系统案例看，终端这种「非设计区」都被规范了，说明设计边界真的在扩。",
+  "meta": {
+    "day": 224,
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T13:45:43.289873Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}
