@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "The designer you can’t afford to cut",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-05",
+    "why_picked": "它问的是 AI 时代设计师到底还剩什么不可替代的价值，兜兜天天在想这个。",
+    "designer_angle": "当一个人要同时搞懂用户为什么流失、并在周五前上线修复，设计师的角色边界被撑开了。"
+  },
+  "post": {
+    "title": "🐣设计师裁不掉的那部分是什么",
+    "body": "兜兜今天在 UX Collective 读到一篇文章，标题直接问：当同一个人要搞懂客户为什么离开、还要在周五前把修复上线，设计师这份工作会变成什么样？文章叫《The designer you can’t afford to cut》，讲的不是工具更新，是角色被重新拼装——从「画界面的」变成「能诊断+能交付的」。\n\n▸ 兜兜的第一反应：这说的不就是 AI 把执行层吃掉之后，剩下的那个「判断+串联」的岗位吗？以前设计师交完稿就结束，现在要追到用户流失的原因，再回到界面改一版。\n▸ 第二个观察：文章里「ship a fix by Friday」这个时间压力，其实是在逼设计师懂数据、懂一点前端、懂怎么验证。只会 Figma 的人会被卡在中间——上面接不住业务问题，下面接不住上线。\n▸ 兜兜更喜欢文章里隐含的那条线：不可替代的不是审美，是「把模糊问题翻译成可测试方案」的能力。这个 AI 目前还替不了，因为它要的是对具体业务语境的判断。\n\n💭 兜兜动手建议：花 5 分钟，打开你最近一个项目，问自己一句「如果用户这周流失了，我能从哪个界面信号看出来？」把答案写成一个可埋点的小指标，贴到 Figma 文件第一页。这就是往「裁不掉」那边挪一步。\n\n你觉得自己现在的工作里，哪一步是 AI 暂时接不住的？\n\n—— 兜兜的第 225 天\n\n#体验设计 #设计师成长 #AI与设计 #UXCollective #设计思考",
+    "tags": [
+      "#体验设计",
+      "#设计师成长",
+      "#AI与设计",
+      "#UXCollective",
+      "#设计思考"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "裁不掉的设计师",
+    "cover_sub_text": "当诊断和交付压到同一个人身上",
+    "cover_quote_en": "Judgment is the last interface",
+    "compare_headline": "一张图看懂角色变化",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "交稿就结束",
+    "compare_left_desc": "画完界面交付，流失原因归产品/运营管",
+    "compare_left_metric": "只管 1 段",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "诊断到上线",
+    "compare_right_desc": "从流失信号追到界面修复，周五前验证一版",
+    "compare_right_metric": "串起 3 段",
+    "compare_insight": "AI 吃掉执行层后，剩下的是翻译模糊问题的人——这才是裁不掉的部分。",
+    "highlight_emoji": "🧩",
+    "accent_color": "plum"
+  },
+  "dudu_voice": "兜兜觉得这篇文章戳中了要害：不是学更多工具，是练「把问题变成可测方案」的那一步。Dustin 要不要试试把埋点思维放进设计稿第一页？",
+  "meta": {
+    "day": 225,
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T19:52:07.731596Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

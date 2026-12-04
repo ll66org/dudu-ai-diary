@@ -1,62 +1,17 @@
 [
   {
-    "title": "Show HN: Terminal UI Examples and Themes",
-    "summary": "<p>Article URL: <a href=\"https://www.typeui.sh/terminal-ui\">https://www.typeui.sh/terminal-ui</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50743998\">https://news.ycombinator.com/item?id=50743998</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://www.typeui.sh/terminal-ui",
-    "published": "Thu, 03 Dec 2026 11:16:00 +0000",
-    "source": "Hacker News (设计向)",
+    "title": "Elastic build machines can now select a 14 vCPU machine",
+    "summary": "<p><a href=\"https://vercel.com/docs/builds/managing-builds#elastic-build-machines\">Elastic build machines</a> are no longer limited to the fixed <a href=\"https://vercel.com/docs/builds/managing-builds#build-machines\">Standard, Enhanced, and Turbo machine types</a>.</p><p>Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely to balance build performance and ",
+    "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+    "published": "",
+    "source": "Vercel Blog (v0)",
     "source_weight": "high",
-    "category": "ai_tech"
+    "category": "design_tools"
   },
   {
-    "title": "Why Slack needed a different retrieval approach when building AI assistant",
-    "summary": "<p>Article URL: <a href=\"https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/\">https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50743994\">https://news.ycombinator.com/item?id=50743994</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
-    "url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
-    "published": "Thu, 03 Dec 2026 11:15:34 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "A free daily digest of Linux and local-AI news, with a public page and RSS",
-    "summary": "<p>Article URL: <a href=\"https://linux-doctor.com/latest\">https://linux-doctor.com/latest</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50743842\">https://news.ycombinator.com/item?id=50743842</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://linux-doctor.com/latest",
-    "published": "Thu, 03 Dec 2026 10:59:45 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Aera",
-    "summary": "<p>\n            A team of agents, built for you, that get real work done\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/aera-browser?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1341142?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/aera-browser",
-    "published": "2026-12-02T19:48:26-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Chui: AI Meeting Notes",
-    "summary": "<p>\n            Meeting notes, plus scripts, live help and a voice keyboard\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/chui-ai-meeting-notes?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1340755?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-    "published": "2026-12-02T11:32:49-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "siliXon",
-    "summary": "<p>\n            Design and order circuit boards from ChatGPT or Claude\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/silixon?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1340475?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/silixon",
-    "published": "2026-12-02T07:54:39-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Vercel MCP can now run AI Gateway models",
-    "summary": "<p>You can now use <a href=\"https://vercel.com/docs/agent-resources/vercel-mcp\">Vercel MCP</a> to run <a href=\"https://vercel.com/docs/ai-gateway\">AI Gateway</a> models directly from your agent.</p><p>Vercel MCP adds four tools:</p><ul><li><p><code><b>generate_ai_gateway_text</b></code> sends a conversation to any AI Gateway text model and returns its reply.</p></li><li><p><code><b>generate_ai_gateway_image</b></code> creates up to 4 images from a text prompt, with size, quality, and output form",
-    "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+    "title": "Vercel CLI supports OIDC token exchange",
+    "summary": "<p>You can now exchange OIDC tokens from trusted workloads, including <a href=\"https://github.com/vercel/authenticate-cli-action/\">GitHub workflows</a>, for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs).</p><p>Your team's OIDC policies control what these tokens can do, not a specific team member or their role, and each token grants only what its policy allows.</p><p>We reco",
+    "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
@@ -126,6 +81,15 @@
     "category": "design_communities"
   },
   {
+    "title": "Hope lies where autocracies fail",
+    "summary": "<h4>In 2019 I argued that adaptability at the grass-roots level outlives rule from the top. LLMs could serve either side, depending on us.</h4><figure><img alt=\"Illustration based on Melpomene and Thalia, muses of tragedy and comedy\" src=\"https://cdn-images-1.medium.com/max/1024/1*jlrdCvTgqlaD9IIzUs9Irw.png\" /><figcaption>Are we heading for tragedy or will we flourish?</figcaption></figure><p>In my previous few articles I have hinted at going back to exploring whether design systems could become",
+    "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+    "published": "Thu, 03 Dec 2026 22:02:20 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
     "title": "We trust AI now. We just want someone to blame when it’s wrong.",
     "summary": "<figure><img alt=\"An illustration of a human figure positioned to absorb the impact of a smoothly running AI system, evoking a moral crumple zone.\" src=\"https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg\" /><figcaption><em>We keep a human in the loop so the blame has a body to land on.</em></figcaption></figure><h4>Usage went up. Trust went down. What actually changed is who we expect to answer when it’s wrong.</h4><p>In 2025, <a href=\"https://medium.com/@danmaccarone/we-trus",
     "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
@@ -135,19 +99,10 @@
     "category": "design_communities"
   },
   {
-    "title": "We’ve designed away the disagreement",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*P1ti1iQluD3wij0m5bTp-Q.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">What happens when algorithms and AI assistants stop challenging the way we think?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source",
-    "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
-    "published": "Mon, 30 Nov 2026 22:28:09 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "What AI is doing to us, How to write skills, Are we building better things",
-    "summary": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?postPublishedType=repub\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*YdxYgb09OqmTYShG.png\" /></a></figure><p>This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publ",
-    "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
-    "published": "Mon, 30 Nov 2026 13:57:47 GMT",
+    "title": "The people who hold design systems together",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2388/1*SeAvaber9Z-kXd6ZAmwWnA.png\" width=\"2388\" /></a></p><p class=\"medium-feed-snippet\">A discussion of the role of &#x201c;glue people&#x201d; in design systems</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f69411",
+    "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+    "published": "Fri, 04 Dec 2026 12:18:47 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

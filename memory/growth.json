@@ -1,5 +1,5 @@
 {
-  "day_count": 224,
+  "day_count": 225,
   "history": [
     {
       "day": 20,
@@ -1371,6 +1371,13 @@
       "date": "2026-12-03",
       "topic": "Show HN: Terminal UI Examples and Themes",
       "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 225,
+      "date": "2026-12-04",
+      "topic": "The designer you can’t afford to cut",
+      "source": "UX Collective",
       "mode": "rss"
     }
   ],
