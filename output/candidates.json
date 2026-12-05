@@ -1,30 +1,12 @@
 [
   {
-    "title": "Elastic build machines can now select a 14 vCPU machine",
-    "summary": "<p><a href=\"https://vercel.com/docs/builds/managing-builds#elastic-build-machines\">Elastic build machines</a> are no longer limited to the fixed <a href=\"https://vercel.com/docs/builds/managing-builds#build-machines\">Standard, Enhanced, and Turbo machine types</a>.</p><p>Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely to balance build performance and ",
-    "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+    "title": "Amazon Ergo 1.0 is now available in Token Pass",
+    "summary": "<div></div><p><a href=\"https://vercel.com/ai-gateway/models/amazon/ergo-1.0\">Amazon Ergo 1.0</a> is a featured model in <a href=\"https://vercel.com/docs/ai-gateway/token-pass\">Vercel Token Pass</a>. Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention.</p><p>Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit to use in any coding agent or app connected to <a hre",
+    "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
     "category": "design_tools"
-  },
-  {
-    "title": "Vercel CLI supports OIDC token exchange",
-    "summary": "<p>You can now exchange OIDC tokens from trusted workloads, including <a href=\"https://github.com/vercel/authenticate-cli-action/\">GitHub workflows</a>, for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs).</p><p>Your team's OIDC policies control what these tokens can do, not a specific team member or their role, and each token grants only what its policy allows.</p><p>We reco",
-    "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "The designer you can’t afford to cut",
-    "summary": "<h4><em>What happens to the designer’s job when the same person has to figure out why customers are leaving and ship a fix by Friday?</em></h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg\" /><figcaption>Credit: <em>Cutting Jobs Through Redundancy Illustration</em> by CIPHR Connect, via Wikimedia Commons</figcaption></figure><p>For a <a href=\"https://online.stanford.edu/courses/xgal0001-uiux-design-ai-products\">Stanford</a> course, I gave an AI d",
-    "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
-    "published": "Wed, 02 Dec 2026 22:16:37 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
   },
   {
     "title": "Missing trash cans, shifting norms",
@@ -55,18 +37,9 @@
   },
   {
     "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
-    "summary": "<figure><img alt=\"Isometric illustration of panels, the front one showing two purple bars on a baseline, with tags reading “Baseline”, “Angle” and “Shading”\" src=\"https://cdn-images-1.medium.com/max/1024/1*3lg2yliDKpI9EfY6G3Axew.jpeg\" /><figcaption>Cover image designed by the author</figcaption></figure><h4>Seeing is not reading.</h4><p>Whenever I work with data visualization, it strikes me at some point in the process that everything in a graph relies on a series of assumptions. The most obviou",
+    "summary": "<h3>Charting media literacy: how few are “few-barriers”</h3><h4>Teaching young generations to navigate misinformation starts with helping them to read it at all.</h4><figure><img alt=\"Isometric illustration of panels, the front one showing two purple bars on a baseline, with tags reading “Baseline”, “Angle” and “Shading”\" src=\"https://cdn-images-1.medium.com/max/1024/1*3lg2yliDKpI9EfY6G3Axew.jpeg\" /><figcaption>Cover image designed by the author</figcaption></figure><h4>Seeing is not reading.</h",
     "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
     "published": "Tue, 01 Dec 2026 11:50:45 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "When GenAIs color brew for color deficiency",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1836/1*2HeaP8Djgt2QICRiBfw69A.png\" width=\"1836\" /></a></p><p class=\"medium-feed-snippet\">In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for&#x2026;</p><p class=\"medium-feed-link\"><a href=\"http",
-    "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
-    "published": "Tue, 01 Dec 2026 11:49:00 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -94,6 +67,15 @@
     "summary": "<figure><img alt=\"An illustration of a human figure positioned to absorb the impact of a smoothly running AI system, evoking a moral crumple zone.\" src=\"https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg\" /><figcaption><em>We keep a human in the loop so the blame has a body to land on.</em></figcaption></figure><h4>Usage went up. Trust went down. What actually changed is who we expect to answer when it’s wrong.</h4><p>In 2025, <a href=\"https://medium.com/@danmaccarone/we-trus",
     "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
     "published": "Thu, 03 Dec 2026 11:49:19 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "To write better, break the rules",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*pXDzrsTbuCXdquX_.jpg\" width=\"2600\" /></a></p><p class=\"medium-feed-snippet\">What we thought of writing before no longer works and won&#x2019;t get you hired. So what&#x2019;s the point of following the rules?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/to-write-bette",
+    "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+    "published": "Fri, 04 Dec 2026 22:22:45 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

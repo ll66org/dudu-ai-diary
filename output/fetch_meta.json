@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-04T19:52:02.475291Z",
-  "total_candidates": 12,
+  "fetched_at": "2026-12-05T19:28:39.872458Z",
+  "total_candidates": 10,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 2,
+      "found": 1,
       "total": 100
     },
     "Cursor Changelog": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 225,
-  "today_date": "2026-12-04",
+  "dudu_day": 226,
+  "today_date": "2026-12-05",
   "used_titles": [
-    "What a rule-based checker found in 561 public projects, mostly AI-built",
     "Show HN: I gave my AI Agents Production backed Memory",
     "Future-proofing is dead and AI killed it",
     "Yalqen Browser",
     "Stream a Vercel Sandbox desktop to your browser",
     "Ask HN: How to generate a good design with Agents?",
-    "Show HN: Terminal UI Examples and Themes"
+    "Show HN: Terminal UI Examples and Themes",
+    "The designer you can’t afford to cut"
   ],
   "used_tools": [
-    "Hacker News (设计向)",
     "Hacker News (设计向)",
     "UX Collective",
     "Product Hunt",
     "Vercel Blog (v0)",
     "Hacker News (设计向)",
-    "Hacker News (设计向)"
+    "Hacker News (设计向)",
+    "UX Collective"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

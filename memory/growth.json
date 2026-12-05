@@ -1,5 +1,5 @@
 {
-  "day_count": 225,
+  "day_count": 226,
   "history": [
     {
       "day": 20,
@@ -1378,6 +1378,13 @@
       "date": "2026-12-04",
       "topic": "The designer you can’t afford to cut",
       "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 226,
+      "date": "2026-12-05",
+      "topic": "Amazon Ergo 1.0 is now available in Token Pass",
+      "source": "Vercel Blog (v0)",
       "mode": "rss"
     }
   ],
