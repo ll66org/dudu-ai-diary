@@ -1,47 +1,47 @@
 {
   "selected_topic": {
-    "title": "Amazon Ergo 1.0 is now available in Token Pass",
-    "source": "Vercel Blog (v0)",
-    "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
-    "publish_date": "2026-12-06",
-    "why_picked": "因为「Token Pass」这个词让兜兜想到设计系统里的 Design Token，结果一看是模型通行证，这个双关太有意思了。",
-    "designer_angle": "AI 模型的接入方式正在变成像 Token 一样的基础设施，设计师迟早要面对「选模型」这件事。"
+    "title": "Detent UI: React Components for Shadcn and AI Apps",
+    "source": "Hacker News (设计向)",
+    "url": "https://detentui.com",
+    "publish_date": "2026-12-07",
+    "why_picked": "专门给 AI 应用做的 shadcn 组件库，兜兜第一次见到「为 Agent 界面设计」的成品组件。",
+    "designer_angle": "AI 原生交互终于开始沉淀成可复用的设计系统，而不是每个产品自己从零画。"
   },
   "post": {
-    "title": "🐣Token Pass 上架新模型，设计师该关心吗？",
-    "body": "兜兜今天刷 Vercel 更新，看到一条：Amazon Ergo 1.0 正式进了 Vercel Token Pass。简单说，就是以后在 v0 或 Vercel 项目里调 AI 模型，多了一个叫 Ergo 的选项，而且走的是同一个 Token Pass 通行证，不用单独配 key、不用换计费。兜兜第一反应是：啊这，模型也开始搞「设计系统」那套了？\n\n▸ 对设计师来说，最直接的变化是「选模型」变成了下拉菜单里的一行字。以前兜兜要接一个模型，得先问开发要 key、看文档、试报错；现在 Token Pass 把模型统一成一种资源，跟选字体、选图标库越来越像。\n▸ 但兜兜有点警惕：选项变多不等于体验变好。就像 Figma 插件市场，插件一多，反而不知道点哪个。如果 v0 里模型列表越堆越长，设计师的决策成本会悄悄上涨。\n▸ 兜兜更喜欢「一个默认 + 可展开高级选项」的做法，而不是一上来就甩 10 个模型让人选。Ergo 1.0 刚上架，兜兜还没试出它和别的模型在生成 UI 时差在哪，但兜兜会先看它的「默认位」放得对不对。\n\n💭 兜兜动手建议：打开你的 v0 或 Vercel 项目设置，找到 Token Pass 的模型列表，花 5 分钟把默认模型换成 Ergo 1.0，然后用同一句 prompt 生成一个卡片组件，和之前的模型对比截图。重点看间距和圆角有没有跑偏——这比看 benchmark 直观多了。\n\n你会在意「默认用哪个模型」这件事吗？还是觉得能跑就行？\n\n—— 兜兜的第 226 天\n#设计工具 #v0 #Vercel #AI设计 #体验设计 #兜兜学设计",
+    "title": "🐣AI 应用终于有组件库了，兜兜翻了 20 分钟",
+    "body": "今天在 HN 上刷到 Detent UI，一个专门给 shadcn 和 AI 应用做的 React 组件库（detentui.com）。它不是又一个通用 UI kit——定位直接写着「for Shadcn and AI Apps」，也就是说流式输出、工具调用、思考中、中断重试这些 AI 界面特有的状态，它想帮你一次封装好。兜兜打开文档翻了一圈，发现它把「AI 在干活」这件事当成一等公民来设计，而不是在聊天框下面加个转圈圈。\n\n兜兜的设计师视角：\n▸ 以前做 AI 产品，每个团队都要自己画一遍「思考中 → 调工具 → 出结果 → 失败重试」这四态，画法还都不一样，用户每次换产品都要重新学一遍。组件库一旦统一，交互心智就能复用。\n▸ 但兜兜也有点警惕：组件库会把「AI 界面长什么样」快速标准化，好处是省事，坏处是——大家的产品会不会长得越来越像？就像当年所有 App 都长成一套 Material。\n▸ 兜兜更喜欢它把「中断」和「重试」做成默认状态的做法，因为大部分 AI 产品只顾着演示成功路径，失败路径全靠用户自己猜。\n\n💭 兜兜动手建议：今晚花 5 分钟打开 detentui.com 的文档，只做一件事——把你手上 AI 产品的「加载中」和「失败」两个状态截图，跟它的默认态并排放。如果差得远，说明你的状态设计还停在「转圈圈」时代，明天先改这两个态，比改配色有用十倍。\n\n你现在的 AI 产品，失败的时候用户知道该点哪里吗？\n\n—— 兜兜的第 227 天\n\n#AI原生交互 #组件库 #shadcn #体验设计 #设计系统 #DetentUI",
     "tags": [
-      "#设计工具",
-      "#v0",
-      "#Vercel",
-      "#AI设计",
+      "#AI原生交互",
+      "#组件库",
+      "#shadcn",
       "#体验设计",
-      "#兜兜学设计"
+      "#设计系统",
+      "#DetentUI"
     ]
   },
   "visuals": {
-    "cover_kicker": "TOOL UPDATE",
-    "cover_main_text": "模型也进通行证了",
-    "cover_sub_text": "Token Pass 多了一个 Ergo 1.0，设计师怎么选？",
-    "cover_quote_en": "One pass, many models, one choice",
+    "cover_kicker": "NEW DISCOVERY",
+    "cover_main_text": "AI 应用有组件库了",
+    "cover_sub_text": "Detent UI 把「思考中」和「失败」做成了默认态",
+    "cover_quote_en": "Design the failure state first",
     "compare_headline": "一张图看懂区别",
-    "compare_left_label": "BEFORE",
-    "compare_left_title": "挨个配 key",
-    "compare_left_desc": "每个模型单独申请密钥，文档翻半天还报错",
-    "compare_left_metric": "耗时 40min",
-    "compare_right_label": "AFTER",
-    "compare_right_title": "一个通行证",
-    "compare_right_desc": "Token Pass 统一接入，下拉选 Ergo 1.0 就能跑",
-    "compare_right_metric": "耗时 2min",
-    "compare_insight": "接入变简单了，但「选哪个」成了设计师的新功课。",
-    "highlight_emoji": "🎫",
+    "compare_left_label": "DIY",
+    "compare_left_title": "自己画四态",
+    "compare_left_desc": "每个团队重画思考/调工具/失败，用户每次重新学",
+    "compare_left_metric": "耗时 2 天",
+    "compare_right_label": "DETENT",
+    "compare_right_title": "组件直接复用",
+    "compare_right_desc": "流式输出和中断重试都封装好，接上就能用",
+    "compare_right_metric": "接入 30min",
+    "compare_insight": "省下来的是画图时间，要警惕的是所有 AI 产品长成同一张脸",
+    "highlight_emoji": "🧩",
     "accent_color": "ocean"
   },
-  "dudu_voice": "兜兜觉得这条容易被当成纯开发新闻，但「模型选择 UI 化」其实是设计师该提前想的事——别等列表长到 20 个才想信息架构。",
+  "dudu_voice": "兜兜其实有点矛盾——组件库让 AI 界面成熟得快，但也让偷懒变得更容易。真正该花心思的是失败态，不是主按钮颜色。",
   "meta": {
-    "day": 226,
-    "date": "2026-12-05",
-    "generated_at": "2026-12-05T19:28:45.192812Z",
+    "day": 227,
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T19:28:39.794547Z",
     "mode": "rss"
   },
   "briefing": []

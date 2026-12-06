@@ -1,5 +1,5 @@
 {
-  "day_count": 226,
+  "day_count": 227,
   "history": [
     {
       "day": 20,
@@ -1385,6 +1385,13 @@
       "date": "2026-12-05",
       "topic": "Amazon Ergo 1.0 is now available in Token Pass",
       "source": "Vercel Blog (v0)",
+      "mode": "rss"
+    },
+    {
+      "day": 227,
+      "date": "2026-12-06",
+      "topic": "Detent UI: React Components for Shadcn and AI Apps",
+      "source": "Hacker News (设计向)",
       "mode": "rss"
     }
   ],
