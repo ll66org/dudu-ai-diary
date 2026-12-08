@@ -1,5 +1,5 @@
 {
-  "day_count": 227,
+  "day_count": 229,
   "history": [
     {
       "day": 20,
@@ -1391,6 +1391,13 @@
       "day": 227,
       "date": "2026-12-06",
       "topic": "Detent UI: React Components for Shadcn and AI Apps",
+      "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 229,
+      "date": "2026-12-08",
+      "topic": "Cognitive Tax of Bad Design",
       "source": "Hacker News (设计向)",
       "mode": "rss"
     }

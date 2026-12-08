@@ -1,54 +1,36 @@
 [
   {
-    "title": "Detent UI: React Components for Shadcn and AI Apps",
-    "summary": "<p>Article URL: <a href=\"https://detentui.com\">https://detentui.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50786793\">https://news.ycombinator.com/item?id=50786793</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://detentui.com",
-    "published": "Sun, 06 Dec 2026 19:24:33 +0000",
+    "title": "Cognitive Tax of Bad Design",
+    "summary": "<p>Article URL: <a href=\"https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design\">https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50801889\">https://news.ycombinator.com/item?id=50801889</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design",
+    "published": "Mon, 07 Dec 2026 22:56:39 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "AI Agents Need an Operating System Designed Around Them",
-    "summary": "<p>Article URL: <a href=\"https://itsfoss.com/news/openeuler-as-agentic-os/\">https://itsfoss.com/news/openeuler-as-agentic-os/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50786730\">https://news.ycombinator.com/item?id=50786730</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
-    "url": "https://itsfoss.com/news/openeuler-as-agentic-os/",
-    "published": "Sun, 06 Dec 2026 19:18:19 +0000",
+    "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+    "summary": "<p>Hi everyone. I have several coding agents on my computer (Claude Code, Codex, Devin, Kiro, Antigravity, etc.), and switching between them got really annoying.<p>I don't really like tools that proxy your account out and put it into their own custom agent framework. I always feel that each vendor's official harness is probably the best for their own models, and switching to an external wrapper just feels uncomfortable. Plus Antigravity bans accounts for proxying anyway (which is honestly the ma",
+    "url": "https://github.com/EveningStudy/verre",
+    "published": "Mon, 07 Dec 2026 22:29:54 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Anthropic's AI coding boom pushed it to replace Git",
-    "summary": "<p>Article URL: <a href=\"https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12\">https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50786172\">https://news.ycombinator.com/item?id=50786172</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
-    "published": "Sun, 06 Dec 2026 18:26:54 +0000",
+    "title": "API design note: Avoiding the mutex trap",
+    "summary": "<p>Article URL: <a href=\"https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/\">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50801506\">https://news.ycombinator.com/item?id=50801506</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+    "published": "Mon, 07 Dec 2026 22:22:52 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Liquid-metal security device resists physical and AI-based cloning",
-    "summary": "<p>Article URL: <a href=\"https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html\">https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50786057\">https://news.ycombinator.com/item?id=50786057</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
-    "published": "Sun, 06 Dec 2026 18:15:39 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-    "summary": "<p>Article URL: <a href=\"https://opsh.dev/\">https://opsh.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785564\">https://news.ycombinator.com/item?id=50785564</a></p>\n<p>Points: 13</p>\n<p># Comments: 8</p>",
-    "url": "https://opsh.dev/",
-    "published": "Sun, 06 Dec 2026 17:20:26 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Ask HN: Worth switching back from Cursor to Antigravity",
-    "summary": "<p>I tried Google Antigravity early this year and the workflow felt chaotic-it often felt like playing whack-a-mole, where fixing one issue would bring others. And it becomes fine after I switched to Cursor because the flow and diffs felt much clearer and easier.<p>Lately, I am running into friction with Cursor's tighter usage limites on 3rd party models and heavily pushed Grok models.I heard Antigravity has improved a lot. For anyone who are working on AG, I wonder:<p>- is the agent workflow cl",
-    "url": "https://news.ycombinator.com/item?id=50784899",
-    "published": "Sun, 06 Dec 2026 16:07:40 +0000",
+    "title": "Show HN: Peakload – Practice system design on a deterministic simulator",
+    "summary": "<p>Article URL: <a href=\"https://peakload.dev\">https://peakload.dev</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50801051\">https://news.ycombinator.com/item?id=50801051</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://peakload.dev",
+    "published": "Mon, 07 Dec 2026 21:42:41 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
@@ -76,15 +58,6 @@
     "summary": "<h4>My audience doesn’t buy me happiness, but it’s my best investment to date</h4><figure><img alt=\"Made with Claude: sketch of person with price tag\" src=\"https://cdn-images-1.medium.com/max/1024/0*SiBLYyXReiiKPCqt.jpeg\" /><figcaption>Your followers are like a public price tag attached to you</figcaption></figure><h3>Follower count, aka the price tag everyone can see</h3><p>Nobody has ever asked to see my bank statement in a job interview. People are too polite for that. They don’t need to ask ",
     "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
     "published": "Tue, 01 Dec 2026 22:49:37 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
-    "summary": "<h3>Charting media literacy: how few are “few-barriers”</h3><h4>Teaching young generations to navigate misinformation starts with helping them to read it at all.</h4><figure><img alt=\"Isometric illustration of panels, the front one showing two purple bars on a baseline, with tags reading “Baseline”, “Angle” and “Shading”\" src=\"https://cdn-images-1.medium.com/max/1024/1*3lg2yliDKpI9EfY6G3Axew.jpeg\" /><figcaption>Cover image designed by the author</figcaption></figure><h4>Seeing is not reading.</h",
-    "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
-    "published": "Tue, 01 Dec 2026 11:50:45 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

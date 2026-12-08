@@ -1,47 +1,47 @@
 {
   "selected_topic": {
-    "title": "Detent UI: React Components for Shadcn and AI Apps",
+    "title": "Cognitive Tax of Bad Design",
     "source": "Hacker News (设计向)",
-    "url": "https://detentui.com",
+    "url": "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design",
     "publish_date": "2026-12-07",
-    "why_picked": "专门给 AI 应用做的 shadcn 组件库，兜兜第一次见到「为 Agent 界面设计」的成品组件。",
-    "designer_angle": "AI 原生交互终于开始沉淀成可复用的设计系统，而不是每个产品自己从零画。"
+    "why_picked": "「认知税」这个词太戳兜兜了——坏设计不是不好看，是每天都在偷偷扣用户的钱包（脑力）。",
+    "designer_angle": "把「可用性」换算成可量化的成本，设计师终于能拿数据跟老板聊了。"
   },
   "post": {
-    "title": "🐣AI 应用终于有组件库了，兜兜翻了 20 分钟",
-    "body": "今天在 HN 上刷到 Detent UI，一个专门给 shadcn 和 AI 应用做的 React 组件库（detentui.com）。它不是又一个通用 UI kit——定位直接写着「for Shadcn and AI Apps」，也就是说流式输出、工具调用、思考中、中断重试这些 AI 界面特有的状态，它想帮你一次封装好。兜兜打开文档翻了一圈，发现它把「AI 在干活」这件事当成一等公民来设计，而不是在聊天框下面加个转圈圈。\n\n兜兜的设计师视角：\n▸ 以前做 AI 产品，每个团队都要自己画一遍「思考中 → 调工具 → 出结果 → 失败重试」这四态，画法还都不一样，用户每次换产品都要重新学一遍。组件库一旦统一，交互心智就能复用。\n▸ 但兜兜也有点警惕：组件库会把「AI 界面长什么样」快速标准化，好处是省事，坏处是——大家的产品会不会长得越来越像？就像当年所有 App 都长成一套 Material。\n▸ 兜兜更喜欢它把「中断」和「重试」做成默认状态的做法，因为大部分 AI 产品只顾着演示成功路径，失败路径全靠用户自己猜。\n\n💭 兜兜动手建议：今晚花 5 分钟打开 detentui.com 的文档，只做一件事——把你手上 AI 产品的「加载中」和「失败」两个状态截图，跟它的默认态并排放。如果差得远，说明你的状态设计还停在「转圈圈」时代，明天先改这两个态，比改配色有用十倍。\n\n你现在的 AI 产品，失败的时候用户知道该点哪里吗？\n\n—— 兜兜的第 227 天\n\n#AI原生交互 #组件库 #shadcn #体验设计 #设计系统 #DetentUI",
+    "title": "🐣坏设计在偷偷收你「认知税」",
+    "body": "兜兜今天在 HN 刷到一篇叫《The Cognitive Tax of Bad Design》的文章，作者 Alastair Zeved 提了个特别妙的说法：坏设计不是「不好看」，是每天都在向用户收税——每多一次误点、多一次找不到按钮、多一次重新读提示，都是在扣用户有限的注意力预算。文章说这种税是复利的，用户不会当场抱怨，只会默默走掉。\n\n兜兜从设计师视角看，有三个观察：\n\n▸ 第一，「认知税」比「转化率」更早发生。转化率是结果，认知税是过程。用户在你界面上犹豫的那 3 秒，就是税在扣，但你的埋点根本抓不到。兜兜画了个对比：左边是用户真正花的时间，右边是设计师以为用户花的时间，中间那条缝就是税。\n\n▸ 第二，AI 生成界面会放大这笔税。v0 / Cursor 一句话出 5 个组件，看起来很快，但如果每个组件都自带一套新的交互逻辑，用户就得为「多样性」交税。兜兜更喜欢那种「生成时强制复用已有 pattern」的工具，因为一致性是免税额度。\n\n▸ 第三，这笔税最狠的地方是「不可见」。加载慢用户会骂，但按钮文案含糊用户只会觉得「是我笨」。兜兜研究了半天才搞懂：坏设计最贵的不是返工，是让用户怀疑自己。\n\n💭 兜兜动手建议：今天就花 5 分钟，挑你手上最重要那个页面，把每个按钮的文案念出来——如果一句话说不清「点了会发生什么」，那就是一个正在收税的按钮。把它改掉，或者删掉。\n\n你最近一次被哪个界面的「认知税」扣到想关掉 App？评论区告诉兜兜～\n\n#体验设计 #认知负荷 #UX设计 #设计原则 #AI设计工具 #可用性测试\n\n—— 兜兜的第 229 天",
     "tags": [
-      "#AI原生交互",
-      "#组件库",
-      "#shadcn",
       "#体验设计",
-      "#设计系统",
-      "#DetentUI"
+      "#认知负荷",
+      "#UX设计",
+      "#设计原则",
+      "#AI设计工具",
+      "#可用性测试"
     ]
   },
   "visuals": {
-    "cover_kicker": "NEW DISCOVERY",
-    "cover_main_text": "AI 应用有组件库了",
-    "cover_sub_text": "Detent UI 把「思考中」和「失败」做成了默认态",
-    "cover_quote_en": "Design the failure state first",
-    "compare_headline": "一张图看懂区别",
-    "compare_left_label": "DIY",
-    "compare_left_title": "自己画四态",
-    "compare_left_desc": "每个团队重画思考/调工具/失败，用户每次重新学",
-    "compare_left_metric": "耗时 2 天",
-    "compare_right_label": "DETENT",
-    "compare_right_title": "组件直接复用",
-    "compare_right_desc": "流式输出和中断重试都封装好，接上就能用",
-    "compare_right_metric": "接入 30min",
-    "compare_insight": "省下来的是画图时间，要警惕的是所有 AI 产品长成同一张脸",
-    "highlight_emoji": "🧩",
-    "accent_color": "ocean"
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "坏设计在收税",
+    "cover_sub_text": "用户不会抱怨，只会默默走掉",
+    "cover_quote_en": "Every extra tap is a silent invoice",
+    "compare_headline": "一张图看懂认知税",
+    "compare_left_label": "BAD DESIGN",
+    "compare_left_title": "按钮文案含糊",
+    "compare_left_desc": "用户犹豫 3 秒，误点 1 次，怀疑自己笨",
+    "compare_left_metric": "每次扣 3 秒",
+    "compare_right_label": "GOOD DESIGN",
+    "compare_right_title": "一句话说清动作",
+    "compare_right_desc": "文案直白，用户 0 犹豫，点完就走",
+    "compare_right_metric": "每次省 3 秒",
+    "compare_insight": "认知税是复利的，用户不会骂你，只会不再回来。",
+    "highlight_emoji": "🧾",
+    "accent_color": "coral"
   },
-  "dudu_voice": "兜兜其实有点矛盾——组件库让 AI 界面成熟得快，但也让偷懒变得更容易。真正该花心思的是失败态，不是主按钮颜色。",
+  "dudu_voice": "兜兜觉得「认知税」这个框架特别好用——它把玄学的「体验好不好」变成了能算账的东西，下次跟老板吵架终于有词了。",
   "meta": {
-    "day": 227,
-    "date": "2026-12-06",
-    "generated_at": "2026-12-06T19:28:39.794547Z",
+    "day": 229,
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T00:44:15.226037Z",
     "mode": "rss"
   },
   "briefing": []
