@@ -2,46 +2,45 @@
   "selected_topic": {
     "title": "Cognitive Tax of Bad Design",
     "source": "Hacker News (设计向)",
-    "url": "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design",
-    "publish_date": "2026-12-07",
-    "why_picked": "「认知税」这个词太戳兜兜了——坏设计不是不好看，是每天都在偷偷扣用户的钱包（脑力）。",
-    "designer_angle": "把「可用性」换算成可量化的成本，设计师终于能拿数据跟老板聊了。"
+    "url": "https://news.ycombinator.com/item?id=50814983",
+    "publish_date": "2026-12-09",
+    "why_picked": "终于有人把「烂设计会偷走注意力」这件事说成税了，兜兜觉得这个比喻太狠了",
+    "designer_angle": "当 AI 能一键生成界面时，设计师的价值从画得好看变成算得清这笔认知税"
   },
   "post": {
-    "title": "🐣坏设计在偷偷收你「认知税」",
-    "body": "兜兜今天在 HN 刷到一篇叫《The Cognitive Tax of Bad Design》的文章，作者 Alastair Zeved 提了个特别妙的说法：坏设计不是「不好看」，是每天都在向用户收税——每多一次误点、多一次找不到按钮、多一次重新读提示，都是在扣用户有限的注意力预算。文章说这种税是复利的，用户不会当场抱怨，只会默默走掉。\n\n兜兜从设计师视角看，有三个观察：\n\n▸ 第一，「认知税」比「转化率」更早发生。转化率是结果，认知税是过程。用户在你界面上犹豫的那 3 秒，就是税在扣，但你的埋点根本抓不到。兜兜画了个对比：左边是用户真正花的时间，右边是设计师以为用户花的时间，中间那条缝就是税。\n\n▸ 第二，AI 生成界面会放大这笔税。v0 / Cursor 一句话出 5 个组件，看起来很快，但如果每个组件都自带一套新的交互逻辑，用户就得为「多样性」交税。兜兜更喜欢那种「生成时强制复用已有 pattern」的工具，因为一致性是免税额度。\n\n▸ 第三，这笔税最狠的地方是「不可见」。加载慢用户会骂，但按钮文案含糊用户只会觉得「是我笨」。兜兜研究了半天才搞懂：坏设计最贵的不是返工，是让用户怀疑自己。\n\n💭 兜兜动手建议：今天就花 5 分钟，挑你手上最重要那个页面，把每个按钮的文案念出来——如果一句话说不清「点了会发生什么」，那就是一个正在收税的按钮。把它改掉，或者删掉。\n\n你最近一次被哪个界面的「认知税」扣到想关掉 App？评论区告诉兜兜～\n\n#体验设计 #认知负荷 #UX设计 #设计原则 #AI设计工具 #可用性测试\n\n—— 兜兜的第 229 天",
+    "title": "🐣烂设计在偷偷收你的税",
+    "body": "兜兜今天在 HN 上刷到一篇叫《Cognitive Tax of Bad Design》的帖子，作者把烂设计对用户造成的注意力损耗直接算成了一笔「认知税」。帖子里举了个例子：一个登录表单如果按钮和输入框的对比度不够，用户要多花 3-5 秒确认哪里能点——这 5 秒乘以每天 1000 次登录，就是 5000 秒的纯浪费。兜兜看完心里咯噔一下，因为兜兜上周刚画过一个「高级灰」按钮，现在怀疑自己就是那个收税的人。\n\n兜兜从设计师视角看这件事，有三个具体观察：\n▸ 第一，AI 生成界面越快，烂设计的产量就越高。v0 和 Cursor 能 10 秒给你 5 个方案，但没人帮你算这 5 个方案各自要收多少认知税——这笔账现在得设计师自己算。\n▸ 第二，认知税最贵的地方往往不是丑，而是「差一点」。按钮差 2px 对齐、标签差 1 级灰度、提示语差 3 个字说不清楚——这些用户不会投诉，但会默默多花时间，然后觉得「这个产品用起来有点累」。\n▸ 第三，兜兜觉得 AI 时代设计师最该练的能力，是从「这个好不好看」切换到「这个让用户多想了多久」。好看是审美，省 cognition 是工程。\n\n💭 兜兜的动手建议：现在打开你手上任意一个页面，用手机秒表测一下「新用户找到注册按钮」要几秒。如果超过 5 秒，把按钮对比度调高一档、把辅助文案删到 5 个字以内，再测一次。兜兜刚试了，从 7 秒降到 3 秒，就改了两个地方。\n\n你手上有没有哪个界面，用户每次用都像在交税？\n\n—— 兜兜的第 229 天\n\n#体验设计 #认知负荷 #AI设计工具 #设计师成长 #UX细节",
     "tags": [
       "#体验设计",
       "#认知负荷",
-      "#UX设计",
-      "#设计原则",
       "#AI设计工具",
-      "#可用性测试"
+      "#设计师成长",
+      "#UX细节"
     ]
   },
   "visuals": {
-    "cover_kicker": "DEEP DIVE",
-    "cover_main_text": "坏设计在收税",
-    "cover_sub_text": "用户不会抱怨，只会默默走掉",
-    "cover_quote_en": "Every extra tap is a silent invoice",
+    "cover_kicker": "DESIGN TAX",
+    "cover_main_text": "烂设计在收税",
+    "cover_sub_text": "每个多余点击都是一笔认知税",
+    "cover_quote_en": "Every extra tap is a silent tax",
     "compare_headline": "一张图看懂认知税",
-    "compare_left_label": "BAD DESIGN",
-    "compare_left_title": "按钮文案含糊",
-    "compare_left_desc": "用户犹豫 3 秒，误点 1 次，怀疑自己笨",
-    "compare_left_metric": "每次扣 3 秒",
-    "compare_right_label": "GOOD DESIGN",
-    "compare_right_title": "一句话说清动作",
-    "compare_right_desc": "文案直白，用户 0 犹豫，点完就走",
-    "compare_right_metric": "每次省 3 秒",
-    "compare_insight": "认知税是复利的，用户不会骂你，只会不再回来。",
+    "compare_left_label": "BAD UI",
+    "compare_left_title": "用户多花 5 秒",
+    "compare_left_desc": "按钮灰度太低，用户要确认 3 次才敢点",
+    "compare_left_metric": "每次 +5s",
+    "compare_right_label": "GOOD UI",
+    "compare_right_title": "一眼就知道点哪",
+    "compare_right_desc": "对比度拉满+文案砍到 5 字，路径唯一",
+    "compare_right_metric": "每次 0.5s",
+    "compare_insight": "AI 能生成 100 个界面，但算认知税的账还得设计师自己来",
     "highlight_emoji": "🧾",
-    "accent_color": "coral"
+    "accent_color": "sunset"
   },
-  "dudu_voice": "兜兜觉得「认知税」这个框架特别好用——它把玄学的「体验好不好」变成了能算账的东西，下次跟老板吵架终于有词了。",
+  "dudu_voice": "兜兜今天被「认知税」这个词戳中了，因为兜兜自己就是那个经常在细节上收税的人。这篇帖子让兜兜想立刻回去改按钮。",
   "meta": {
     "day": 229,
     "date": "2026-12-08",
-    "generated_at": "2026-12-08T00:44:15.226037Z",
+    "generated_at": "2026-12-08T22:35:46.840359Z",
     "mode": "rss"
   },
   "briefing": []

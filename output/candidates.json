@@ -1,73 +1,154 @@
 [
   {
-    "title": "Cognitive Tax of Bad Design",
-    "summary": "<p>Article URL: <a href=\"https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design\">https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50801889\">https://news.ycombinator.com/item?id=50801889</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://alastairzeved.substack.com/p/the-cognitive-tax-of-bad-design",
-    "published": "Mon, 07 Dec 2026 22:56:39 +0000",
+    "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/MalwareTechBlog/status/2127499221330960818\">https://twitter.com/MalwareTechBlog/status/2127499221330960818</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50815648\">https://news.ycombinator.com/item?id=50815648</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
+    "published": "Tue, 08 Dec 2026 22:34:12 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
-    "summary": "<p>Hi everyone. I have several coding agents on my computer (Claude Code, Codex, Devin, Kiro, Antigravity, etc.), and switching between them got really annoying.<p>I don't really like tools that proxy your account out and put it into their own custom agent framework. I always feel that each vendor's official harness is probably the best for their own models, and switching to an external wrapper just feels uncomfortable. Plus Antigravity bans accounts for proxying anyway (which is honestly the ma",
-    "url": "https://github.com/EveningStudy/verre",
-    "published": "Mon, 07 Dec 2026 22:29:54 +0000",
+    "title": "Did Galileo design a four-lens telescope decades before anyone else?",
+    "summary": "<p>Article URL: <a href=\"https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427\">https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50815224\">https://news.ycombinator.com/item?id=50815224</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427",
+    "published": "Tue, 08 Dec 2026 21:56:24 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "API design note: Avoiding the mutex trap",
-    "summary": "<p>Article URL: <a href=\"https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/\">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50801506\">https://news.ycombinator.com/item?id=50801506</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
-    "published": "Mon, 07 Dec 2026 22:22:52 +0000",
+    "title": "Ask HN: Have you given up on privacy to use AI?",
+    "summary": "<p>Hi everyone.<p>First of all, I am not a full-time or professional developer. I use AI quite a lot for research, features like ChatGPT dots for daily website checking for job offers/deals, general chat, and the like. I also use it to vibe code small utilities I sometimes want/need for personal projects.<p>I am from a European country and don't earn a lot of money, so buying a 5k machine to run my own private AI/agents is out of the question.<p>As I've come to learn more and more about the lack",
+    "url": "https://news.ycombinator.com/item?id=50814983",
+    "published": "Tue, 08 Dec 2026 21:38:23 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Show HN: Peakload – Practice system design on a deterministic simulator",
-    "summary": "<p>Article URL: <a href=\"https://peakload.dev\">https://peakload.dev</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50801051\">https://news.ycombinator.com/item?id=50801051</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://peakload.dev",
-    "published": "Mon, 07 Dec 2026 21:42:41 +0000",
+    "title": "System Design Basics – Kafka vs. RabbitMQ: Log vs. Queue, and How to Choose?",
+    "summary": "<p>Article URL: <a href=\"https://javarevisited.substack.com/p/system-design-basics-kafka-vs-rabbitmq\">https://javarevisited.substack.com/p/system-design-basics-kafka-vs-rabbitmq</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814935\">https://news.ycombinator.com/item?id=50814935</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "url": "https://javarevisited.substack.com/p/system-design-basics-kafka-vs-rabbitmq",
+    "published": "Tue, 08 Dec 2026 21:34:45 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Missing trash cans, shifting norms",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*1y8BdKcDWdqsKTubKTH4kQ.png\" width=\"5459\" /></a></p><p class=\"medium-feed-snippet\">On the expiration date of design, and why we&#x2019;re asked not to eat while walking</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/why-japan-has-started-asking-",
-    "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
-    "published": "Wed, 02 Dec 2026 22:15:36 GMT",
+    "title": "With the death of ECC, we lost the beauty and UX of cryptography",
+    "summary": "<p>Article URL: <a href=\"https://pqc.wtf/sizes\">https://pqc.wtf/sizes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814717\">https://news.ycombinator.com/item?id=50814717</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "url": "https://pqc.wtf/sizes",
+    "published": "Tue, 08 Dec 2026 21:17:19 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Reflex Workflows",
+    "summary": "<p>\n            Build AI workflows into the software that runs your business\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/reflex-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1348857?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/reflex-5",
+    "published": "2026-12-07T16:01:36-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Giving new grads tokens to build the future",
+    "summary": "<p>The people who will build the future with AI are still in the classroom.</p><p>News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact.</p><p>AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at their f",
+    "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "Gemini Nano Banana 3 now available on AI Gateway",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/gemini-nano-banana-3\">Gemini Nano Banana 3</a> from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use <code>generateText</code> or <code>streamText</code> in <a href=\"https://ai-sdk.dev/docs/ai-sdk-core/generating-text\">AI SDK</a> to receive the generated image as a file.</p><p>Set the output size (<code>1K<",
+    "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "Muse Ember 1.1 now available on AI Gateway for free",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/meta/muse-ember-1.1\">Muse Ember 1.1</a> from <a href=\"https://vercel.com/ai-gateway/models/providers/meta\">Meta</a>, previously available in stealth as <code>stealth/tinsel-alpha</code>, is now available on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>, free to use through Tuesday, December 15.</p><p>It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents ru",
+    "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "A redesigned Security view for your Lovable projects",
+    "summary": "The Security view has a new design. See what Lovable has checked, start with the critical findings, and test each fix before you publish.",
+    "url": "https://lovable.dev/blog/redesigned-security-view",
+    "published": "Tue, 08 Dec 2026 14:00:00 GMT",
+    "source": "Lovable Blog",
+    "source_weight": "medium",
+    "category": "design_tools"
+  },
+  {
+    "title": "Why your design conversations with leadership need to be brilliant and short",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*Kq2vQy1N43M89l1ltj2ufA.jpeg\" width=\"2950\" /></a></p><p class=\"medium-feed-snippet\">The most important communication skill for designers: when to stop talking</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/why-your-design-conv",
+    "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+    "published": "Tue, 08 Dec 2026 12:13:28 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "Say it out loud: The answer to one of design’s most pressing problems",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1346/1*W-xnnLMMzGs7uvs0CFql3Q.png\" width=\"1346\" /></a></p><p class=\"medium-feed-snippet\">How the ironies of automation are changing design, and how to solve it</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/say-it-out-loud-the-answer-to-one-",
-    "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
-    "published": "Tue, 01 Dec 2026 22:49:53 GMT",
+    "title": "Is the way organisations think the next frontier of design?",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1619/1*XYw0xVbNgVzfz2vmEPnw8Q.png\" width=\"1619\" /></a></p><p class=\"medium-feed-snippet\">As AI becomes a participant in how we think, perhaps some of the most exciting design opportunities lie beyond the products, services and&#x2026;</p><p class=\"medium-feed-lin",
+    "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+    "published": "Tue, 08 Dec 2026 12:13:18 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "You’re living in a networking event that never ends",
-    "summary": "<h4>My audience doesn’t buy me happiness, but it’s my best investment to date</h4><figure><img alt=\"Made with Claude: sketch of person with price tag\" src=\"https://cdn-images-1.medium.com/max/1024/0*SiBLYyXReiiKPCqt.jpeg\" /><figcaption>Your followers are like a public price tag attached to you</figcaption></figure><h3>Follower count, aka the price tag everyone can see</h3><p>Nobody has ever asked to see my bank statement in a job interview. People are too polite for that. They don’t need to ask ",
-    "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
-    "published": "Tue, 01 Dec 2026 22:49:37 GMT",
+    "title": "Why people ignore emergency alerts: writing for the exhausted",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2126/1*rtf6OniX_oO1az14Q-ly4Q.jpeg\" width=\"2126\" /></a></p><p class=\"medium-feed-snippet\">Writing for fear, uncertainty, and the end of the world.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exh",
+    "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+    "published": "Tue, 08 Dec 2026 12:12:54 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-    "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-    "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-    "published": "Tue, 01 Dec 2026 10:00:00 GMT",
+    "title": "How To Make Your Design System Documentation AI-Ready",
+    "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+    "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "published": "Tue, 08 Dec 2026 10:00:00 GMT",
     "source": "Smashing Magazine",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Why businesses should hire a Lovable partner to build custom software",
+    "summary": "Lovable puts fully custom software within reach, and you don't have to build it alone. Learn how the Lovable Partner Program works and how to hire a certified partner.",
+    "url": "https://lovable.dev/blog/why-businesses-should-hire-a-lovable-partner",
+    "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "source": "Lovable Blog",
+    "source_weight": "medium",
+    "category": "design_tools"
+  },
+  {
+    "title": "Designing disagreement, embracing AI, 2026 design awards",
+    "summary": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?sk=ff400677ea49e86293b78f2294b64cc9\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*PHgNDANV0Bp3ODyG.png\" /></a></figure><p>“We have become very good at designing technology that understands our intentions and adapts to our preferences. But what happens when that same logic extends to the way we think? When everything around us i",
+    "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+    "published": "Tue, 08 Dec 2026 05:27:49 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "The human-centered approach designers bring to AI evals",
+    "summary": "<h4>If we know users best, shouldn’t we have a say in how we assess AI systems’ reliability?</h4><figure><img alt=\"Cover illustration for “Why AI evals need designers’ unique POV,” showing a UX designer leading an AI evaluation discussion with an AI robot, a developer, and a product manager around a table, highlighting the importance of including designers and a human-centered perspective in AI evals.\" src=\"https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png\" /></figure><p>AI e",
+    "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+    "published": "Tue, 08 Dec 2026 05:16:33 GMT",
+    "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
@@ -76,15 +157,6 @@
     "summary": "<h4>In 2019 I argued that adaptability at the grass-roots level outlives rule from the top. LLMs could serve either side, depending on us.</h4><figure><img alt=\"Illustration based on Melpomene and Thalia, muses of tragedy and comedy\" src=\"https://cdn-images-1.medium.com/max/1024/1*jlrdCvTgqlaD9IIzUs9Irw.png\" /><figcaption>Are we heading for tragedy or will we flourish?</figcaption></figure><p>In my previous few articles I have hinted at going back to exploring whether design systems could become",
     "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
     "published": "Thu, 03 Dec 2026 22:02:20 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "We trust AI now. We just want someone to blame when it’s wrong.",
-    "summary": "<figure><img alt=\"An illustration of a human figure positioned to absorb the impact of a smoothly running AI system, evoking a moral crumple zone.\" src=\"https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg\" /><figcaption><em>We keep a human in the loop so the blame has a body to land on.</em></figcaption></figure><h4>Usage went up. Trust went down. What actually changed is who we expect to answer when it’s wrong.</h4><p>In 2025, <a href=\"https://medium.com/@danmaccarone/we-trus",
-    "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
-    "published": "Thu, 03 Dec 2026 11:49:19 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
