@@ -1,5 +1,5 @@
 {
-  "day_count": 229,
+  "day_count": 231,
   "history": [
     {
       "day": 20,
@@ -1406,6 +1406,13 @@
       "date": "2026-12-08",
       "topic": "Cognitive Tax of Bad Design",
       "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 231,
+      "date": "2026-12-10",
+      "topic": "Temp love: why de-slopping comes too late",
+      "source": "UX Collective",
       "mode": "rss"
     }
   ],

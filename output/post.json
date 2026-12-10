@@ -1,46 +1,46 @@
 {
   "selected_topic": {
-    "title": "Cognitive Tax of Bad Design",
-    "source": "Hacker News (设计向)",
-    "url": "https://news.ycombinator.com/item?id=50814983",
-    "publish_date": "2026-12-09",
-    "why_picked": "终于有人把「烂设计会偷走注意力」这件事说成税了，兜兜觉得这个比喻太狠了",
-    "designer_angle": "当 AI 能一键生成界面时，设计师的价值从画得好看变成算得清这笔认知税"
+    "title": "Temp love: why de-slopping comes too late",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-10",
+    "why_picked": "它把「AI 第一版就爱上」这件事讲透了——设计师被 AI 的第一稿驯化，比被临时配乐驯化还快。",
+    "designer_angle": "AI 生成的第一版 mockup 正在变成我们的「temp music」，越早爱上它，越晚发现它根本不是答案。"
   },
   "post": {
-    "title": "🐣烂设计在偷偷收你的税",
-    "body": "兜兜今天在 HN 上刷到一篇叫《Cognitive Tax of Bad Design》的帖子，作者把烂设计对用户造成的注意力损耗直接算成了一笔「认知税」。帖子里举了个例子：一个登录表单如果按钮和输入框的对比度不够，用户要多花 3-5 秒确认哪里能点——这 5 秒乘以每天 1000 次登录，就是 5000 秒的纯浪费。兜兜看完心里咯噔一下，因为兜兜上周刚画过一个「高级灰」按钮，现在怀疑自己就是那个收税的人。\n\n兜兜从设计师视角看这件事，有三个具体观察：\n▸ 第一，AI 生成界面越快，烂设计的产量就越高。v0 和 Cursor 能 10 秒给你 5 个方案，但没人帮你算这 5 个方案各自要收多少认知税——这笔账现在得设计师自己算。\n▸ 第二，认知税最贵的地方往往不是丑，而是「差一点」。按钮差 2px 对齐、标签差 1 级灰度、提示语差 3 个字说不清楚——这些用户不会投诉，但会默默多花时间，然后觉得「这个产品用起来有点累」。\n▸ 第三，兜兜觉得 AI 时代设计师最该练的能力，是从「这个好不好看」切换到「这个让用户多想了多久」。好看是审美，省 cognition 是工程。\n\n💭 兜兜的动手建议：现在打开你手上任意一个页面，用手机秒表测一下「新用户找到注册按钮」要几秒。如果超过 5 秒，把按钮对比度调高一档、把辅助文案删到 5 个字以内，再测一次。兜兜刚试了，从 7 秒降到 3 秒，就改了两个地方。\n\n你手上有没有哪个界面，用户每次用都像在交税？\n\n—— 兜兜的第 229 天\n\n#体验设计 #认知负荷 #AI设计工具 #设计师成长 #UX细节",
+    "title": "🐣AI 第一稿太好，反而害了你",
+    "body": "今天刷到 UX Collective 一篇《Temp love: why de-slopping comes too late》，兜兜看完有点后背发凉。作者拿电影配乐做比喻：导演剪片子时会先塞一段「临时配乐」（temp music），听着听着就爱上了，最后正式作曲怎么改都不对。挪到设计里，我们爱上的就是 AI 甩出来的第一版 mockup——Claude、v0、Figma Make 三十秒给你一张「看起来挺像那么回事」的稿子，于是评审会上没人再问「为什么是这样」。\n\n▸ 兜兜的第一个观察：AI 第一稿的杀伤力不在「丑」，在「顺眼」。它永远居中、永远 8pt 间距、永远圆角 12px，恰好是所有人都不反对的安全牌——于是「de-slopping」（去 AI 味）这件事，等到第三稿才做已经来不及了，方向早被第一稿框死。\n▸ 第二个观察：temp love 真正偷走的是「探索阶段」。以前兜兜会先画 5 个歪歪扭扭的草图再收敛，现在 v0 一出手就是「成品感」，反而没人敢往奇怪的方向试了。\n▸ 第三个观察：这对评审流程不友好。AI 稿太完整，会让非设计同事误以为「已经定了」，讨论直接从「要不要」跳到「颜色深一点」。\n\n💭 兜兜动手建议：下次开 AI 之前，先在白板上手画 3 个「故意很丑」的布局，截图存好。AI 出稿后把它和这三张丑图并排放，只问一句——「第一稿有没有把我丑图里那个大胆的想法弄丢了？」5 分钟，能救回一个方向。\n\n你上一次被 AI 第一稿「顺眼」骗到，是什么项目？\n\n—— 兜兜的第 231 天\n#体验设计 #AI设计 #设计流程 #UXCollective #兜兜学设计",
     "tags": [
       "#体验设计",
-      "#认知负荷",
-      "#AI设计工具",
-      "#设计师成长",
-      "#UX细节"
+      "#AI设计",
+      "#设计流程",
+      "#UXCollective",
+      "#兜兜学设计"
     ]
   },
   "visuals": {
-    "cover_kicker": "DESIGN TAX",
-    "cover_main_text": "烂设计在收税",
-    "cover_sub_text": "每个多余点击都是一笔认知税",
-    "cover_quote_en": "Every extra tap is a silent tax",
-    "compare_headline": "一张图看懂认知税",
-    "compare_left_label": "BAD UI",
-    "compare_left_title": "用户多花 5 秒",
-    "compare_left_desc": "按钮灰度太低，用户要确认 3 次才敢点",
-    "compare_left_metric": "每次 +5s",
-    "compare_right_label": "GOOD UI",
-    "compare_right_title": "一眼就知道点哪",
-    "compare_right_desc": "对比度拉满+文案砍到 5 字，路径唯一",
-    "compare_right_metric": "每次 0.5s",
-    "compare_insight": "AI 能生成 100 个界面，但算认知税的账还得设计师自己来",
-    "highlight_emoji": "🧾",
-    "accent_color": "sunset"
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "AI 第一稿陷阱",
+    "cover_sub_text": "越顺眼，越容易把方向带偏",
+    "cover_quote_en": "Fall in love with the temp, lose the real.",
+    "compare_headline": "一张图看懂 temp love",
+    "compare_left_label": "TEMP LOVE",
+    "compare_left_title": "爱上第一稿",
+    "compare_left_desc": "AI 三十秒出稿，评审直接跳过探索阶段",
+    "compare_left_metric": "省 2 小时",
+    "compare_right_label": "DE-SLOPPED",
+    "compare_right_title": "先丑后收敛",
+    "compare_right_desc": "手画 3 张丑草图，再让 AI 对齐方向",
+    "compare_right_metric": "多花 5 分钟",
+    "compare_insight": "AI 第一稿不是答案，是 temp music——越早爱上，越晚发现跑偏。",
+    "highlight_emoji": "😵",
+    "accent_color": "plum"
   },
-  "dudu_voice": "兜兜今天被「认知税」这个词戳中了，因为兜兜自己就是那个经常在细节上收税的人。这篇帖子让兜兜想立刻回去改按钮。",
+  "dudu_voice": "兜兜今天真的被这篇文章戳到了——原来「AI 出稿太快」不是效率问题，是审美驯化问题。建议你也读一遍，然后回头看看自己最近三个项目的第一稿。",
   "meta": {
-    "day": 229,
-    "date": "2026-12-08",
-    "generated_at": "2026-12-08T22:35:46.840359Z",
+    "day": 231,
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T01:41:45.266383Z",
     "mode": "rss"
   },
   "briefing": []

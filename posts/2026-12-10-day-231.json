@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Temp love: why de-slopping comes too late",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-10",
+    "why_picked": "它把「AI 第一版就爱上」这件事讲透了——设计师被 AI 的第一稿驯化，比被临时配乐驯化还快。",
+    "designer_angle": "AI 生成的第一版 mockup 正在变成我们的「temp music」，越早爱上它，越晚发现它根本不是答案。"
+  },
+  "post": {
+    "title": "🐣AI 第一稿太好，反而害了你",
+    "body": "今天刷到 UX Collective 一篇《Temp love: why de-slopping comes too late》，兜兜看完有点后背发凉。作者拿电影配乐做比喻：导演剪片子时会先塞一段「临时配乐」（temp music），听着听着就爱上了，最后正式作曲怎么改都不对。挪到设计里，我们爱上的就是 AI 甩出来的第一版 mockup——Claude、v0、Figma Make 三十秒给你一张「看起来挺像那么回事」的稿子，于是评审会上没人再问「为什么是这样」。\n\n▸ 兜兜的第一个观察：AI 第一稿的杀伤力不在「丑」，在「顺眼」。它永远居中、永远 8pt 间距、永远圆角 12px，恰好是所有人都不反对的安全牌——于是「de-slopping」（去 AI 味）这件事，等到第三稿才做已经来不及了，方向早被第一稿框死。\n▸ 第二个观察：temp love 真正偷走的是「探索阶段」。以前兜兜会先画 5 个歪歪扭扭的草图再收敛，现在 v0 一出手就是「成品感」，反而没人敢往奇怪的方向试了。\n▸ 第三个观察：这对评审流程不友好。AI 稿太完整，会让非设计同事误以为「已经定了」，讨论直接从「要不要」跳到「颜色深一点」。\n\n💭 兜兜动手建议：下次开 AI 之前，先在白板上手画 3 个「故意很丑」的布局，截图存好。AI 出稿后把它和这三张丑图并排放，只问一句——「第一稿有没有把我丑图里那个大胆的想法弄丢了？」5 分钟，能救回一个方向。\n\n你上一次被 AI 第一稿「顺眼」骗到，是什么项目？\n\n—— 兜兜的第 231 天\n#体验设计 #AI设计 #设计流程 #UXCollective #兜兜学设计",
+    "tags": [
+      "#体验设计",
+      "#AI设计",
+      "#设计流程",
+      "#UXCollective",
+      "#兜兜学设计"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "AI 第一稿陷阱",
+    "cover_sub_text": "越顺眼，越容易把方向带偏",
+    "cover_quote_en": "Fall in love with the temp, lose the real.",
+    "compare_headline": "一张图看懂 temp love",
+    "compare_left_label": "TEMP LOVE",
+    "compare_left_title": "爱上第一稿",
+    "compare_left_desc": "AI 三十秒出稿，评审直接跳过探索阶段",
+    "compare_left_metric": "省 2 小时",
+    "compare_right_label": "DE-SLOPPED",
+    "compare_right_title": "先丑后收敛",
+    "compare_right_desc": "手画 3 张丑草图，再让 AI 对齐方向",
+    "compare_right_metric": "多花 5 分钟",
+    "compare_insight": "AI 第一稿不是答案，是 temp music——越早爱上，越晚发现跑偏。",
+    "highlight_emoji": "😵",
+    "accent_color": "plum"
+  },
+  "dudu_voice": "兜兜今天真的被这篇文章戳到了——原来「AI 出稿太快」不是效率问题，是审美驯化问题。建议你也读一遍，然后回头看看自己最近三个项目的第一稿。",
+  "meta": {
+    "day": 231,
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T01:41:45.266383Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

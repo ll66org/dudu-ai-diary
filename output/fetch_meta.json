@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-08T22:35:41.218117Z",
-  "total_candidates": 21,
+  "fetched_at": "2026-12-10T01:41:39.009800Z",
+  "total_candidates": 11,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 3,
+      "found": 1,
       "total": 100
     },
     "Cursor Changelog": {
@@ -23,7 +23,7 @@
       "total": 0
     },
     "Lovable Blog": {
-      "found": 2,
+      "found": 0,
       "total": 181
     },
     "Bolt (StackBlitz) Blog": {
@@ -31,11 +31,11 @@
       "total": 66
     },
     "Smashing Magazine": {
-      "found": 1,
+      "found": 2,
       "total": 40
     },
     "UX Collective": {
-      "found": 9,
+      "found": 8,
       "total": 10
     },
     "Designer News": {
@@ -51,11 +51,11 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 5,
-      "total": 20
+      "found": 0,
+      "total": 0
     },
     "Product Hunt": {
-      "found": 1,
+      "found": 0,
       "total": 50
     },
     "Designer News (AI Design)": {
@@ -64,23 +64,23 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 229,
-  "today_date": "2026-12-08",
+  "dudu_day": 231,
+  "today_date": "2026-12-10",
   "used_titles": [
-    "Stream a Vercel Sandbox desktop to your browser",
     "Ask HN: How to generate a good design with Agents?",
     "Show HN: Terminal UI Examples and Themes",
     "The designer you can’t afford to cut",
     "Amazon Ergo 1.0 is now available in Token Pass",
     "Detent UI: React Components for Shadcn and AI Apps",
+    "Cognitive Tax of Bad Design",
     "Cognitive Tax of Bad Design"
   ],
   "used_tools": [
-    "Vercel Blog (v0)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
     "UX Collective",
     "Vercel Blog (v0)",
+    "Hacker News (设计向)",
     "Hacker News (设计向)",
     "Hacker News (设计向)"
   ],
