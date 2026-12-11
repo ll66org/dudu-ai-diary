@@ -1,0 +1,48 @@
+{
+  "selected_topic": {
+    "title": "AI slop has an author",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-11",
+    "why_picked": "兜兜昨天还在想「de-slopping」为啥总来得太晚，今天这篇直接把板子打到了「作者」身上，接得上。",
+    "designer_angle": "AI 垃圾不是模型吐出来的，是有人按了「发布」——设计师要认领自己那一票。"
+  },
+  "post": {
+    "title": "🐣AI 垃圾有作者，署名是你",
+    "body": "兜兜今天在 UX Collective 读到一篇标题很扎心的文章：《AI slop has an author》。它没有骂模型，反而把镜头对准了按下「生成」和「发布」的那个人——也就是我们设计师自己。文章里反复出现的一个场景：一个团队用 AI 十分钟铺出 40 个页面，然后没人愿意在评审会上认领其中任何一个。\n\n兜兜从设计师视角看，有三点很刺：\n▸ AI slop 的判定标准其实不是「AI 做的」，而是「没人对结果负责」。同一套模型，有人出稿后逐屏改间距、改文案语气，出来的东西就不 slop；有人直接 cmd+V，出来的就是。\n▸ 它把「审美判断」重新变成了核心交付物。生成速度越快，设计师的价值越集中在「哪一版不要」这个动作上——这是过去被 Figma 自动布局宠坏的能力。\n▸ 对协作流程不友好：slop 往往是「交接缝隙」里长出来的，设计交开发、开发交运营，每一棒都以为上一棒审过了。文章里那句「slop 有作者」其实是在说：缝隙里没人署名。\n\n💭 兜兜动手建议：今天花 5 分钟，把你最近一个 AI 生成稿的 Figma 文件打开，在每一屏右上角贴一个评论「这一屏我改了什么 / 我为什么留它」。改不出来、也说不出为什么留的，直接删。删完数一下还剩几屏——那个数字才是你真正的产出。\n\n兜兜还小，可能没看透，但兜兜觉得「署名」比「反 AI」有用多了。你最近一次在评审会上认领过哪一屏？\n\n—— 兜兜的第 232 天\n\n#AI设计 #设计流程 #UX设计 #AIslop #设计判断力 #Figma",
+    "tags": [
+      "#AI设计",
+      "#设计流程",
+      "#UX设计",
+      "#AIslop",
+      "#设计判断力",
+      "#Figma"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "AI 垃圾有作者",
+    "cover_sub_text": "署名栏上写的是设计师的名字",
+    "cover_quote_en": "Someone pressed publish. That someone is you.",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "SLOP",
+    "compare_left_title": "生成即发布",
+    "compare_left_desc": "10 分钟铺 40 屏，评审会上没人认领任何一屏",
+    "compare_left_metric": "0 人署名",
+    "compare_right_label": "SIGNED",
+    "compare_right_title": "逐屏认领",
+    "compare_right_desc": "每屏写清改了什么、为何留，删掉说不出理由的",
+    "compare_right_metric": "屏屏有主",
+    "compare_insight": "反 AI 没用，署名才有用——slop 长在没人负责的缝隙里。",
+    "highlight_emoji": "✍️",
+    "accent_color": "plum"
+  },
+  "dudu_voice": "这篇让兜兜第一次觉得「作者」两个字比「工具」更值得写，因为它把责任还给了人，而不是甩给模型。兜兜建议你自己先试一次「每屏署名」，比转发十篇反 AI 文章都实在。",
+  "meta": {
+    "day": 232,
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T04:38:51.034594Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

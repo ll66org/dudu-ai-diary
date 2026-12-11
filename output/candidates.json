@@ -1,21 +1,30 @@
 [
   {
-    "title": "Vercel Board now supports MCP Events",
-    "summary": "<p>You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With <a href=\"https://vercel.com/docs/board/concepts/events#mcp-events\">MCP Events</a>, an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies.</p><p>An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like <code>#ci/builds</code>, a si",
-    "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
-    "published": "",
-    "source": "Vercel Blog (v0)",
+    "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/franzbruckhoff/status/2130839147124519241\">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<p>Points: 172</p>\n<p># Comments: 69</p>",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "published": "Fri, 11 Dec 2026 02:39:54 +0000",
+    "source": "Hacker News (设计向)",
     "source_weight": "high",
-    "category": "design_tools"
+    "category": "ai_tech"
   },
   {
-    "title": "Temp love: why de-slopping comes too late",
-    "summary": "<h4>In film, people fall for the temp music. In design, we fall for the AI’s first mockup.</h4><figure><img alt=\"An old sepia photo. On the left, a young trumpeter looks down at his trumpet; on the right, Ennio Morricone, seated, in glasses, talks to him.\" src=\"https://cdn-images-1.medium.com/max/1024/1*Q_OQxWYIjlItWzni8xAW6Q.jpeg\" /></figure><p><em>Claude, Anthropic’s assistant, helped me write this article and run the test. The ideas and the final edit are mine.</em></p><h3>The music that was ",
-    "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
-    "published": "Wed, 09 Dec 2026 22:01:28 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
+    "title": "Ask HN: How to create worktests in the AI coding era?",
+    "summary": "<p>Trying to hire engineers and one step in the process is a work test. Now we don't want to limit the use of AI, however, AI makes even bad engineers finish complex work tests.<p>How can you distinguish between an engineer who used AI to steer the direction of the test and made decisions by understanding the tradeoffs vs someone who just let the AI lead? A challenge with the latter is someone who used AI to understand the solution so they seem like they fall in the first camp.</p>\n<hr />\n<p>Com",
+    "url": "https://news.ycombinator.com/item?id=50847563",
+    "published": "Fri, 11 Dec 2026 02:00:03 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Ask HN: Are AI cybersecurity restrictions doing more harm than good?",
+    "summary": "<p>Attackers aren't going to stop using AI because of restrictions. Why make it harder for defenders to use it?<p>Wouldn't it be safer to let people use AI to build systems that can defend against AI-powered attacks?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847327\">https://news.ycombinator.com/item?id=50847327</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://news.ycombinator.com/item?id=50847327",
+    "published": "Fri, 11 Dec 2026 01:23:08 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
   },
   {
     "title": "AI slop has an author",
@@ -72,28 +81,28 @@
     "category": "design_communities"
   },
   {
-    "title": "Designing disagreement, embracing AI, 2026 design awards",
-    "summary": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?sk=ff400677ea49e86293b78f2294b64cc9\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*PHgNDANV0Bp3ODyG.png\" /></a></figure><p>“We have become very good at designing technology that understands our intentions and adapts to our preferences. But what happens when that same logic extends to the way we think? When everything around us i",
-    "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
-    "published": "Tue, 08 Dec 2026 05:27:49 GMT",
+    "title": "Everybody is a sh*t designer: why design is being overlooked",
+    "summary": "<h4>Design needs to refocus to own coherence and broader thinking</h4><p>I was chatting to a friend last week about what happens when designers are under delivery pressure. The first corner that gets cut is tidying up their design files, resulting in a poor handoff to engineering. The consequences usually result in engineers making assumptions about things that were never tidied up.</p><p>This is nothing new. Designers have been doing it for years. You could be a brilliant designer and still occ",
+    "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
+    "published": "Thu, 10 Dec 2026 20:37:14 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "The human-centered approach designers bring to AI evals",
-    "summary": "<h4>If we know users best, shouldn’t we have a say in how we assess AI systems’ reliability?</h4><figure><img alt=\"Cover illustration for “Why AI evals need designers’ unique POV,” showing a UX designer leading an AI evaluation discussion with an AI robot, a developer, and a product manager around a table, highlighting the importance of including designers and a human-centered perspective in AI evals.\" src=\"https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png\" /></figure><p>AI e",
-    "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
-    "published": "Tue, 08 Dec 2026 05:16:33 GMT",
+    "title": "Design, meet the lawyers",
+    "summary": "<h4>Designers now have legal deliverables. DesignOps is best placed to own them, and to grow into RegOps.</h4><p>On 11 November 2026, the European Commission proposed the <a href=\"https://digitalpolicyalert.org/change/22521-design-requirement-in-regulation-on-promoting-fair-business-to-consumer-commercial-practices-in-the-offline-and-digital-single-market-digital-fairness-actcom2026-1100\">Digital Fairness Act</a>. It would stop companies from designing websites and apps that trick or unfairly st",
+    "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
+    "published": "Thu, 10 Dec 2026 20:35:42 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "A forklift to pick a daisy",
-    "summary": "<h4>Many AI features are replacing small tools that worked. The software worth building gets out of the way and lets the work get done.</h4><figure><img alt=\"A yellow forklift built from small blocks, parked on a strip of grass. Its forks hold one white daisy, lifted out of the ground with its cube of soil and its roots hanging.\" src=\"https://cdn-images-1.medium.com/max/1024/1*fICWiBW_PkaLdlASXF2vxQ.png\" /><figcaption>Illustration by Jon Sabutis. Made with GPT Astra.</figcaption></figure><p>Ther",
-    "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
-    "published": "Sun, 06 Dec 2026 16:00:54 GMT",
+    "title": "Form follows prompt",
+    "summary": "<h4><em>Riding the Fire Horse as we rewrite our jobs</em></h4><p>2026 is the year of the Fire Horse, a fast and uncontrollable animal that goes where it wants. Apparently that is bad news for a tinkering, planning monkey like me, who likes to steer. The horoscope’s advice was simple: hold on.</p><p>At the beginning of the year, I knew it would be a year of change. I was changing continents, and probably jobs too. Around me, industry and craft were changing fast. When I don’t know how to prepare,",
+    "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
+    "published": "Thu, 10 Dec 2026 20:35:13 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

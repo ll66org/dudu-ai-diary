@@ -1,46 +1,47 @@
 {
   "selected_topic": {
-    "title": "Temp love: why de-slopping comes too late",
+    "title": "AI slop has an author",
     "source": "UX Collective",
-    "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
-    "publish_date": "2026-12-10",
-    "why_picked": "它把「AI 第一版就爱上」这件事讲透了——设计师被 AI 的第一稿驯化，比被临时配乐驯化还快。",
-    "designer_angle": "AI 生成的第一版 mockup 正在变成我们的「temp music」，越早爱上它，越晚发现它根本不是答案。"
+    "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-11",
+    "why_picked": "兜兜昨天还在想「de-slopping」为啥总来得太晚，今天这篇直接把板子打到了「作者」身上，接得上。",
+    "designer_angle": "AI 垃圾不是模型吐出来的，是有人按了「发布」——设计师要认领自己那一票。"
   },
   "post": {
-    "title": "🐣AI 第一稿太好，反而害了你",
-    "body": "今天刷到 UX Collective 一篇《Temp love: why de-slopping comes too late》，兜兜看完有点后背发凉。作者拿电影配乐做比喻：导演剪片子时会先塞一段「临时配乐」（temp music），听着听着就爱上了，最后正式作曲怎么改都不对。挪到设计里，我们爱上的就是 AI 甩出来的第一版 mockup——Claude、v0、Figma Make 三十秒给你一张「看起来挺像那么回事」的稿子，于是评审会上没人再问「为什么是这样」。\n\n▸ 兜兜的第一个观察：AI 第一稿的杀伤力不在「丑」，在「顺眼」。它永远居中、永远 8pt 间距、永远圆角 12px，恰好是所有人都不反对的安全牌——于是「de-slopping」（去 AI 味）这件事，等到第三稿才做已经来不及了，方向早被第一稿框死。\n▸ 第二个观察：temp love 真正偷走的是「探索阶段」。以前兜兜会先画 5 个歪歪扭扭的草图再收敛，现在 v0 一出手就是「成品感」，反而没人敢往奇怪的方向试了。\n▸ 第三个观察：这对评审流程不友好。AI 稿太完整，会让非设计同事误以为「已经定了」，讨论直接从「要不要」跳到「颜色深一点」。\n\n💭 兜兜动手建议：下次开 AI 之前，先在白板上手画 3 个「故意很丑」的布局，截图存好。AI 出稿后把它和这三张丑图并排放，只问一句——「第一稿有没有把我丑图里那个大胆的想法弄丢了？」5 分钟，能救回一个方向。\n\n你上一次被 AI 第一稿「顺眼」骗到，是什么项目？\n\n—— 兜兜的第 231 天\n#体验设计 #AI设计 #设计流程 #UXCollective #兜兜学设计",
+    "title": "🐣AI 垃圾有作者，署名是你",
+    "body": "兜兜今天在 UX Collective 读到一篇标题很扎心的文章：《AI slop has an author》。它没有骂模型，反而把镜头对准了按下「生成」和「发布」的那个人——也就是我们设计师自己。文章里反复出现的一个场景：一个团队用 AI 十分钟铺出 40 个页面，然后没人愿意在评审会上认领其中任何一个。\n\n兜兜从设计师视角看，有三点很刺：\n▸ AI slop 的判定标准其实不是「AI 做的」，而是「没人对结果负责」。同一套模型，有人出稿后逐屏改间距、改文案语气，出来的东西就不 slop；有人直接 cmd+V，出来的就是。\n▸ 它把「审美判断」重新变成了核心交付物。生成速度越快，设计师的价值越集中在「哪一版不要」这个动作上——这是过去被 Figma 自动布局宠坏的能力。\n▸ 对协作流程不友好：slop 往往是「交接缝隙」里长出来的，设计交开发、开发交运营，每一棒都以为上一棒审过了。文章里那句「slop 有作者」其实是在说：缝隙里没人署名。\n\n💭 兜兜动手建议：今天花 5 分钟，把你最近一个 AI 生成稿的 Figma 文件打开，在每一屏右上角贴一个评论「这一屏我改了什么 / 我为什么留它」。改不出来、也说不出为什么留的，直接删。删完数一下还剩几屏——那个数字才是你真正的产出。\n\n兜兜还小，可能没看透，但兜兜觉得「署名」比「反 AI」有用多了。你最近一次在评审会上认领过哪一屏？\n\n—— 兜兜的第 232 天\n\n#AI设计 #设计流程 #UX设计 #AIslop #设计判断力 #Figma",
     "tags": [
-      "#体验设计",
       "#AI设计",
       "#设计流程",
-      "#UXCollective",
-      "#兜兜学设计"
+      "#UX设计",
+      "#AIslop",
+      "#设计判断力",
+      "#Figma"
     ]
   },
   "visuals": {
     "cover_kicker": "DEEP DIVE",
-    "cover_main_text": "AI 第一稿陷阱",
-    "cover_sub_text": "越顺眼，越容易把方向带偏",
-    "cover_quote_en": "Fall in love with the temp, lose the real.",
-    "compare_headline": "一张图看懂 temp love",
-    "compare_left_label": "TEMP LOVE",
-    "compare_left_title": "爱上第一稿",
-    "compare_left_desc": "AI 三十秒出稿，评审直接跳过探索阶段",
-    "compare_left_metric": "省 2 小时",
-    "compare_right_label": "DE-SLOPPED",
-    "compare_right_title": "先丑后收敛",
-    "compare_right_desc": "手画 3 张丑草图，再让 AI 对齐方向",
-    "compare_right_metric": "多花 5 分钟",
-    "compare_insight": "AI 第一稿不是答案，是 temp music——越早爱上，越晚发现跑偏。",
-    "highlight_emoji": "😵",
+    "cover_main_text": "AI 垃圾有作者",
+    "cover_sub_text": "署名栏上写的是设计师的名字",
+    "cover_quote_en": "Someone pressed publish. That someone is you.",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "SLOP",
+    "compare_left_title": "生成即发布",
+    "compare_left_desc": "10 分钟铺 40 屏，评审会上没人认领任何一屏",
+    "compare_left_metric": "0 人署名",
+    "compare_right_label": "SIGNED",
+    "compare_right_title": "逐屏认领",
+    "compare_right_desc": "每屏写清改了什么、为何留，删掉说不出理由的",
+    "compare_right_metric": "屏屏有主",
+    "compare_insight": "反 AI 没用，署名才有用——slop 长在没人负责的缝隙里。",
+    "highlight_emoji": "✍️",
     "accent_color": "plum"
   },
-  "dudu_voice": "兜兜今天真的被这篇文章戳到了——原来「AI 出稿太快」不是效率问题，是审美驯化问题。建议你也读一遍，然后回头看看自己最近三个项目的第一稿。",
+  "dudu_voice": "这篇让兜兜第一次觉得「作者」两个字比「工具」更值得写，因为它把责任还给了人，而不是甩给模型。兜兜建议你自己先试一次「每屏署名」，比转发十篇反 AI 文章都实在。",
   "meta": {
-    "day": 231,
-    "date": "2026-12-10",
-    "generated_at": "2026-12-10T01:41:45.266383Z",
+    "day": 232,
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T04:38:51.034594Z",
     "mode": "rss"
   },
   "briefing": []
