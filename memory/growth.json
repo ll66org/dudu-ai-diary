@@ -1,5 +1,5 @@
 {
-  "day_count": 232,
+  "day_count": 233,
   "history": [
     {
       "day": 20,
@@ -1420,6 +1420,13 @@
       "date": "2026-12-11",
       "topic": "AI slop has an author",
       "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 233,
+      "date": "2026-12-12",
+      "topic": "How To Make Your Design System Documentation AI-Ready",
+      "source": "Smashing Magazine",
       "mode": "rss"
     }
   ],

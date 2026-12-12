@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T04:38:45.281646Z",
+  "fetched_at": "2026-12-12T04:27:22.314973Z",
   "total_candidates": 12,
   "source_stats": {
     "Figma Blog": {
@@ -24,18 +24,18 @@
     },
     "Lovable Blog": {
       "found": 0,
-      "total": 181
+      "total": 182
     },
     "Bolt (StackBlitz) Blog": {
       "found": 0,
       "total": 66
     },
     "Smashing Magazine": {
-      "found": 2,
+      "found": 3,
       "total": 40
     },
     "UX Collective": {
-      "found": 8,
+      "found": 9,
       "total": 10
     },
     "Designer News": {
@@ -51,7 +51,7 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 3,
+      "found": 2,
       "total": 20
     },
     "Product Hunt": {
@@ -64,24 +64,24 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 232,
-  "today_date": "2026-12-11",
+  "dudu_day": 233,
+  "today_date": "2026-12-12",
   "used_titles": [
-    "Show HN: Terminal UI Examples and Themes",
     "The designer you can’t afford to cut",
     "Amazon Ergo 1.0 is now available in Token Pass",
     "Detent UI: React Components for Shadcn and AI Apps",
     "Cognitive Tax of Bad Design",
     "Cognitive Tax of Bad Design",
-    "Temp love: why de-slopping comes too late"
+    "Temp love: why de-slopping comes too late",
+    "AI slop has an author"
   ],
   "used_tools": [
-    "Hacker News (设计向)",
     "UX Collective",
     "Vercel Blog (v0)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
+    "UX Collective",
     "UX Collective"
   ],
   "briefing_total": 0,

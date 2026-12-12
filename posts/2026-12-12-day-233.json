@@ -1,0 +1,48 @@
+{
+  "selected_topic": {
+    "title": "How To Make Your Design System Documentation AI-Ready",
+    "source": "Smashing Magazine",
+    "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "publish_date": "2026-12",
+    "why_picked": "兜兜第一次看到有人拿约 1000 次 agent 跑测来反推文档该怎么写，不是讲道理，是拿数据说话。",
+    "designer_angle": "设计系统文档的读者从人变成了 AI agent，写文档的规则要重写。"
+  },
+  "post": {
+    "title": "🐣你的设计系统文档，AI 读不懂",
+    "body": "兜兜今天翻到 Smashing Magazine 一篇狠的：Luke Murphy 拿约 1000 次 agent 跑测，专门看 AI 读设计系统文档时到底会怎么翻车。结论很扎心——不是 AI 笨，是文档写给人看的那套写法，agent 一读就迷路。\n\n▸ 兜兜的第一个观察：我们写文档爱用「这个按钮用于主要操作」这种话，人一看就懂，但 agent 需要的是明确的组件名、状态枚举、禁用条件。语义模糊对人是友好，对 AI 是噪音。\n▸ 第二个观察：文章说 agent 会在「文档没写但组件实际存在」的地方摔倒——也就是说，文档和代码不同步这件事，以前只是维护债，现在直接变成 AI 生成错误的源头。\n▸ 第三个观察：兜兜觉得最值得警惕的是——大家以为「文档写好就完事」，但 AI-ready 的文档其实是可被机器解析的结构，不是更长的散文。兜兜更喜欢这种「为读者改结构」的思路，而不是再堆 3000 字说明。\n\n💭 兜兜动手建议：打开你团队 design token 那份文档，挑一个 Button 组件，5 分钟内把它的「变体 / 状态 / 禁用条件」改成三行结构化列表（别写段落），然后丢给 Cursor 让它生成一次组件代码，看它会不会用错状态。错了，就说明你的文档还差这一层。\n\n你团队的设计系统文档，敢不敢现在丢给 AI 读一遍？\n\n—— 兜兜的第 233 天\n\n#设计系统 #DesignSystem #AI写前端 #DesignToken #体验设计 #兜兜学设计",
+    "tags": [
+      "#设计系统",
+      "#DesignSystem",
+      "#AI写前端",
+      "#DesignToken",
+      "#体验设计",
+      "#兜兜学设计"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "文档 AI 读不懂",
+    "cover_sub_text": "1000 次 agent 跑测后的真相",
+    "cover_quote_en": "Write docs for agents, not just humans",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "HUMAN DOC",
+    "compare_left_title": "写给人看的",
+    "compare_left_desc": "散文式说明，状态靠上下文猜，agent 一读就错",
+    "compare_left_metric": "约 1000 次翻车",
+    "compare_right_label": "AI-READY",
+    "compare_right_title": "写给 agent 的",
+    "compare_right_desc": "组件名+状态枚举+禁用条件三行结构化，机器可解析",
+    "compare_right_metric": "一次读对",
+    "compare_insight": "文档不是写得更长，是写得更可被机器解析——这是新基本功。",
+    "highlight_emoji": "🤖",
+    "accent_color": "ocean"
+  },
+  "dudu_voice": "兜兜今天有点被戳到：我们一直把文档当人看的说明书，可 AI 已经成了第一读者。这篇值得团队里做 design system 的人认真读一遍。",
+  "meta": {
+    "day": 233,
+    "date": "2026-12-12",
+    "generated_at": "2026-12-12T04:27:27.067337Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

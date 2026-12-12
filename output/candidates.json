@@ -1,39 +1,21 @@
 [
   {
-    "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/franzbruckhoff/status/2130839147124519241\">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<p>Points: 172</p>\n<p># Comments: 69</p>",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "published": "Fri, 11 Dec 2026 02:39:54 +0000",
+    "title": "Show HN: I built an anonymous chat site with AI and Cloudflare",
+    "summary": "<p>I am not good at here. But I built a cool website, there is 540000 pv one day. I like this website, because It let me come back to the original Internet.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50862053\">https://news.ycombinator.com/item?id=50862053</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "url": "https://twostrangers.org",
+    "published": "Sat, 12 Dec 2026 02:43:09 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Ask HN: How to create worktests in the AI coding era?",
-    "summary": "<p>Trying to hire engineers and one step in the process is a work test. Now we don't want to limit the use of AI, however, AI makes even bad engineers finish complex work tests.<p>How can you distinguish between an engineer who used AI to steer the direction of the test and made decisions by understanding the tradeoffs vs someone who just let the AI lead? A challenge with the latter is someone who used AI to understand the solution so they seem like they fall in the first camp.</p>\n<hr />\n<p>Com",
-    "url": "https://news.ycombinator.com/item?id=50847563",
-    "published": "Fri, 11 Dec 2026 02:00:03 +0000",
+    "title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+    "summary": "<p>Article URL: <a href=\"https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/\">https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50861791\">https://news.ycombinator.com/item?id=50861791</a></p>\n<p>Points: 2</p>\n<p># Comments: 2</p>",
+    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+    "published": "Sat, 12 Dec 2026 01:56:15 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
-  },
-  {
-    "title": "Ask HN: Are AI cybersecurity restrictions doing more harm than good?",
-    "summary": "<p>Attackers aren't going to stop using AI because of restrictions. Why make it harder for defenders to use it?<p>Wouldn't it be safer to let people use AI to build systems that can defend against AI-powered attacks?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847327\">https://news.ycombinator.com/item?id=50847327</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://news.ycombinator.com/item?id=50847327",
-    "published": "Fri, 11 Dec 2026 01:23:08 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "AI slop has an author",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1536/1*R98Ybh1BTIdjv6kMMKSvuw.png\" width=\"1536\" /></a></p><p class=\"medium-feed-snippet\">When AI-assisted work is sloppy, is it the tool that should get the blame?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4\">Continue r",
-    "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
-    "published": "Wed, 09 Dec 2026 21:55:58 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
   },
   {
     "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
@@ -63,15 +45,6 @@
     "category": "design_communities"
   },
   {
-    "title": "Why people ignore emergency alerts: writing for the exhausted",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2126/1*rtf6OniX_oO1az14Q-ly4Q.jpeg\" width=\"2126\" /></a></p><p class=\"medium-feed-snippet\">Writing for fear, uncertainty, and the end of the world.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exh",
-    "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
-    "published": "Tue, 08 Dec 2026 12:12:54 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
     "title": "How To Make Your Design System Documentation AI-Ready",
     "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
     "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
@@ -85,6 +58,15 @@
     "summary": "<h4>Design needs to refocus to own coherence and broader thinking</h4><p>I was chatting to a friend last week about what happens when designers are under delivery pressure. The first corner that gets cut is tidying up their design files, resulting in a poor handoff to engineering. The consequences usually result in engineers making assumptions about things that were never tidied up.</p><p>This is nothing new. Designers have been doing it for years. You could be a brilliant designer and still occ",
     "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
     "published": "Thu, 10 Dec 2026 20:37:14 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "I’ve seen this movie before: what past technology waves tell us about AI",
+    "summary": "<h4><em>Lessons from earlier technology shifts and what they suggest about where AI is heading next.</em></h4><figure><img alt=\"A film strip showing five countdown frames representing real-time, VR/AR, Conversational AI, computer vision,and generative and agentic AI. Each frame shows four recurring phases: novelty, overreach, shakedown, and infrastructure. The final frame is highlighted, with the cycle still unfolding.\" src=\"https://cdn-images-1.medium.com/max/1024/1*rUsSKWalolPGkf3gdJG0cw.png\" ",
+    "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
+    "published": "Thu, 10 Dec 2026 20:36:39 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -104,6 +86,24 @@
     "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
     "published": "Thu, 10 Dec 2026 20:35:13 GMT",
     "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Your plane is built to withstand the worst. Why isn’t your product?",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1500/0*Dpv-qXDDndoCZ9jx.jpeg\" width=\"1500\" /></a></p><p class=\"medium-feed-snippet\">Lessons from aviation on how to fail in the best way.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-pr",
+    "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+    "published": "Fri, 11 Dec 2026 18:51:45 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+    "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+    "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+    "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+    "source": "Smashing Magazine",
     "source_weight": "medium",
     "category": "design_communities"
   }
