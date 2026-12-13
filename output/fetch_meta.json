@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-12T04:27:22.314973Z",
-  "total_candidates": 12,
+  "fetched_at": "2026-12-13T03:12:08.506375Z",
+  "total_candidates": 11,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
@@ -35,7 +35,7 @@
       "total": 40
     },
     "UX Collective": {
-      "found": 9,
+      "found": 10,
       "total": 10
     },
     "Designer News": {
@@ -51,8 +51,8 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 2,
-      "total": 20
+      "found": 0,
+      "total": 0
     },
     "Product Hunt": {
       "found": 0,
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 233,
-  "today_date": "2026-12-12",
+  "dudu_day": 234,
+  "today_date": "2026-12-13",
   "used_titles": [
-    "The designer you can’t afford to cut",
     "Amazon Ergo 1.0 is now available in Token Pass",
     "Detent UI: React Components for Shadcn and AI Apps",
     "Cognitive Tax of Bad Design",
     "Cognitive Tax of Bad Design",
     "Temp love: why de-slopping comes too late",
-    "AI slop has an author"
+    "AI slop has an author",
+    "How To Make Your Design System Documentation AI-Ready"
   ],
   "used_tools": [
-    "UX Collective",
     "Vercel Blog (v0)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
     "UX Collective",
-    "UX Collective"
+    "UX Collective",
+    "Smashing Magazine"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

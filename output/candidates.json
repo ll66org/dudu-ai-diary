@@ -1,54 +1,9 @@
 [
   {
-    "title": "Show HN: I built an anonymous chat site with AI and Cloudflare",
-    "summary": "<p>I am not good at here. But I built a cool website, there is 540000 pv one day. I like this website, because It let me come back to the original Internet.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50862053\">https://news.ycombinator.com/item?id=50862053</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
-    "url": "https://twostrangers.org",
-    "published": "Sat, 12 Dec 2026 02:43:09 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
-    "summary": "<p>Article URL: <a href=\"https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/\">https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50861791\">https://news.ycombinator.com/item?id=50861791</a></p>\n<p>Points: 2</p>\n<p># Comments: 2</p>",
-    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-    "published": "Sat, 12 Dec 2026 01:56:15 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
     "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
     "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. <a href=\"https://www.smashingmagazine.com/printed-books/maturing-design-systems/\">Pre-order the print edition</a> or <a href=\"https://www.smashingmagazine.com/ebooks/maturing-design-systems-ebook/\">get the eBook right away.</a>",
     "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
     "published": "Wed, 09 Dec 2026 11:00:00 GMT",
-    "source": "Smashing Magazine",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Why your design conversations with leadership need to be brilliant and short",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*Kq2vQy1N43M89l1ltj2ufA.jpeg\" width=\"2950\" /></a></p><p class=\"medium-feed-snippet\">The most important communication skill for designers: when to stop talking</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/why-your-design-conv",
-    "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
-    "published": "Tue, 08 Dec 2026 12:13:28 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Is the way organisations think the next frontier of design?",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1619/1*XYw0xVbNgVzfz2vmEPnw8Q.png\" width=\"1619\" /></a></p><p class=\"medium-feed-snippet\">As AI becomes a participant in how we think, perhaps some of the most exciting design opportunities lie beyond the products, services and&#x2026;</p><p class=\"medium-feed-lin",
-    "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
-    "published": "Tue, 08 Dec 2026 12:13:18 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "How To Make Your Design System Documentation AI-Ready",
-    "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-    "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-    "published": "Tue, 08 Dec 2026 10:00:00 GMT",
     "source": "Smashing Magazine",
     "source_weight": "medium",
     "category": "design_communities"
@@ -85,6 +40,42 @@
     "summary": "<h4><em>Riding the Fire Horse as we rewrite our jobs</em></h4><p>2026 is the year of the Fire Horse, a fast and uncontrollable animal that goes where it wants. Apparently that is bad news for a tinkering, planning monkey like me, who likes to steer. The horoscope’s advice was simple: hold on.</p><p>At the beginning of the year, I knew it would be a year of change. I was changing continents, and probably jobs too. Around me, industry and craft were changing fast. When I don’t know how to prepare,",
     "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
     "published": "Thu, 10 Dec 2026 20:35:13 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Every blocker is a tool you haven’t built yet",
+    "summary": "<figure><img alt=\"Hand-drawn sketch of heavy gray squares crowded together on the left. Moving right, they break apart and turn into small, simple tool shapes, some of them green, including a magnifying glass, a hammer and a hook.\" src=\"https://cdn-images-1.medium.com/max/1024/1*aaBmjRlPVogmgMD5xcr_Pg.png\" /></figure><h4>AI helps teams decide what to build, but designers need small tools of their own to get the details right.</h4><h4>One small, annoying problem</h4><p>It was my first day at a ne",
+    "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+    "published": "Sun, 13 Dec 2026 00:33:57 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "How learning about code changed the way I design with AI",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/902/1*rkWeBnZXws6ML9_d6kCF3w.gif\" width=\"902\" /></a></p><p class=\"medium-feed-snippet\">5 reasons why learning about code as a designer is still worth it.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-wi",
+    "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
+    "published": "Sun, 13 Dec 2026 00:33:37 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "An ever sharper tool",
+    "summary": "<h4>When making sense of the world stops being a job</h4><blockquote>The painter can no longer say that what he does is as the world looks to him because he cannot look at the world any more, it has been photographed too much and he has to say that he does something else. In former times a painter said he painted what he saw of course he didn’t but anyway he could say it, now he does not want to say it because seeing it is not interesting.</blockquote><blockquote><em>Gertrude Stein, </em><a href",
+    "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
+    "published": "Sun, 13 Dec 2026 00:27:02 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+    "summary": "<figure><img alt=\"A person at a desk lifts the top sheet of a thick stack of papers, a pen in their other hand; the page beneath shows a large red question mark, with a coffee mug nearby.\" src=\"https://cdn-images-1.medium.com/max/1024/1*2wTdax0ET20HKT4nFta0vw.jpeg\" /><figcaption><em>TResearch can reveal unexpected truths that an automated process might easily overlook. (created with prompts from Claude into Gemini)</em></figcaption></figure><h4>Research can confirm what you think, blow it up, or",
+    "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+    "published": "Sun, 13 Dec 2026 00:26:12 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

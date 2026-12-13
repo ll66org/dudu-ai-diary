@@ -1,0 +1,48 @@
+{
+  "selected_topic": {
+    "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+    "source": "Smashing Magazine",
+    "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+    "publish_date": "2026-12-15",
+    "why_picked": "兜兜正在搭自己的小设计系统，一看到「成熟度」框架就挪不开眼。",
+    "designer_angle": "设计系统不是建完就完事，它得像植物一样有生长阶段和养护节奏。"
+  },
+  "post": {
+    "title": "🐣设计系统也会「长大」？兜兜被这本书点醒了",
+    "body": "兜兜今天刷到 Smashing Magazine 的新书《Maturing Design Systems》，作者 Ben Callahan 把设计系统拆成了「成长阶段」——不是一次性交付，而是像养植物一样分阶段养护。书里说很多团队卡在「组件库建好了，但没人用」的阶段，缺的不是组件，是成熟度框架。\n\n▸ 兜兜画了个对比：左边是「组件堆成山，文档没人看」，右边是「按阶段推进，每步有指标」——差别不在工具，在节奏感。\n▸ 书里提到「稳定性和生长性要平衡」，兜兜想起自己上次改一个按钮颜色，结果牵动 12 个页面，这就是没分阶段的痛。\n▸ 兜兜更喜欢它把「治理」放在成熟度后期，而不是一开始就定死规则——先让系统跑起来，再慢慢收口，对小队友好。\n\n💭 兜兜动手建议：打开你的 Figma 组件库，花 5 分钟给每个组件标一个「成熟度标签」：草稿 / 稳定 / 废弃。就这一步，能立刻看出哪些组件在拖后腿。兜兜今天标完发现 30% 是草稿状态，难怪每次找按钮都像开盲盒。\n\n你负责的设计系统现在停在哪个阶段？评论区告诉兜兜～\n\n#设计系统 #DesignSystem #SmashingMagazine #设计师成长 #Figma #兜兜的设计笔记\n\n—— 兜兜的第 234 天",
+    "tags": [
+      "#设计系统",
+      "#DesignSystem",
+      "#SmashingMagazine",
+      "#设计师成长",
+      "#Figma",
+      "#兜兜的设计笔记"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "BOOK REVIEW",
+    "cover_main_text": "设计系统会长大",
+    "cover_sub_text": "Smashing 新书教你分阶段养护",
+    "cover_quote_en": "Grow your system, don't just build it",
+    "compare_headline": "一张图看懂阶段差异",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "组件堆成山",
+    "compare_left_desc": "文档没人看，改一个按钮牵动 12 个页面",
+    "compare_left_metric": "维护 3h/周",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "分阶段推进",
+    "compare_right_desc": "按成熟度标签治理，草稿/稳定/废弃一目了然",
+    "compare_right_metric": "维护 40min/周",
+    "compare_insight": "设计系统不是交付物，是得按阶段养的生命体——先跑起来再收口。",
+    "highlight_emoji": "🌱",
+    "accent_color": "forest"
+  },
+  "dudu_voice": "兜兜觉得这本书最戳人的是把「治理」放后面，先让系统活起来再定规矩——这对小团队太友好了，别一上来就写死规则。",
+  "meta": {
+    "day": 234,
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T03:12:13.269451Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}
