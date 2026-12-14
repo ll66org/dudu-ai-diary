@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T03:12:08.506375Z",
-  "total_candidates": 11,
+  "fetched_at": "2026-12-14T02:37:31.545238Z",
+  "total_candidates": 14,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
@@ -51,8 +51,8 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 0,
-      "total": 0
+      "found": 3,
+      "total": 20
     },
     "Product Hunt": {
       "found": 0,
@@ -64,24 +64,24 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 234,
-  "today_date": "2026-12-13",
+  "dudu_day": 235,
+  "today_date": "2026-12-14",
   "used_titles": [
-    "Amazon Ergo 1.0 is now available in Token Pass",
     "Detent UI: React Components for Shadcn and AI Apps",
     "Cognitive Tax of Bad Design",
     "Cognitive Tax of Bad Design",
     "Temp love: why de-slopping comes too late",
     "AI slop has an author",
-    "How To Make Your Design System Documentation AI-Ready"
+    "How To Make Your Design System Documentation AI-Ready",
+    "Meet Maturing Design Systems, A Brand-New Smashing Book"
   ],
   "used_tools": [
-    "Vercel Blog (v0)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
     "UX Collective",
     "UX Collective",
+    "Smashing Magazine",
     "Smashing Magazine"
   ],
   "briefing_total": 0,

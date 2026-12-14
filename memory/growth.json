@@ -1,5 +1,5 @@
 {
-  "day_count": 234,
+  "day_count": 235,
   "history": [
     {
       "day": 20,
@@ -1434,6 +1434,13 @@
       "date": "2026-12-13",
       "topic": "Meet Maturing Design Systems, A Brand-New Smashing Book",
       "source": "Smashing Magazine",
+      "mode": "rss"
+    },
+    {
+      "day": 235,
+      "date": "2026-12-14",
+      "topic": "Everybody is a sh*t designer: why design is being overlooked",
+      "source": "UX Collective",
       "mode": "rss"
     }
   ],

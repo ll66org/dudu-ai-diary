@@ -1,12 +1,30 @@
 [
   {
-    "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-    "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. <a href=\"https://www.smashingmagazine.com/printed-books/maturing-design-systems/\">Pre-order the print edition</a> or <a href=\"https://www.smashingmagazine.com/ebooks/maturing-design-systems-ebook/\">get the eBook right away.</a>",
-    "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-    "published": "Wed, 09 Dec 2026 11:00:00 GMT",
-    "source": "Smashing Magazine",
-    "source_weight": "medium",
-    "category": "design_communities"
+    "title": "Ask HN: What are you working on without AI? (December 2026)",
+    "summary": "<p>I understand the battle is lost, but for those uninspired by an enormous list of AI powered hobby projects and new agentic coding platforms, what are you building by hand for humans?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883203\">https://news.ycombinator.com/item?id=50883203</a></p>\n<p>Points: 5</p>\n<p># Comments: 2</p>",
+    "url": "https://news.ycombinator.com/item?id=50883203",
+    "published": "Mon, 14 Dec 2026 00:12:15 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Show HN: App to read and learn faster (AI quizzes, flashcards, annotations)",
+    "summary": "<p>Article URL: <a href=\"https://synapace.net/?try=1&amp;skipOnboarding=1&amp;utm_source=hackernews&amp;utm_medium=social&amp;utm_campaign=showhn\">https://synapace.net/?try=1&amp;skipOnboarding=1&amp;utm_source=hackernews&amp;utm_medium=social&amp;utm_campaign=showhn</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883134\">https://news.ycombinator.com/item?id=50883134</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://synapace.net/?try=1&skipOnboarding=1&utm_source=hackernews&utm_medium=social&utm_campaign=showhn",
+    "published": "Mon, 14 Dec 2026 00:03:52 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "exitliquidity.ai",
+    "summary": "<p>Article URL: <a href=\"https://www.exitliquidity.ai/\">https://www.exitliquidity.ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883110\">https://news.ycombinator.com/item?id=50883110</a></p>\n<p>Points: 3</p>\n<p># Comments: 2</p>",
+    "url": "https://www.exitliquidity.ai/",
+    "published": "Mon, 14 Dec 2026 00:01:40 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
   },
   {
     "title": "Everybody is a sh*t designer: why design is being overlooked",
@@ -40,6 +58,15 @@
     "summary": "<h4><em>Riding the Fire Horse as we rewrite our jobs</em></h4><p>2026 is the year of the Fire Horse, a fast and uncontrollable animal that goes where it wants. Apparently that is bad news for a tinkering, planning monkey like me, who likes to steer. The horoscope’s advice was simple: hold on.</p><p>At the beginning of the year, I knew it would be a year of change. I was changing continents, and probably jobs too. Around me, industry and craft were changing fast. When I don’t know how to prepare,",
     "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
     "published": "Thu, 10 Dec 2026 20:35:13 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "How to lose a streak of loyal users",
+    "summary": "<h4>What Duolingo reveals about the seductive promise of doing more with AI</h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*9OezlyF_W59eR1yX2QD6eQ.jpeg\" /></figure><p>I recently showed my Designing for Mobile class two documentaries about Duolingo. After watching each one, I asked my students to use a few words or short phrases to describe the CEO, the work culture, the people who used the app, and the company’s mission. We started with CNBC’s 2022 profile of Luis von Ahn",
+    "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
+    "published": "Sun, 13 Dec 2026 11:18:03 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
