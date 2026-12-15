@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-14T02:37:31.545238Z",
-  "total_candidates": 14,
+  "fetched_at": "2026-12-15T08:53:32.834599Z",
+  "total_candidates": 21,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 0,
+      "found": 1,
       "total": 100
     },
     "Cursor Changelog": {
@@ -23,7 +23,7 @@
       "total": 0
     },
     "Lovable Blog": {
-      "found": 0,
+      "found": 1,
       "total": 182
     },
     "Bolt (StackBlitz) Blog": {
@@ -51,11 +51,11 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 3,
+      "found": 6,
       "total": 20
     },
     "Product Hunt": {
-      "found": 0,
+      "found": 2,
       "total": 50
     },
     "Designer News (AI Design)": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 235,
-  "today_date": "2026-12-14",
+  "dudu_day": 236,
+  "today_date": "2026-12-15",
   "used_titles": [
-    "Detent UI: React Components for Shadcn and AI Apps",
     "Cognitive Tax of Bad Design",
     "Cognitive Tax of Bad Design",
     "Temp love: why de-slopping comes too late",
     "AI slop has an author",
     "How To Make Your Design System Documentation AI-Ready",
-    "Meet Maturing Design Systems, A Brand-New Smashing Book"
+    "Meet Maturing Design Systems, A Brand-New Smashing Book",
+    "Everybody is a sh*t designer: why design is being overlooked"
   ],
   "used_tools": [
-    "Hacker News (设计向)",
     "Hacker News (设计向)",
     "Hacker News (设计向)",
     "UX Collective",
     "UX Collective",
     "Smashing Magazine",
-    "Smashing Magazine"
+    "Smashing Magazine",
+    "UX Collective"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

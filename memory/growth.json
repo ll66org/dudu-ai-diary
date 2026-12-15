@@ -1,5 +1,5 @@
 {
-  "day_count": 235,
+  "day_count": 236,
   "history": [
     {
       "day": 20,
@@ -1441,6 +1441,13 @@
       "date": "2026-12-14",
       "topic": "Everybody is a sh*t designer: why design is being overlooked",
       "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 236,
+      "date": "2026-12-15",
+      "topic": "Show HN: Exopack – Make Claude Code Match the Figma Design",
+      "source": "Hacker News (设计向)",
       "mode": "rss"
     }
   ],

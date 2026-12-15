@@ -1,66 +1,84 @@
 [
   {
-    "title": "Ask HN: What are you working on without AI? (December 2026)",
-    "summary": "<p>I understand the battle is lost, but for those uninspired by an enormous list of AI powered hobby projects and new agentic coding platforms, what are you building by hand for humans?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883203\">https://news.ycombinator.com/item?id=50883203</a></p>\n<p>Points: 5</p>\n<p># Comments: 2</p>",
-    "url": "https://news.ycombinator.com/item?id=50883203",
-    "published": "Mon, 14 Dec 2026 00:12:15 +0000",
+    "title": "I built an MCP server for mitmproxy to let AI agents inspect HTTP traffic",
+    "summary": "<p>Article URL: <a href=\"https://github.com/lups2000/mitmproxy-MCP\">https://github.com/lups2000/mitmproxy-MCP</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50902141\">https://news.ycombinator.com/item?id=50902141</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://github.com/lups2000/mitmproxy-MCP",
+    "published": "Tue, 15 Dec 2026 07:59:17 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Show HN: App to read and learn faster (AI quizzes, flashcards, annotations)",
-    "summary": "<p>Article URL: <a href=\"https://synapace.net/?try=1&amp;skipOnboarding=1&amp;utm_source=hackernews&amp;utm_medium=social&amp;utm_campaign=showhn\">https://synapace.net/?try=1&amp;skipOnboarding=1&amp;utm_source=hackernews&amp;utm_medium=social&amp;utm_campaign=showhn</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883134\">https://news.ycombinator.com/item?id=50883134</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://synapace.net/?try=1&skipOnboarding=1&utm_source=hackernews&utm_medium=social&utm_campaign=showhn",
-    "published": "Mon, 14 Dec 2026 00:03:52 +0000",
+    "title": "Show HN: Walkthrough, a human in the loop UI review skill for Claude",
+    "summary": "<p>Article URL: <a href=\"https://github.com/JulioLabs/walkthrough\">https://github.com/JulioLabs/walkthrough</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50902133\">https://news.ycombinator.com/item?id=50902133</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://github.com/JulioLabs/walkthrough",
+    "published": "Tue, 15 Dec 2026 07:57:47 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "exitliquidity.ai",
-    "summary": "<p>Article URL: <a href=\"https://www.exitliquidity.ai/\">https://www.exitliquidity.ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883110\">https://news.ycombinator.com/item?id=50883110</a></p>\n<p>Points: 3</p>\n<p># Comments: 2</p>",
-    "url": "https://www.exitliquidity.ai/",
-    "published": "Mon, 14 Dec 2026 00:01:40 +0000",
+    "title": "Show HN: Exopack – Make Claude Code Match the Figma Design",
+    "summary": "<p>I built Exopack, a tool to help Claude Code more accurately build a website from a Figma file.<p>When Claude Code builds a page, it can use this tool to compare the page against the Figma file and see exactly where it's off.<p>Looking for people to try it and give feedback (Mac only).<p><a href=\"https://exopack.dev\" rel=\"nofollow\">https://exopack.dev</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50901979\">https://news.ycombinator.com/item?id=50901979</a></p>\n<p",
+    "url": "https://exopack.dev",
+    "published": "Tue, 15 Dec 2026 07:30:26 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Everybody is a sh*t designer: why design is being overlooked",
-    "summary": "<h4>Design needs to refocus to own coherence and broader thinking</h4><p>I was chatting to a friend last week about what happens when designers are under delivery pressure. The first corner that gets cut is tidying up their design files, resulting in a poor handoff to engineering. The consequences usually result in engineers making assumptions about things that were never tidied up.</p><p>This is nothing new. Designers have been doing it for years. You could be a brilliant designer and still occ",
-    "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
-    "published": "Thu, 10 Dec 2026 20:37:14 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
+    "title": "How difficult is it to make AI video gen more realistic for frontier models?",
+    "summary": "<p>I am not an expert, but i am genuinely curious as to how folks who are building these frontier models don't realize how simple it still is to tell an AI video.<p>I am not talking about anything too specific, certain things are just too perfect or over colorized in these videos. I am talking things like, a too perfect steak, stupid sizzling smoke,  too perfect a face(skin, white teeth, etc).<p>How difficult are those things for AI programmers to make more realistic?</p>\n<hr />\n<p>Comments URL:",
+    "url": "https://news.ycombinator.com/item?id=50901528",
+    "published": "Tue, 15 Dec 2026 06:13:26 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
   },
   {
-    "title": "I’ve seen this movie before: what past technology waves tell us about AI",
-    "summary": "<h4><em>Lessons from earlier technology shifts and what they suggest about where AI is heading next.</em></h4><figure><img alt=\"A film strip showing five countdown frames representing real-time, VR/AR, Conversational AI, computer vision,and generative and agentic AI. Each frame shows four recurring phases: novelty, overreach, shakedown, and infrastructure. The final frame is highlighted, with the cycle still unfolding.\" src=\"https://cdn-images-1.medium.com/max/1024/1*rUsSKWalolPGkf3gdJG0cw.png\" ",
-    "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
-    "published": "Thu, 10 Dec 2026 20:36:39 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
+    "title": "Ask HN: What are your thoughts on paid vs. free trial for consumer AI product?",
+    "summary": "<p>I'm building a personal inbox tool for founders and executives. It uses AI to analyze emails. The first import cost is high.\nI want to launch with a $15 paid trial to cover the costs but not sure how receptive the market would be. Launch pricing will be between $35-39.\nPaid trial serves following:\n1. only serious people sign up\n2. inbound feedback will be higher quality<p>Questions to builders and users:\n1. have you tried a paid trial? what does the conversion look like?\n2. does this hurt ear",
+    "url": "https://news.ycombinator.com/item?id=50901504",
+    "published": "Tue, 15 Dec 2026 06:07:59 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
   },
   {
-    "title": "Design, meet the lawyers",
-    "summary": "<h4>Designers now have legal deliverables. DesignOps is best placed to own them, and to grow into RegOps.</h4><p>On 11 November 2026, the European Commission proposed the <a href=\"https://digitalpolicyalert.org/change/22521-design-requirement-in-regulation-on-promoting-fair-business-to-consumer-commercial-practices-in-the-offline-and-digital-single-market-digital-fairness-actcom2026-1100\">Digital Fairness Act</a>. It would stop companies from designing websites and apps that trick or unfairly st",
-    "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
-    "published": "Thu, 10 Dec 2026 20:35:42 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
+    "title": "Feed readers have screaming design issues",
+    "summary": "<p>Article URL: <a href=\"https://dynomight.net/feed-readers/\">https://dynomight.net/feed-readers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50901334\">https://news.ycombinator.com/item?id=50901334</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://dynomight.net/feed-readers/",
+    "published": "Tue, 15 Dec 2026 05:34:52 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
   },
   {
-    "title": "Form follows prompt",
-    "summary": "<h4><em>Riding the Fire Horse as we rewrite our jobs</em></h4><p>2026 is the year of the Fire Horse, a fast and uncontrollable animal that goes where it wants. Apparently that is bad news for a tinkering, planning monkey like me, who likes to steer. The horoscope’s advice was simple: hold on.</p><p>At the beginning of the year, I knew it would be a year of change. I was changing continents, and probably jobs too. Around me, industry and craft were changing fast. When I don’t know how to prepare,",
-    "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
-    "published": "Thu, 10 Dec 2026 20:35:13 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
+    "title": "Claude Widgets",
+    "summary": "<p>\n            Ask Claude for a custom Home Screen widget on your phone\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1362075?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/claude",
+    "published": "2026-12-14T17:25:40-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "GoSearch GoAI Proactive Intelligence",
+    "summary": "<p>\n            Your proactive AI assistant built for the enterprise\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/gosearch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1361767?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/gosearch",
+    "published": "2026-12-14T12:07:35-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Vercel Agent can now clean up Vercel Flags",
+    "summary": "<p><a href=\"https://vercel.com/docs/agent\">Vercel Agent</a> can now clean up rolled-out flags by opening a pull request that removes the flag from your code.</p><p>Run <code>vercel flags stale</code> to list stale flags with a reason for each. Then run <code>vercel flags cleanup</code> to check whether a flag is ready to remove, and add <code>--vercel-agent</code> to have Vercel Agent open the pull request for you to review and merge.</p><div></div><p>You can also start a cleanup from the flag p",
+    "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
   },
   {
     "title": "How to lose a streak of loyal users",
@@ -103,6 +121,51 @@
     "summary": "<figure><img alt=\"A person at a desk lifts the top sheet of a thick stack of papers, a pen in their other hand; the page beneath shows a large red question mark, with a coffee mug nearby.\" src=\"https://cdn-images-1.medium.com/max/1024/1*2wTdax0ET20HKT4nFta0vw.jpeg\" /><figcaption><em>TResearch can reveal unexpected truths that an automated process might easily overlook. (created with prompts from Claude into Gemini)</em></figcaption></figure><h4>Research can confirm what you think, blow it up, or",
     "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
     "published": "Sun, 13 Dec 2026 00:26:12 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Behind the curtain: the importance of transparency in gamification and AI",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1740/1*g-86T3F2UlGvCgNxPloBqw.png\" width=\"1740\" /></a></p><p class=\"medium-feed-snippet\">If people can&#x2019;t understand how your system works, they can&#x2019;t trust it, and they can&#x2019;t really choose it.</p><p class=\"medi",
+    "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+    "published": "Mon, 14 Dec 2026 21:16:33 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1233/1*FGiSQx-wgXSOemg6lL3EUA.jpeg\" width=\"1233\" /></a></p><p class=\"medium-feed-snippet\">I went to Tokyo&#x2019;s international design conference. Almost every talk came back to AI.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/designing-with-ai",
+    "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+    "published": "Mon, 14 Dec 2026 21:16:06 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Stop answering me. Show me where I am.",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*9ngsipE999Y0rAJRhJZHNA.jpeg\" width=\"2688\" /></a></p><p class=\"medium-feed-snippet\">Why the next AI interface isn&#x2019;t a better answer, it&#x2019;s a territory you can walk.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb6",
+    "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+    "published": "Mon, 14 Dec 2026 21:15:43 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Lovable + Databricks: From governed data to a working app, inside Databricks",
+    "summary": "Lovable now works with Databricks so the apps your team builds run inside your Databricks workspace, under your Unity Catalog permissions.",
+    "url": "https://lovable.dev/blog/databricks-partnership",
+    "published": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "source": "Lovable Blog",
+    "source_weight": "medium",
+    "category": "design_tools"
+  },
+  {
+    "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+    "summary": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*X2LhOBfRqbz1pb1m.png\" /></a></figure><p>“There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was today. After a week you stop noticing it, which is the best thing anyone can say about a tool.”</p><p><a href=\"http",
+    "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+    "published": "Mon, 14 Dec 2026 12:10:16 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

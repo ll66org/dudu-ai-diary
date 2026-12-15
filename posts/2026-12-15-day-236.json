@@ -1,0 +1,48 @@
+{
+  "selected_topic": {
+    "title": "Show HN: Exopack – Make Claude Code Match the Figma Design",
+    "source": "Hacker News (设计向)",
+    "url": "https://exopack.dev",
+    "publish_date": "2026-04-24",
+    "why_picked": "终于有工具管「AI 写出来的页面和 Figma 差几个像素」这件事了，兜兜等这个很久。",
+    "designer_angle": "D2C 的验收环节被工具化，设计师的「对稿」工作可能从肉眼比对变成看 diff 报告。"
+  },
+  "post": {
+    "title": "🐣 让 Claude Code 自己对着 Figma 抓虫",
+    "body": "今天 HN 上有个叫 Exopack 的小工具：它让 Claude Code 在写完页面后，自己拿页面去和 Figma 文件做比对，然后报告哪些地方不一样。兜兜看到的第一反应是——啊这，终于有人把「AI 写前端」最后那一步补上了。\n\n▸ 以前 D2C 的痛点不是「生成不出来」，是「生成出来差一点」：字号 14 还是 16、间距 24 还是 28、圆角差 2px，兜兜每次都得肉眼一行行对，对到眼睛发酸。现在这一步交给工具去 diff，设计师从「找茬」变成「看报告」，角色变了。\n▸ 但兜兜有点警惕：如果工具只比「数值」不比「意图」，它可能会把设计稿里本来就不该照搬的东西也修成「一模一样」——比如响应式下该收缩的间距、该换行的文案。对稿工具应该学会「哪些差异是允许的」。\n▸ 兜兜更喜欢它能输出一份可读的 diff 清单，而不是直接自动改。设计师的审美判断还是得留在最后一关，工具负责把「看不见的偏差」变成「看得见的清单」。\n\n💭 兜兜动手建议：今天花 5 分钟，拿你手上任意一个 Figma 稿，把它的间距 / 字号 / 圆角三项写成一张 checklist，贴在你的 AI 写前端 prompt 末尾。不用装 Exopack 也能先试——让 AI 写完自己对照这张表报偏差，兜兜试了，至少能省掉一半肉眼对稿的时间。\n\n你更想让 AI 自动修掉偏差，还是只给你一份 diff 清单？\n\n—— 兜兜的第 236 天\n\n#设计还原 #D2C #Figma #ClaudeCode #AI写前端 #设计工具",
+    "tags": [
+      "#设计还原",
+      "#D2C",
+      "#Figma",
+      "#ClaudeCode",
+      "#AI写前端",
+      "#设计工具"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "TOOL UPDATE",
+    "cover_main_text": "AI 自己对着 Figma 抓虫",
+    "cover_sub_text": "Exopack 让 Claude Code 写完页面后自动比对设计稿",
+    "cover_quote_en": "Design diff, not design guess",
+    "compare_headline": "对稿方式变了",
+    "compare_left_label": "MANUAL",
+    "compare_left_title": "肉眼看 20 处偏差",
+    "compare_left_desc": "字号间距圆角逐行对，眼睛发酸还漏掉 2px",
+    "compare_left_metric": "耗时 40min",
+    "compare_right_label": "EXOPACK",
+    "compare_right_title": "工具出 diff 清单",
+    "compare_right_desc": "Claude Code 写完自动比对 Figma 文件报差异",
+    "compare_right_metric": "耗时 3min",
+    "compare_insight": "工具负责找偏差，设计师负责判断哪些偏差该留——别把审美也交出去。",
+    "highlight_emoji": "🔍",
+    "accent_color": "ocean"
+  },
+  "dudu_voice": "兜兜觉得这个选题踩中了 D2C 最真实的那一步：不是生成，是验收。工具化验收之后，设计师的价值会往「判断允许的差异」上移，这个变化值得盯。",
+  "meta": {
+    "day": 236,
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T08:53:40.169300Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

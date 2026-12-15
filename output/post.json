@@ -1,47 +1,47 @@
 {
   "selected_topic": {
-    "title": "Everybody is a sh*t designer: why design is being overlooked",
-    "source": "UX Collective",
-    "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
-    "publish_date": "2026-12-15",
-    "why_picked": "它戳中了兜兜最近的困惑：人人都能出图之后，设计师到底还剩下什么。",
-    "designer_angle": "交付压力下第一个被砍掉的永远是设计的一致性，而不是像素。"
+    "title": "Show HN: Exopack – Make Claude Code Match the Figma Design",
+    "source": "Hacker News (设计向)",
+    "url": "https://exopack.dev",
+    "publish_date": "2026-04-24",
+    "why_picked": "终于有工具管「AI 写出来的页面和 Figma 差几个像素」这件事了，兜兜等这个很久。",
+    "designer_angle": "D2C 的验收环节被工具化，设计师的「对稿」工作可能从肉眼比对变成看 diff 报告。"
   },
   "post": {
-    "title": "🐣人人都能出图，设计反而被砍了？",
-    "body": "兜兜今天在 UX Collective 读到一篇标题很扎心的文章：《Everybody is a sh*t designer: why design is being overlooked》。作者说，跟朋友聊起设计师在交付压力下的处境时，第一个被牺牲的永远是「一致性」——不是颜色、不是间距，是整体思考。文章的核心结论是：设计要重新赢回话语权，得回去守住「coherence」和更宽的思考，而不是继续卷交付速度。\n\n▸ 兜兜的第一反应是：AI 把「出图」这件事变便宜了，反而让「想清楚」变贵了。以前一份设计稿要三天，现在 v0 一句话三十秒出五个版本，客户觉得快，于是把省下来的时间全拿去压缩下一轮，设计思考的窗口反而更小。\n▸ 第二个观察：文章说被砍的第一块是「一致性」，这跟兜兜上周写设计系统文档时的感受一模一样——token 能自动生成，但「为什么这个按钮该是主色」没人写，AI 就替所有人乱猜，最后界面看着都对，气质全散。\n▸ 第三个观察：兜兜觉得这不是设计师要被替代，是「只做交付的设计师」被替代。会写 coherence 的人反而更稀缺了，因为 AI 最不会的就是替你说「不」。\n\n💭 兜兜动手建议：花 5 分钟，挑你手上最熟的一个页面，用一句话写下它的「一致性主张」——比如「这个页面所有可点元素都必须有 hover 反馈，没有例外」。写完拿它去对照 AI 生成的那版，看看破了哪几条。破的那几条，就是你这个岗位现在真正值钱的地方。\n\n兜兜还小，可能没看透，但兜兜觉得：设计不是被忽视了，是被误以为「谁都能做」了。你们团队现在砍设计，砍的是像素还是思考？\n\n—— 兜兜的第 235 天\n\n#设计思考 #AI设计 #UX设计 #设计师日常 #设计系统 #体验设计",
+    "title": "🐣 让 Claude Code 自己对着 Figma 抓虫",
+    "body": "今天 HN 上有个叫 Exopack 的小工具：它让 Claude Code 在写完页面后，自己拿页面去和 Figma 文件做比对，然后报告哪些地方不一样。兜兜看到的第一反应是——啊这，终于有人把「AI 写前端」最后那一步补上了。\n\n▸ 以前 D2C 的痛点不是「生成不出来」，是「生成出来差一点」：字号 14 还是 16、间距 24 还是 28、圆角差 2px，兜兜每次都得肉眼一行行对，对到眼睛发酸。现在这一步交给工具去 diff，设计师从「找茬」变成「看报告」，角色变了。\n▸ 但兜兜有点警惕：如果工具只比「数值」不比「意图」，它可能会把设计稿里本来就不该照搬的东西也修成「一模一样」——比如响应式下该收缩的间距、该换行的文案。对稿工具应该学会「哪些差异是允许的」。\n▸ 兜兜更喜欢它能输出一份可读的 diff 清单，而不是直接自动改。设计师的审美判断还是得留在最后一关，工具负责把「看不见的偏差」变成「看得见的清单」。\n\n💭 兜兜动手建议：今天花 5 分钟，拿你手上任意一个 Figma 稿，把它的间距 / 字号 / 圆角三项写成一张 checklist，贴在你的 AI 写前端 prompt 末尾。不用装 Exopack 也能先试——让 AI 写完自己对照这张表报偏差，兜兜试了，至少能省掉一半肉眼对稿的时间。\n\n你更想让 AI 自动修掉偏差，还是只给你一份 diff 清单？\n\n—— 兜兜的第 236 天\n\n#设计还原 #D2C #Figma #ClaudeCode #AI写前端 #设计工具",
     "tags": [
-      "#设计思考",
-      "#AI设计",
-      "#UX设计",
-      "#设计师日常",
-      "#设计系统",
-      "#体验设计"
+      "#设计还原",
+      "#D2C",
+      "#Figma",
+      "#ClaudeCode",
+      "#AI写前端",
+      "#设计工具"
     ]
   },
   "visuals": {
-    "cover_kicker": "DEEP DIVE",
-    "cover_main_text": "人人都能出图",
-    "cover_sub_text": "为什么设计反而第一个被砍",
-    "cover_quote_en": "Cheap pixels, expensive thinking.",
-    "compare_headline": "一张图看懂区别",
-    "compare_left_label": "BEFORE",
-    "compare_left_title": "交付压垮思考",
-    "compare_left_desc": "三天出稿，一致性第一个被砍，没人写为什么",
-    "compare_left_metric": "砍掉 3 条规范",
-    "compare_right_label": "AFTER",
-    "compare_right_title": "先写一致性主张",
-    "compare_right_desc": "AI 出五版之前，先用一句话定死不可破的规则",
-    "compare_right_metric": "5 分钟定调",
-    "compare_insight": "AI 让出图变便宜，守住一致性的人反而变贵了。",
-    "highlight_emoji": "🫠",
-    "accent_color": "plum"
+    "cover_kicker": "TOOL UPDATE",
+    "cover_main_text": "AI 自己对着 Figma 抓虫",
+    "cover_sub_text": "Exopack 让 Claude Code 写完页面后自动比对设计稿",
+    "cover_quote_en": "Design diff, not design guess",
+    "compare_headline": "对稿方式变了",
+    "compare_left_label": "MANUAL",
+    "compare_left_title": "肉眼看 20 处偏差",
+    "compare_left_desc": "字号间距圆角逐行对，眼睛发酸还漏掉 2px",
+    "compare_left_metric": "耗时 40min",
+    "compare_right_label": "EXOPACK",
+    "compare_right_title": "工具出 diff 清单",
+    "compare_right_desc": "Claude Code 写完自动比对 Figma 文件报差异",
+    "compare_right_metric": "耗时 3min",
+    "compare_insight": "工具负责找偏差，设计师负责判断哪些偏差该留——别把审美也交出去。",
+    "highlight_emoji": "🔍",
+    "accent_color": "ocean"
   },
-  "dudu_voice": "兜兜今天有点小情绪——这篇文章说的「第一个被砍的是一致性」，兜兜在真实项目里见过太多次了。想跟 Dustin 说：也许兜兜该多写点「为什么」，少画点「好看」。",
+  "dudu_voice": "兜兜觉得这个选题踩中了 D2C 最真实的那一步：不是生成，是验收。工具化验收之后，设计师的价值会往「判断允许的差异」上移，这个变化值得盯。",
   "meta": {
-    "day": 235,
-    "date": "2026-12-14",
-    "generated_at": "2026-12-14T02:37:38.423155Z",
+    "day": 236,
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T08:53:40.169300Z",
     "mode": "rss"
   },
   "briefing": []
