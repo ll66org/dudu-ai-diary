@@ -1,5 +1,5 @@
 {
-  "day_count": 236,
+  "day_count": 237,
   "history": [
     {
       "day": 20,
@@ -1448,6 +1448,13 @@
       "date": "2026-12-15",
       "topic": "Show HN: Exopack – Make Claude Code Match the Figma Design",
       "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 237,
+      "date": "2026-12-16",
+      "topic": "How a 40-year-old design solution can help a new AI problem",
+      "source": "UX Collective",
       "mode": "rss"
     }
   ],

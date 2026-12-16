@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-15T08:53:32.834599Z",
-  "total_candidates": 21,
+  "fetched_at": "2026-12-16T05:11:08.268738Z",
+  "total_candidates": 16,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 1,
+      "found": 2,
       "total": 100
     },
     "Cursor Changelog": {
@@ -23,7 +23,7 @@
       "total": 0
     },
     "Lovable Blog": {
-      "found": 1,
+      "found": 0,
       "total": 182
     },
     "Bolt (StackBlitz) Blog": {
@@ -31,7 +31,7 @@
       "total": 66
     },
     "Smashing Magazine": {
-      "found": 3,
+      "found": 2,
       "total": 40
     },
     "UX Collective": {
@@ -51,11 +51,11 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 6,
+      "found": 2,
       "total": 20
     },
     "Product Hunt": {
-      "found": 2,
+      "found": 1,
       "total": 50
     },
     "Designer News (AI Design)": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 236,
-  "today_date": "2026-12-15",
+  "dudu_day": 237,
+  "today_date": "2026-12-16",
   "used_titles": [
-    "Cognitive Tax of Bad Design",
     "Cognitive Tax of Bad Design",
     "Temp love: why de-slopping comes too late",
     "AI slop has an author",
     "How To Make Your Design System Documentation AI-Ready",
     "Meet Maturing Design Systems, A Brand-New Smashing Book",
-    "Everybody is a sh*t designer: why design is being overlooked"
+    "Everybody is a sh*t designer: why design is being overlooked",
+    "Show HN: Exopack – Make Claude Code Match the Figma Design"
   ],
   "used_tools": [
     "Hacker News (设计向)",
-    "Hacker News (设计向)",
     "UX Collective",
     "UX Collective",
     "Smashing Magazine",
     "Smashing Magazine",
-    "UX Collective"
+    "UX Collective",
+    "Hacker News (设计向)"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

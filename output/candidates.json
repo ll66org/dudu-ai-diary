@@ -1,84 +1,75 @@
 [
   {
-    "title": "I built an MCP server for mitmproxy to let AI agents inspect HTTP traffic",
-    "summary": "<p>Article URL: <a href=\"https://github.com/lups2000/mitmproxy-MCP\">https://github.com/lups2000/mitmproxy-MCP</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50902141\">https://news.ycombinator.com/item?id=50902141</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://github.com/lups2000/mitmproxy-MCP",
-    "published": "Tue, 15 Dec 2026 07:59:17 +0000",
+    "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
+    "summary": "<p>Article URL: <a href=\"https://tranhoangtu-it.github.io/mcp-shield/\">https://tranhoangtu-it.github.io/mcp-shield/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50915152\">https://news.ycombinator.com/item?id=50915152</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://tranhoangtu-it.github.io/mcp-shield/",
+    "published": "Wed, 16 Dec 2026 05:04:39 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Show HN: Walkthrough, a human in the loop UI review skill for Claude",
-    "summary": "<p>Article URL: <a href=\"https://github.com/JulioLabs/walkthrough\">https://github.com/JulioLabs/walkthrough</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50902133\">https://news.ycombinator.com/item?id=50902133</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://github.com/JulioLabs/walkthrough",
-    "published": "Tue, 15 Dec 2026 07:57:47 +0000",
+    "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
+    "summary": "<p>Article URL: <a href=\"https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html\">https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913907\">https://news.ycombinator.com/item?id=50913907</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+    "published": "Wed, 16 Dec 2026 02:14:03 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Show HN: Exopack – Make Claude Code Match the Figma Design",
-    "summary": "<p>I built Exopack, a tool to help Claude Code more accurately build a website from a Figma file.<p>When Claude Code builds a page, it can use this tool to compare the page against the Figma file and see exactly where it's off.<p>Looking for people to try it and give feedback (Mac only).<p><a href=\"https://exopack.dev\" rel=\"nofollow\">https://exopack.dev</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50901979\">https://news.ycombinator.com/item?id=50901979</a></p>\n<p",
-    "url": "https://exopack.dev",
-    "published": "Tue, 15 Dec 2026 07:30:26 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "How difficult is it to make AI video gen more realistic for frontier models?",
-    "summary": "<p>I am not an expert, but i am genuinely curious as to how folks who are building these frontier models don't realize how simple it still is to tell an AI video.<p>I am not talking about anything too specific, certain things are just too perfect or over colorized in these videos. I am talking things like, a too perfect steak, stupid sizzling smoke,  too perfect a face(skin, white teeth, etc).<p>How difficult are those things for AI programmers to make more realistic?</p>\n<hr />\n<p>Comments URL:",
-    "url": "https://news.ycombinator.com/item?id=50901528",
-    "published": "Tue, 15 Dec 2026 06:13:26 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Ask HN: What are your thoughts on paid vs. free trial for consumer AI product?",
-    "summary": "<p>I'm building a personal inbox tool for founders and executives. It uses AI to analyze emails. The first import cost is high.\nI want to launch with a $15 paid trial to cover the costs but not sure how receptive the market would be. Launch pricing will be between $35-39.\nPaid trial serves following:\n1. only serious people sign up\n2. inbound feedback will be higher quality<p>Questions to builders and users:\n1. have you tried a paid trial? what does the conversion look like?\n2. does this hurt ear",
-    "url": "https://news.ycombinator.com/item?id=50901504",
-    "published": "Tue, 15 Dec 2026 06:07:59 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Feed readers have screaming design issues",
-    "summary": "<p>Article URL: <a href=\"https://dynomight.net/feed-readers/\">https://dynomight.net/feed-readers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50901334\">https://news.ycombinator.com/item?id=50901334</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://dynomight.net/feed-readers/",
-    "published": "Tue, 15 Dec 2026 05:34:52 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Claude Widgets",
-    "summary": "<p>\n            Ask Claude for a custom Home Screen widget on your phone\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1362075?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/claude",
-    "published": "2026-12-14T17:25:40-08:00",
+    "title": "Sakana Code",
+    "summary": "<p>\n            A coding agent built for Sakana Fugu Max\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1362474?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/sakana-fugu",
+    "published": "2026-12-14T22:47:53-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "GoSearch GoAI Proactive Intelligence",
-    "summary": "<p>\n            Your proactive AI assistant built for the enterprise\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/gosearch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1361767?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/gosearch",
-    "published": "2026-12-14T12:07:35-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Vercel Agent can now clean up Vercel Flags",
-    "summary": "<p><a href=\"https://vercel.com/docs/agent\">Vercel Agent</a> can now clean up rolled-out flags by opening a pull request that removes the flag from your code.</p><p>Run <code>vercel flags stale</code> to list stale flags with a reason for each. Then run <code>vercel flags cleanup</code> to check whether a flag is ready to remove, and add <code>--vercel-agent</code> to have Vercel Agent open the pull request for you to review and merge.</p><div></div><p>You can also start a cleanup from the flag p",
-    "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+    "title": "How we make Vercel Flags fast",
+    "summary": "<p>Over 25 billion flag evaluations run on <a href=\"https://vercel.com/docs/flags/vercel-flags\">Vercel Flags</a> every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.</p><p>Evaluations stay fast because they don't touch the network. Your application still needs the current rules before its first evaluation, though, and it needs to know when those rules change. Checking with the Flags service o",
+    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
     "category": "design_tools"
+  },
+  {
+    "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+    "summary": "<div></div><p>DeepSeek V4.1 Flash 1214 is now available as a featured model in <a href=\"https://vercel.com/docs/ai-gateway/token-pass\">Vercel Token Pass</a>, with parallel tool calling and a 1M-token context window.</p><p>If you already use <code>deepseek/deepseek-v4.1-flash</code>, your requests now use the 1214 weights instead of 1017. No configuration changes are needed.</p><h3>Token Pass</h3><p><a href=\"https://vercel.com/get/token-pass\">Token Pass</a> is an Early Access subscription for Pro",
+    "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "How a 40-year-old design solution can help a new AI problem",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1400/1*_wiXo1jTZd_D3YcJ_iFBvQ.png\" width=\"1400\" /></a></p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p>",
+    "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+    "published": "Tue, 15 Dec 2026 23:08:20 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Human-in-the-loop AI needs more than an “Approve” button",
+    "summary": "<h4>Designers can turn the illusion of human oversight into real control.</h4><figure><img alt=\"An anxious designer hesitates as a smiling AI robot encourages him to approve the deletion of 274 files, illustrating the challenges of meaningful human oversight in AI systems.\" src=\"https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png\" /></figure><p>The first time an AI agent asked for my permission to run a command, I read every word. A week later, I was clicking “Approve” (almost)",
+    "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+    "published": "Tue, 15 Dec 2026 23:04:51 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "GTA 6 and what AI doesn’t design",
+    "summary": "<h4>Using AI is not why the design is good</h4><blockquote><em>❝ The only way we’re gonna get through this is by sticking together. Being a team.❞ <br />Lucia Caminos, </em>Grand Theft Auto VI</blockquote><figure><img alt=\"A wide shot of Vice City in GTA 6 at twilight: Traffic waits on both sides of a drawbridge as a speedboat skims toward the city’s skyline.\" src=\"https://cdn-images-1.medium.com/max/1024/1*R89nt6wy-i22xB6qxj02vw.avif\" /><figcaption>Leonida, GTA 6 <a href=\"https://www.rockstarga",
+    "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+    "published": "Tue, 15 Dec 2026 23:04:40 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
   },
   {
     "title": "How to lose a streak of loyal users",
@@ -103,24 +94,6 @@
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/902/1*rkWeBnZXws6ML9_d6kCF3w.gif\" width=\"902\" /></a></p><p class=\"medium-feed-snippet\">5 reasons why learning about code as a designer is still worth it.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-wi",
     "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
     "published": "Sun, 13 Dec 2026 00:33:37 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "An ever sharper tool",
-    "summary": "<h4>When making sense of the world stops being a job</h4><blockquote>The painter can no longer say that what he does is as the world looks to him because he cannot look at the world any more, it has been photographed too much and he has to say that he does something else. In former times a painter said he painted what he saw of course he didn’t but anyway he could say it, now he does not want to say it because seeing it is not interesting.</blockquote><blockquote><em>Gertrude Stein, </em><a href",
-    "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
-    "published": "Sun, 13 Dec 2026 00:27:02 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "AI won’t tell you what you need to hear. Your idea sucks.",
-    "summary": "<figure><img alt=\"A person at a desk lifts the top sheet of a thick stack of papers, a pen in their other hand; the page beneath shows a large red question mark, with a coffee mug nearby.\" src=\"https://cdn-images-1.medium.com/max/1024/1*2wTdax0ET20HKT4nFta0vw.jpeg\" /><figcaption><em>TResearch can reveal unexpected truths that an automated process might easily overlook. (created with prompts from Claude into Gemini)</em></figcaption></figure><h4>Research can confirm what you think, blow it up, or",
-    "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
-    "published": "Sun, 13 Dec 2026 00:26:12 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -153,28 +126,10 @@
     "category": "design_communities"
   },
   {
-    "title": "Lovable + Databricks: From governed data to a working app, inside Databricks",
-    "summary": "Lovable now works with Databricks so the apps your team builds run inside your Databricks workspace, under your Unity Catalog permissions.",
-    "url": "https://lovable.dev/blog/databricks-partnership",
-    "published": "Mon, 14 Dec 2026 20:00:00 GMT",
-    "source": "Lovable Blog",
-    "source_weight": "medium",
-    "category": "design_tools"
-  },
-  {
     "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
     "summary": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*X2LhOBfRqbz1pb1m.png\" /></a></figure><p>“There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was today. After a week you stop noticing it, which is the best thing anyone can say about a tool.”</p><p><a href=\"http",
     "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
     "published": "Mon, 14 Dec 2026 12:10:16 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Your plane is built to withstand the worst. Why isn’t your product?",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1500/0*Dpv-qXDDndoCZ9jx.jpeg\" width=\"1500\" /></a></p><p class=\"medium-feed-snippet\">Lessons from aviation on how to fail in the best way.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-pr",
-    "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
-    "published": "Fri, 11 Dec 2026 18:51:45 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
