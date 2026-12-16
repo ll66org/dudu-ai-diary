@@ -1,30 +1,57 @@
 [
   {
-    "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
-    "summary": "<p>Article URL: <a href=\"https://tranhoangtu-it.github.io/mcp-shield/\">https://tranhoangtu-it.github.io/mcp-shield/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50915152\">https://news.ycombinator.com/item?id=50915152</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://tranhoangtu-it.github.io/mcp-shield/",
-    "published": "Wed, 16 Dec 2026 05:04:39 +0000",
+    "title": "Show HN: Track what all your AI agents did in one feed",
+    "summary": "<p>I run a bunch of agents: Claude Code, Codex, a couple of Grok Bots, ChatGPT, Muse. I couldn't keep track of which did what, esp when agents are getting more proactive at doing stuff.<p>So I built Monologue. When an agent does something on for you, like sending an email, buying something, pushing code or deploying, it reports one line to a feed, with a link to the result.<p>Pro-tip: one of your agents can read the feed and brief you on what the others did. Kind of like a chief of staff.<p>Copy",
+    "url": "https://www.monologue.events/",
+    "published": "Wed, 16 Dec 2026 18:51:10 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
-    "summary": "<p>Article URL: <a href=\"https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html\">https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913907\">https://news.ycombinator.com/item?id=50913907</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
-    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-    "published": "Wed, 16 Dec 2026 02:14:03 +0000",
+    "title": "All Models Are Hardware Co-Design",
+    "summary": "<p>Article URL: <a href=\"https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/\">https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50923982\">https://news.ycombinator.com/item?id=50923982</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/",
+    "published": "Wed, 16 Dec 2026 18:45:42 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Sakana Code",
-    "summary": "<p>\n            A coding agent built for Sakana Fugu Max\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1362474?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/sakana-fugu",
-    "published": "2026-12-14T22:47:53-08:00",
-    "source": "Product Hunt",
+    "title": "Julia CI secrets compromised by AI-assisted attacker (AWS, PyPI, signing keys)",
+    "summary": "<p>Article URL: <a href=\"https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871\">https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50923959\">https://news.ycombinator.com/item?id=50923959</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
+    "published": "Wed, 16 Dec 2026 18:44:42 +0000",
+    "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
+  },
+  {
+    "title": "HarnessAgent v2 adds durable execution",
+    "summary": "<p>The AI SDK’s <a href=\"https://ai-sdk.dev/docs/ai-sdk-harnesses/harness-agent\"><code>HarnessAgent</code></a> v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes.</p><p>v2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK harness built on a configurable <code>ToolLoopAgent</code>.</p><p>To enable durability, give the agent a stable <c",
+    "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "You can now sign in to Vercel with your Claude account",
+    "summary": "<p>You can now sign in to Vercel with your Claude account. </p><p>To sign in, add the Vercel plugin in Claude, then sign up or sign in to Vercel with your Claude account as you connect. </p><p>Signing in and approving the connection are separate steps, so after you sign in, Vercel asks you to approve the connection.</p><p>Once the connection is approved, \"Continue with Claude\" appears as a sign-in option on the Vercel and v0 sign-in and sign-up pages.</p><div></div><p>If you already have a Verce",
+    "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "Raven 1 now available on AI Gateway for free",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/raven-1\">Raven 1 from LangChain</a> is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.</p><p>With a 5M-token context window, it takes long runs whole instead of making you truncate or summarize them, answers yes/no, multiple-choice, and score questions about them",
+    "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
   },
   {
     "title": "How we make Vercel Flags fast",
@@ -36,19 +63,19 @@
     "category": "design_tools"
   },
   {
-    "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
-    "summary": "<div></div><p>DeepSeek V4.1 Flash 1214 is now available as a featured model in <a href=\"https://vercel.com/docs/ai-gateway/token-pass\">Vercel Token Pass</a>, with parallel tool calling and a 1M-token context window.</p><p>If you already use <code>deepseek/deepseek-v4.1-flash</code>, your requests now use the 1214 weights instead of 1017. No configuration changes are needed.</p><h3>Token Pass</h3><p><a href=\"https://vercel.com/get/token-pass\">Token Pass</a> is an Early Access subscription for Pro",
-    "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
+    "title": "Lovable’s first tender offer: sharing the value our team has built",
+    "summary": "Lovable has completed its first tender offer. Existing investors increased their stake, and eligible team members, including alumni, could sell part of their vested equity at our Series C share price.",
+    "url": "https://lovable.dev/blog/first-tender-offer",
+    "published": "Wed, 16 Dec 2026 10:00:00 GMT",
+    "source": "Lovable Blog",
+    "source_weight": "medium",
     "category": "design_tools"
   },
   {
-    "title": "How a 40-year-old design solution can help a new AI problem",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1400/1*_wiXo1jTZd_D3YcJ_iFBvQ.png\" width=\"1400\" /></a></p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p>",
-    "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
-    "published": "Tue, 15 Dec 2026 23:08:20 GMT",
+    "title": "AI isn’t to blame. The people who own it are.",
+    "summary": "<h4><em>What a decade in AI taught me about who to blame.</em></h4><p>Every week brings a new AI headline: stolen artwork, deepfakes, data centers draining water supplies, jobs vanishing overnight. It’s easy to point at AI as the villain. But after a decade of working with AI products, I think we’re aiming outrage at the wrong target.</p><h3>Before the boom</h3><p>I’ve worked with AI products for almost 10 years. In 2016, most companies were still climbing the analytics maturity ladder. Few were",
+    "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+    "published": "Wed, 16 Dec 2026 07:34:32 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -85,15 +112,6 @@
     "summary": "<figure><img alt=\"Hand-drawn sketch of heavy gray squares crowded together on the left. Moving right, they break apart and turn into small, simple tool shapes, some of them green, including a magnifying glass, a hammer and a hook.\" src=\"https://cdn-images-1.medium.com/max/1024/1*aaBmjRlPVogmgMD5xcr_Pg.png\" /></figure><h4>AI helps teams decide what to build, but designers need small tools of their own to get the details right.</h4><h4>One small, annoying problem</h4><p>It was my first day at a ne",
     "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
     "published": "Sun, 13 Dec 2026 00:33:57 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "How learning about code changed the way I design with AI",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/902/1*rkWeBnZXws6ML9_d6kCF3w.gif\" width=\"902\" /></a></p><p class=\"medium-feed-snippet\">5 reasons why learning about code as a designer is still worth it.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-wi",
-    "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
-    "published": "Sun, 13 Dec 2026 00:33:37 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
