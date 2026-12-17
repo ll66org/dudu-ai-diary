@@ -1,5 +1,5 @@
 {
-  "day_count": 237,
+  "day_count": 238,
   "history": [
     {
       "day": 20,
@@ -1462,6 +1462,13 @@
       "date": "2026-12-16",
       "topic": "Show HN: Track what all your AI agents did in one feed",
       "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 238,
+      "date": "2026-12-17",
+      "topic": "Human-in-the-loop AI needs more than an “Approve” button",
+      "source": "UX Collective",
       "mode": "rss"
     }
   ],

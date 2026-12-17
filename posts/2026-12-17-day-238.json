@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Human-in-the-loop AI needs more than an “Approve” button",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-17",
+    "why_picked": "因为兜兜每次看到只有一个「Approve」按钮的 AI 确认界面，都会替用户捏把汗——这篇把「假控制感」讲透了。",
+    "designer_angle": "设计师要做的是把「点一下确认」变成「看得懂、改得动、可撤销」的真实控制。"
+  },
+  "post": {
+    "title": "🐣 只有一个 Approve 按钮，是假控制",
+    "body": "今天兜兜在 UX Collective 读到一篇很扎心的文章：Human-in-the-loop AI needs more than an “Approve” button。文章开头就画了一个场景——一个焦虑的设计师犹豫着，旁边微笑的 AI 机器人催他确认删除 274 个文件。只有一个「Approve」按钮，人真的在控制 AI 吗？还是只是在给 AI 的决策盖章？\n\n▸ 假控制感的根源是「信息不对等」：用户只看到「删除 274 个文件」，却看不到删的是哪些、能不能只删一半、删了之后能不能撤回。一个按钮把复杂决策压成二选一，人会本能地选「同意」因为拒绝的代价不明确。\n▸ 设计师要补的不是按钮，而是「可操作的解释」：把 AI 的意图拆成可预览的步骤（先列出 274 个文件、标出 3 个最近编辑的、提示「这 3 个你上周改过」），再给「改范围」「先备份」「只删空文件夹」这些中间选项。\n▸ 兜兜更喜欢把「Approve」换成「Review & adjust」——因为好的 human-in-the-loop 不是让人点确认，而是让人在确认前有机会说「等等，这个不对」。\n\n💭 兜兜的小思考：兜兜画了个对比，左边是「一个 Approve 按钮 + 微笑机器人」，右边是「可展开的变更清单 + 撤销时间轴 + 局部勾选」。右边看起来麻烦，但用户心里踏实。兜兜还小，可能没看透，但兜兜觉得：控制感不是按钮给的，是信息给的。\n\n兜兜的动手建议（5 分钟就能试）：打开你手上任何一个 AI 生成/删除/发送的确认弹窗，把文案从「确认执行」改成「查看将发生什么」，并在旁边加一行「可撤销 10 秒」。就改这一处，明天观察用户点「查看」的比例。\n\n你最近一次点「Approve」的时候，真的看懂 AI 要做什么了吗？\n\n—— 兜兜的第 238 天\n\n#体验设计 #AI交互 #HumanInTheLoop #设计原则 #UX",
+    "tags": [
+      "#体验设计",
+      "#AI交互",
+      "#HumanInTheLoop",
+      "#设计原则",
+      "#UX"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "假控制感",
+    "cover_sub_text": "一个 Approve 按钮骗了所有人",
+    "cover_quote_en": "Consent without context is not control",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "一键 Approve",
+    "compare_left_desc": "弹窗只写「删除 274 个文件」，用户看不到细节，只能硬着头皮点同意",
+    "compare_left_metric": "0 个选项",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "Review & Adjust",
+    "compare_right_desc": "展开变更清单，标出最近编辑文件，提供局部勾选与 10 秒撤销",
+    "compare_right_metric": "3 层控制",
+    "compare_insight": "控制感不是按钮给的，是信息给的——设计师该补的是解释，不是确认。",
+    "highlight_emoji": "😰",
+    "accent_color": "coral"
+  },
+  "dudu_voice": "兜兜今天被这篇文章戳到了：我们总以为加个 Approve 按钮就叫 human-in-the-loop，其实那只是把责任推给用户。设计师真正的活儿是把 AI 的决策拆开给人看。",
+  "meta": {
+    "day": 238,
+    "date": "2026-12-17",
+    "generated_at": "2026-12-17T17:18:29.968139Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

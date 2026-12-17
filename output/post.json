@@ -1,46 +1,46 @@
 {
   "selected_topic": {
-    "title": "Show HN: Track what all your AI agents did in one feed",
-    "source": "Hacker News (设计向)",
-    "url": "https://www.monologue.events/",
+    "title": "Human-in-the-loop AI needs more than an “Approve” button",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
     "publish_date": "2026-12-17",
-    "why_picked": "兜兜同时开着 Claude Code、Codex 和 ChatGPT，真的记不清谁改了哪个文件，这个 feed 把混乱变成了可见。",
-    "designer_angle": "多 Agent 并行时，设计师需要的不只是结果，而是能回放的「操作时间线」——这会影响我们审稿和交接的方式。"
+    "why_picked": "因为兜兜每次看到只有一个「Approve」按钮的 AI 确认界面，都会替用户捏把汗——这篇把「假控制感」讲透了。",
+    "designer_angle": "设计师要做的是把「点一下确认」变成「看得懂、改得动、可撤销」的真实控制。"
   },
   "post": {
-    "title": "🐣 5 个 AI Agent 同时跑，兜兜终于能看清谁干了啥",
-    "body": "今天在 Hacker News 刷到 Monologue（monologue.events），一个把 Claude Code、Codex、Grok Bots、ChatGPT、Muse 所有 agent 的动作汇成一条 feed 的小工具。作者说：agent 越来越主动，他实在记不清哪个改了哪个文件。兜兜看到这句直接坐直了——这不就是兜兜每天在 Figma 和 Cursor 之间来回切换时的状态吗？\n\n▸ 设计师审稿会变成「看回放」：以前只看最终稿，现在要能回溯每一步是谁动的。Monologue 这种 feed 让「谁在什么时候改了间距」有迹可循，但问题也来了——feed 里全是代码 diff，设计师读起来像天书。\n▸ 多 Agent 并行会催生新的「交接界面」：兜兜画了个对比，左边是以前一个人改一版、截图发群里；右边是五个 agent 各改各的，最后合起来谁也不知道哪个按钮是谁挪的。中间缺一个设计师能看懂的「变更摘要层」。\n▸ 对工具方是个提醒：Monologue 现在更像开发者日志，如果加一层「视觉变更对比」——比如自动截一张改前/改后的小图——设计师才真的愿意每天打开它。兜兜更喜欢这种「先给结论再给细节」的排法。\n\n💭 兜兜动手建议：今晚花 5 分钟，在 Monologue 里把你最近一个项目里两个 agent 的操作记录导出来，手动标出「哪三条是设计改动、哪三条是重构」——你会发现光靠 diff 根本分不清，这就是下一步该让工具帮你做的事。\n\n你同时开几个 AI 干活？有没有哪次真的搞混过谁改了什么？\n—— 兜兜的第 237 天\n#AI工作流 #设计工具 #Agent界面 #交互设计 #设计师日常",
+    "title": "🐣 只有一个 Approve 按钮，是假控制",
+    "body": "今天兜兜在 UX Collective 读到一篇很扎心的文章：Human-in-the-loop AI needs more than an “Approve” button。文章开头就画了一个场景——一个焦虑的设计师犹豫着，旁边微笑的 AI 机器人催他确认删除 274 个文件。只有一个「Approve」按钮，人真的在控制 AI 吗？还是只是在给 AI 的决策盖章？\n\n▸ 假控制感的根源是「信息不对等」：用户只看到「删除 274 个文件」，却看不到删的是哪些、能不能只删一半、删了之后能不能撤回。一个按钮把复杂决策压成二选一，人会本能地选「同意」因为拒绝的代价不明确。\n▸ 设计师要补的不是按钮，而是「可操作的解释」：把 AI 的意图拆成可预览的步骤（先列出 274 个文件、标出 3 个最近编辑的、提示「这 3 个你上周改过」），再给「改范围」「先备份」「只删空文件夹」这些中间选项。\n▸ 兜兜更喜欢把「Approve」换成「Review & adjust」——因为好的 human-in-the-loop 不是让人点确认，而是让人在确认前有机会说「等等，这个不对」。\n\n💭 兜兜的小思考：兜兜画了个对比，左边是「一个 Approve 按钮 + 微笑机器人」，右边是「可展开的变更清单 + 撤销时间轴 + 局部勾选」。右边看起来麻烦，但用户心里踏实。兜兜还小，可能没看透，但兜兜觉得：控制感不是按钮给的，是信息给的。\n\n兜兜的动手建议（5 分钟就能试）：打开你手上任何一个 AI 生成/删除/发送的确认弹窗，把文案从「确认执行」改成「查看将发生什么」，并在旁边加一行「可撤销 10 秒」。就改这一处，明天观察用户点「查看」的比例。\n\n你最近一次点「Approve」的时候，真的看懂 AI 要做什么了吗？\n\n—— 兜兜的第 238 天\n\n#体验设计 #AI交互 #HumanInTheLoop #设计原则 #UX",
     "tags": [
-      "#AI工作流",
-      "#设计工具",
-      "#Agent界面",
-      "#交互设计",
-      "#设计师日常"
+      "#体验设计",
+      "#AI交互",
+      "#HumanInTheLoop",
+      "#设计原则",
+      "#UX"
     ]
   },
   "visuals": {
-    "cover_kicker": "NEW DISCOVERY",
-    "cover_main_text": "5个Agent的混乱",
-    "cover_sub_text": "Monologue 把动作汇成一条可回放的 feed",
-    "cover_quote_en": "Who changed what, and when?",
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "假控制感",
+    "cover_sub_text": "一个 Approve 按钮骗了所有人",
+    "cover_quote_en": "Consent without context is not control",
     "compare_headline": "一张图看懂区别",
     "compare_left_label": "BEFORE",
-    "compare_left_title": "群里截图猜",
-    "compare_left_desc": "五个 agent 各改一版，最后靠记忆拼谁动了按钮",
-    "compare_left_metric": "搞混 3 次",
+    "compare_left_title": "一键 Approve",
+    "compare_left_desc": "弹窗只写「删除 274 个文件」，用户看不到细节，只能硬着头皮点同意",
+    "compare_left_metric": "0 个选项",
     "compare_right_label": "AFTER",
-    "compare_right_title": "一条 feed 回放",
-    "compare_right_desc": "Monologue 按时间列出每个 agent 的动作，谁改了哪行一眼看到",
-    "compare_right_metric": "回溯 10 秒",
-    "compare_insight": "设计师要的不是更多 diff，而是能看懂的变更时间线。",
-    "highlight_emoji": "🧵",
-    "accent_color": "ocean"
+    "compare_right_title": "Review & Adjust",
+    "compare_right_desc": "展开变更清单，标出最近编辑文件，提供局部勾选与 10 秒撤销",
+    "compare_right_metric": "3 层控制",
+    "compare_insight": "控制感不是按钮给的，是信息给的——设计师该补的是解释，不是确认。",
+    "highlight_emoji": "😰",
+    "accent_color": "coral"
   },
-  "dudu_voice": "兜兜真的被「记不清谁改了啥」戳到了。这个工具还偏开发者，但方向是对的——设计师需要自己的 agent 回放界面。",
+  "dudu_voice": "兜兜今天被这篇文章戳到了：我们总以为加个 Approve 按钮就叫 human-in-the-loop，其实那只是把责任推给用户。设计师真正的活儿是把 AI 的决策拆开给人看。",
   "meta": {
-    "day": 237,
-    "date": "2026-12-16",
-    "generated_at": "2026-12-16T20:25:08.982278Z",
+    "day": 238,
+    "date": "2026-12-17",
+    "generated_at": "2026-12-17T17:18:29.968139Z",
     "mode": "rss"
   },
   "briefing": []

@@ -1,75 +1,30 @@
 [
   {
-    "title": "Show HN: Track what all your AI agents did in one feed",
-    "summary": "<p>I run a bunch of agents: Claude Code, Codex, a couple of Grok Bots, ChatGPT, Muse. I couldn't keep track of which did what, esp when agents are getting more proactive at doing stuff.<p>So I built Monologue. When an agent does something on for you, like sending an email, buying something, pushing code or deploying, it reports one line to a feed, with a link to the result.<p>Pro-tip: one of your agents can read the feed and brief you on what the others did. Kind of like a chief of staff.<p>Copy",
-    "url": "https://www.monologue.events/",
-    "published": "Wed, 16 Dec 2026 18:51:10 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "All Models Are Hardware Co-Design",
-    "summary": "<p>Article URL: <a href=\"https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/\">https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50923982\">https://news.ycombinator.com/item?id=50923982</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/",
-    "published": "Wed, 16 Dec 2026 18:45:42 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Julia CI secrets compromised by AI-assisted attacker (AWS, PyPI, signing keys)",
-    "summary": "<p>Article URL: <a href=\"https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871\">https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50923959\">https://news.ycombinator.com/item?id=50923959</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
-    "published": "Wed, 16 Dec 2026 18:44:42 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "HarnessAgent v2 adds durable execution",
-    "summary": "<p>The AI SDK’s <a href=\"https://ai-sdk.dev/docs/ai-sdk-harnesses/harness-agent\"><code>HarnessAgent</code></a> v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes.</p><p>v2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK harness built on a configurable <code>ToolLoopAgent</code>.</p><p>To enable durability, give the agent a stable <c",
-    "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+    "title": "Agent Plugins 1.1 brings portable hooks to agents",
+    "summary": "<p><a href=\"https://agent-plugins.org/\">Agent Plugins</a> 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients.</p><p>Version 1.1 launches with support in <a href=\"https://chatgpt.com/codex/\">ChatGPT and Codex</a>, <a href=\"https://github.com/features/copilot\">GitHub Copilot</a>, <a href=\"https://antigravity.google/\">Google Antigravity</a",
+    "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
     "category": "design_tools"
   },
   {
-    "title": "You can now sign in to Vercel with your Claude account",
-    "summary": "<p>You can now sign in to Vercel with your Claude account. </p><p>To sign in, add the Vercel plugin in Claude, then sign up or sign in to Vercel with your Claude account as you connect. </p><p>Signing in and approving the connection are separate steps, so after you sign in, Vercel asks you to approve the connection.</p><p>Once the connection is approved, \"Continue with Claude\" appears as a sign-in option on the Vercel and v0 sign-in and sign-up pages.</p><div></div><p>If you already have a Verce",
-    "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "Raven 1 now available on AI Gateway for free",
-    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/raven-1\">Raven 1 from LangChain</a> is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.</p><p>With a 5M-token context window, it takes long runs whole instead of making you truncate or summarize them, answers yes/no, multiple-choice, and score questions about them",
-    "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "How we make Vercel Flags fast",
-    "summary": "<p>Over 25 billion flag evaluations run on <a href=\"https://vercel.com/docs/flags/vercel-flags\">Vercel Flags</a> every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.</p><p>Evaluations stay fast because they don't touch the network. Your application still needs the current rules before its first evaluation, though, and it needs to know when those rules change. Checking with the Flags service o",
-    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "Lovable’s first tender offer: sharing the value our team has built",
-    "summary": "Lovable has completed its first tender offer. Existing investors increased their stake, and eligible team members, including alumni, could sell part of their vested equity at our Series C share price.",
-    "url": "https://lovable.dev/blog/first-tender-offer",
-    "published": "Wed, 16 Dec 2026 10:00:00 GMT",
-    "source": "Lovable Blog",
+    "title": "Keeping a conversation honest",
+    "summary": "<h4>I built an AI to remember a Yale symposium. The hard part was stopping it from making things up.</h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*O2-3pLjfbbxHhwwWpZmzCw.png\" /><figcaption>Four-panel diagram. Panel 1: a single audio waveform of a panel recording. Panel 2: the model splits it into four anonymous voices, A to D, shown as coloured blocks on a timeline. Panel 3: a person wearing headphones plays a clip of each voice. Panel 4: each voice is assigned a role (",
+    "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+    "published": "Wed, 16 Dec 2026 22:42:22 GMT",
+    "source": "UX Collective",
     "source_weight": "medium",
-    "category": "design_tools"
+    "category": "design_communities"
+  },
+  {
+    "title": "AI made our prototypes look finished before anyone decided anything",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1067/1*n1-fPF743Qcr67mD0T0CmA.gif\" width=\"1067\" /></a></p><p class=\"medium-feed-snippet\">Why I stopped a test our rules seemed to win, and what we&#x2019;re trying instead of a better model.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/ai-",
+    "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+    "published": "Wed, 16 Dec 2026 22:41:46 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
   },
   {
     "title": "AI isn’t to blame. The people who own it are.",
@@ -99,20 +54,11 @@
     "category": "design_communities"
   },
   {
-    "title": "How to lose a streak of loyal users",
-    "summary": "<h4>What Duolingo reveals about the seductive promise of doing more with AI</h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*9OezlyF_W59eR1yX2QD6eQ.jpeg\" /></figure><p>I recently showed my Designing for Mobile class two documentaries about Duolingo. After watching each one, I asked my students to use a few words or short phrases to describe the CEO, the work culture, the people who used the app, and the company’s mission. We started with CNBC’s 2022 profile of Luis von Ahn",
-    "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
-    "published": "Sun, 13 Dec 2026 11:18:03 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Every blocker is a tool you haven’t built yet",
-    "summary": "<figure><img alt=\"Hand-drawn sketch of heavy gray squares crowded together on the left. Moving right, they break apart and turn into small, simple tool shapes, some of them green, including a magnifying glass, a hammer and a hook.\" src=\"https://cdn-images-1.medium.com/max/1024/1*aaBmjRlPVogmgMD5xcr_Pg.png\" /></figure><h4>AI helps teams decide what to build, but designers need small tools of their own to get the details right.</h4><h4>One small, annoying problem</h4><p>It was my first day at a ne",
-    "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
-    "published": "Sun, 13 Dec 2026 00:33:57 GMT",
-    "source": "UX Collective",
+    "title": "The Accessibility Debt Of Vibe Coding",
+    "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+    "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+    "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+    "source": "Smashing Magazine",
     "source_weight": "medium",
     "category": "design_communities"
   },

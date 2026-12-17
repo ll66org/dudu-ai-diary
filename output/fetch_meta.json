@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-16T20:25:03.929061Z",
-  "total_candidates": 18,
+  "fetched_at": "2026-12-17T17:18:24.775981Z",
+  "total_candidates": 12,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 4,
+      "found": 1,
       "total": 100
     },
     "Cursor Changelog": {
@@ -23,7 +23,7 @@
       "total": 0
     },
     "Lovable Blog": {
-      "found": 1,
+      "found": 0,
       "total": 183
     },
     "Bolt (StackBlitz) Blog": {
@@ -31,7 +31,7 @@
       "total": 66
     },
     "Smashing Magazine": {
-      "found": 1,
+      "found": 2,
       "total": 40
     },
     "UX Collective": {
@@ -51,8 +51,8 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 3,
-      "total": 20
+      "found": 0,
+      "total": 0
     },
     "Product Hunt": {
       "found": 0,
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 237,
-  "today_date": "2026-12-16",
+  "dudu_day": 238,
+  "today_date": "2026-12-17",
   "used_titles": [
-    "Temp love: why de-slopping comes too late",
     "AI slop has an author",
     "How To Make Your Design System Documentation AI-Ready",
     "Meet Maturing Design Systems, A Brand-New Smashing Book",
     "Everybody is a sh*t designer: why design is being overlooked",
     "Show HN: Exopack – Make Claude Code Match the Figma Design",
-    "How a 40-year-old design solution can help a new AI problem"
+    "How a 40-year-old design solution can help a new AI problem",
+    "Show HN: Track what all your AI agents did in one feed"
   ],
   "used_tools": [
-    "UX Collective",
     "UX Collective",
     "Smashing Magazine",
     "Smashing Magazine",
     "UX Collective",
     "Hacker News (设计向)",
-    "UX Collective"
+    "UX Collective",
+    "Hacker News (设计向)"
   ],
   "briefing_total": 0,
   "briefing_design": 0,
