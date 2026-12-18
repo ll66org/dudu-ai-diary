@@ -1,8 +1,71 @@
 [
   {
-    "title": "Agent Plugins 1.1 brings portable hooks to agents",
-    "summary": "<p><a href=\"https://agent-plugins.org/\">Agent Plugins</a> 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients.</p><p>Version 1.1 launches with support in <a href=\"https://chatgpt.com/codex/\">ChatGPT and Codex</a>, <a href=\"https://github.com/features/copilot\">GitHub Copilot</a>, <a href=\"https://antigravity.google/\">Google Antigravity</a",
-    "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+    "title": "Purrsuit",
+    "summary": "<p>\n            A cozy 3D cat-petting game you can play with friends\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/purrsuit-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1369117?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/purrsuit-2",
+    "published": "2026-12-17T23:42:38-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "TinySearch",
+    "summary": "<p>\n            Web search API built for agents\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/tinysearch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1368835?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/tinysearch",
+    "published": "2026-12-17T21:44:34-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Spitball",
+    "summary": "<p>\n            Turn team brainstorms into working prototypes\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/spitball?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1368776?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/spitball",
+    "published": "2026-12-17T21:07:35-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Snap by Brila",
+    "summary": "<p>\n            Build a website from a single video of your business\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/snap-by-brila?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1368016?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/snap-by-brila",
+    "published": "2026-12-17T11:11:12-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "NanoCorp",
+    "summary": "<p>\n            AI agents that build, launch and run your online business\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/nanocorp?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1367946?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/nanocorp",
+    "published": "2026-12-17T10:31:26-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Gemini Helium now available on AI Gateway",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/google/gemini-helium\">Gemini Helium</a> from Google (<code>google/gemini-helium</code>) is now available on AI Gateway. It is the successor to Gemini Hydrogen, built for high-volume workflows, parallel subagents, and fast everyday coding with lower latency and cost.</p><ul><li><p><b>Coding and parallel subagents:</b> Handles scoped edits, bug fixes, backend PRs, UI iteration, and parallel subagent execution (research, lookups, implementation) alon",
+    "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "Workflow SDK now supports unlimited events per run",
+    "summary": "<p>Workflow SDK runs can now opt into the <a href=\"https://workflow-sdk.dev/docs/advanced/quickjs-runtime\">QuickJS runtime</a>, which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default <a href=\"https://vercel.com/docs/workflows/pricing#workflow-run-limits\">25,000-event limit</a> on Vercel no longer applies.</p><p>This fits runs that accumulate events without a natural end, like agents and chat s",
+    "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "Audited ZDR is now live on AI Gateway",
+    "summary": "<p><a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr\">Audited ZDR</a> is now live on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>. This new tier adds the option to route and fail over requests only to providers with published, independent <a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/zdr\">zero data retention (ZDR)</a> audits.</p><p>Enable Audited ZDR for your team in <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2F",
+    "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
@@ -36,19 +99,19 @@
     "category": "design_communities"
   },
   {
-    "title": "Human-in-the-loop AI needs more than an “Approve” button",
-    "summary": "<h4>Designers can turn the illusion of human oversight into real control.</h4><figure><img alt=\"An anxious designer hesitates as a smiling AI robot encourages him to approve the deletion of 274 files, illustrating the challenges of meaningful human oversight in AI systems.\" src=\"https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png\" /></figure><p>The first time an AI agent asked for my permission to run a command, I read every word. A week later, I was clicking “Approve” (almost)",
-    "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
-    "published": "Tue, 15 Dec 2026 23:04:51 GMT",
+    "title": "GTA 6 and what AI doesn’t design",
+    "summary": "<h4>Using AI is not why the design is good</h4><blockquote><em>❝ The only way we’re gonna get through this is by sticking together. Being a team.❞ <br />Lucia Caminos, </em>Grand Theft Auto VI</blockquote><figure><img alt=\"A wide shot of Vice City in GTA 6 at twilight: Traffic waits on both sides of a drawbridge as a speedboat skims toward the city’s skyline.\" src=\"https://cdn-images-1.medium.com/max/1024/1*R89nt6wy-i22xB6qxj02vw.avif\" /><figcaption>Leonida, GTA 6 <a href=\"https://www.rockstarga",
+    "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+    "published": "Tue, 15 Dec 2026 23:04:40 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "GTA 6 and what AI doesn’t design",
-    "summary": "<h4>Using AI is not why the design is good</h4><blockquote><em>❝ The only way we’re gonna get through this is by sticking together. Being a team.❞ <br />Lucia Caminos, </em>Grand Theft Auto VI</blockquote><figure><img alt=\"A wide shot of Vice City in GTA 6 at twilight: Traffic waits on both sides of a drawbridge as a speedboat skims toward the city’s skyline.\" src=\"https://cdn-images-1.medium.com/max/1024/1*R89nt6wy-i22xB6qxj02vw.avif\" /><figcaption>Leonida, GTA 6 <a href=\"https://www.rockstarga",
-    "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
-    "published": "Tue, 15 Dec 2026 23:04:40 GMT",
+    "title": "The “jigglenomics” of GTA VI",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1400/0*l9kcPmTS6ck2WVTf\" width=\"1400\" /></a></p><p class=\"medium-feed-snippet\">The unique competencies of Scotland in potted, digital form</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4\">Continue reading on UX Co",
+    "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+    "published": "Thu, 17 Dec 2026 22:06:21 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -77,33 +140,6 @@
     "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
     "published": "Mon, 14 Dec 2026 21:16:06 GMT",
     "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Stop answering me. Show me where I am.",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*9ngsipE999Y0rAJRhJZHNA.jpeg\" width=\"2688\" /></a></p><p class=\"medium-feed-snippet\">Why the next AI interface isn&#x2019;t a better answer, it&#x2019;s a territory you can walk.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb6",
-    "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
-    "published": "Mon, 14 Dec 2026 21:15:43 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
-    "summary": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*X2LhOBfRqbz1pb1m.png\" /></a></figure><p>“There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was today. After a week you stop noticing it, which is the best thing anyone can say about a tool.”</p><p><a href=\"http",
-    "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
-    "published": "Mon, 14 Dec 2026 12:10:16 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
-    "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
-    "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
-    "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-    "source": "Smashing Magazine",
     "source_weight": "medium",
     "category": "design_communities"
   }

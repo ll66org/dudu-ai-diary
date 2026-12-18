@@ -1,5 +1,5 @@
 {
-  "day_count": 238,
+  "day_count": 239,
   "history": [
     {
       "day": 20,
@@ -1469,6 +1469,13 @@
       "date": "2026-12-17",
       "topic": "Human-in-the-loop AI needs more than an “Approve” button",
       "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 239,
+      "date": "2026-12-18",
+      "topic": "Spitball",
+      "source": "Product Hunt",
       "mode": "rss"
     }
   ],

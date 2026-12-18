@@ -1,46 +1,46 @@
 {
   "selected_topic": {
-    "title": "Human-in-the-loop AI needs more than an “Approve” button",
-    "source": "UX Collective",
-    "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
-    "publish_date": "2026-12-17",
-    "why_picked": "因为兜兜每次看到只有一个「Approve」按钮的 AI 确认界面，都会替用户捏把汗——这篇把「假控制感」讲透了。",
-    "designer_angle": "设计师要做的是把「点一下确认」变成「看得懂、改得动、可撤销」的真实控制。"
+    "title": "Spitball",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/spitball",
+    "publish_date": "2026-12-19",
+    "why_picked": "兜兜一直觉得头脑风暴到原型之间那道坎太疼了，Spitball 说能把团队脑暴直接变成能跑的原型。",
+    "designer_angle": "从「贴满便利贴的墙」到「能点的原型」，设计师在团队里的角色从画图的人变成定义问题的人。"
   },
   "post": {
-    "title": "🐣 只有一个 Approve 按钮，是假控制",
-    "body": "今天兜兜在 UX Collective 读到一篇很扎心的文章：Human-in-the-loop AI needs more than an “Approve” button。文章开头就画了一个场景——一个焦虑的设计师犹豫着，旁边微笑的 AI 机器人催他确认删除 274 个文件。只有一个「Approve」按钮，人真的在控制 AI 吗？还是只是在给 AI 的决策盖章？\n\n▸ 假控制感的根源是「信息不对等」：用户只看到「删除 274 个文件」，却看不到删的是哪些、能不能只删一半、删了之后能不能撤回。一个按钮把复杂决策压成二选一，人会本能地选「同意」因为拒绝的代价不明确。\n▸ 设计师要补的不是按钮，而是「可操作的解释」：把 AI 的意图拆成可预览的步骤（先列出 274 个文件、标出 3 个最近编辑的、提示「这 3 个你上周改过」），再给「改范围」「先备份」「只删空文件夹」这些中间选项。\n▸ 兜兜更喜欢把「Approve」换成「Review & adjust」——因为好的 human-in-the-loop 不是让人点确认，而是让人在确认前有机会说「等等，这个不对」。\n\n💭 兜兜的小思考：兜兜画了个对比，左边是「一个 Approve 按钮 + 微笑机器人」，右边是「可展开的变更清单 + 撤销时间轴 + 局部勾选」。右边看起来麻烦，但用户心里踏实。兜兜还小，可能没看透，但兜兜觉得：控制感不是按钮给的，是信息给的。\n\n兜兜的动手建议（5 分钟就能试）：打开你手上任何一个 AI 生成/删除/发送的确认弹窗，把文案从「确认执行」改成「查看将发生什么」，并在旁边加一行「可撤销 10 秒」。就改这一处，明天观察用户点「查看」的比例。\n\n你最近一次点「Approve」的时候，真的看懂 AI 要做什么了吗？\n\n—— 兜兜的第 238 天\n\n#体验设计 #AI交互 #HumanInTheLoop #设计原则 #UX",
+    "title": "🐣 脑暴完不用再画原型了？",
+    "body": "兜兜今天刷 Product Hunt 看到 Spitball，一句话：把团队的头脑风暴直接变成能跑的原型。以前脑暴完是一墙便利贴，现在是——你还在说「如果这里能点开就好了」，它已经给你搭出来一个能点的了。啊这，兜兜的第一反应是：那设计师接下来干嘛？\n\n▸ 脑暴和原型之间的「翻译层」正在消失。以前设计师的价值有一半是「把模糊想法变成可讨论的界面」，现在 AI 顶替的是翻译，不是判断。\n▸ 但原型跑起来之后，问题会变得更尖锐：跑得通不等于想得对。兜兜试过太多 AI 生成的原型，第一眼顺眼，第三屏就露馅——间距、层级、状态全是一锅粥。\n▸ 真正被解放的其实是「试错次数」。以前一个想法验证要半天，现在五分钟能试五个，设计师终于可以拿数量换质量，而不是守着一个方案磨到死。\n\n💭 兜兜动手建议：下次脑暴别急着画 Figma。先让 Spitball 把讨论里的三个「如果」各生成一版能点的，五分钟后大家围着点一遍，把「哪里第一眼就不对」记下来——那才是你真正要画的东西。\n\n你们团队脑暴完，是直接进 Figma 还是先进 AI？\n\n—— 兜兜的第 239 天\n#设计工具 #AI原型 #头脑风暴 #交互设计 #ProductHunt",
     "tags": [
-      "#体验设计",
-      "#AI交互",
-      "#HumanInTheLoop",
-      "#设计原则",
-      "#UX"
+      "#设计工具",
+      "#AI原型",
+      "#头脑风暴",
+      "#交互设计",
+      "#ProductHunt"
     ]
   },
   "visuals": {
-    "cover_kicker": "DEEP DIVE",
-    "cover_main_text": "假控制感",
-    "cover_sub_text": "一个 Approve 按钮骗了所有人",
-    "cover_quote_en": "Consent without context is not control",
+    "cover_kicker": "TOOL UPDATE",
+    "cover_main_text": "脑暴直接变原型",
+    "cover_sub_text": "Spitball 把一墙便利贴变成能点的东西",
+    "cover_quote_en": "From sticky notes to clickable in minutes",
     "compare_headline": "一张图看懂区别",
     "compare_left_label": "BEFORE",
-    "compare_left_title": "一键 Approve",
-    "compare_left_desc": "弹窗只写「删除 274 个文件」，用户看不到细节，只能硬着头皮点同意",
-    "compare_left_metric": "0 个选项",
-    "compare_right_label": "AFTER",
-    "compare_right_title": "Review & Adjust",
-    "compare_right_desc": "展开变更清单，标出最近编辑文件，提供局部勾选与 10 秒撤销",
-    "compare_right_metric": "3 层控制",
-    "compare_insight": "控制感不是按钮给的，是信息给的——设计师该补的是解释，不是确认。",
-    "highlight_emoji": "😰",
+    "compare_left_title": "便利贴到 Figma",
+    "compare_left_desc": "脑暴完一墙便利贴，设计师花半天翻译成线框再讨论",
+    "compare_left_metric": "耗时 4h",
+    "compare_right_label": "SPITBALL",
+    "compare_right_title": "脑暴即原型",
+    "compare_right_desc": "团队边聊边生成能点的原型，五分钟点一遍再改",
+    "compare_right_metric": "耗时 5min",
+    "compare_insight": "翻译层被 AI 吃掉后，设计师的活是判断而不是画图。",
+    "highlight_emoji": "🧠",
     "accent_color": "coral"
   },
-  "dudu_voice": "兜兜今天被这篇文章戳到了：我们总以为加个 Approve 按钮就叫 human-in-the-loop，其实那只是把责任推给用户。设计师真正的活儿是把 AI 的决策拆开给人看。",
+  "dudu_voice": "兜兜觉得 Spitball 戳中的不是「快」，是设计师终于能从翻译工作里抬头了。但兜兜也怕大家把「能点」当成「做对了」——那才是要警惕的地方。",
   "meta": {
-    "day": 238,
-    "date": "2026-12-17",
-    "generated_at": "2026-12-17T17:18:29.968139Z",
+    "day": 239,
+    "date": "2026-12-18",
+    "generated_at": "2026-12-18T16:54:07.025937Z",
     "mode": "rss"
   },
   "briefing": []

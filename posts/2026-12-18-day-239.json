@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Spitball",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/spitball",
+    "publish_date": "2026-12-19",
+    "why_picked": "兜兜一直觉得头脑风暴到原型之间那道坎太疼了，Spitball 说能把团队脑暴直接变成能跑的原型。",
+    "designer_angle": "从「贴满便利贴的墙」到「能点的原型」，设计师在团队里的角色从画图的人变成定义问题的人。"
+  },
+  "post": {
+    "title": "🐣 脑暴完不用再画原型了？",
+    "body": "兜兜今天刷 Product Hunt 看到 Spitball，一句话：把团队的头脑风暴直接变成能跑的原型。以前脑暴完是一墙便利贴，现在是——你还在说「如果这里能点开就好了」，它已经给你搭出来一个能点的了。啊这，兜兜的第一反应是：那设计师接下来干嘛？\n\n▸ 脑暴和原型之间的「翻译层」正在消失。以前设计师的价值有一半是「把模糊想法变成可讨论的界面」，现在 AI 顶替的是翻译，不是判断。\n▸ 但原型跑起来之后，问题会变得更尖锐：跑得通不等于想得对。兜兜试过太多 AI 生成的原型，第一眼顺眼，第三屏就露馅——间距、层级、状态全是一锅粥。\n▸ 真正被解放的其实是「试错次数」。以前一个想法验证要半天，现在五分钟能试五个，设计师终于可以拿数量换质量，而不是守着一个方案磨到死。\n\n💭 兜兜动手建议：下次脑暴别急着画 Figma。先让 Spitball 把讨论里的三个「如果」各生成一版能点的，五分钟后大家围着点一遍，把「哪里第一眼就不对」记下来——那才是你真正要画的东西。\n\n你们团队脑暴完，是直接进 Figma 还是先进 AI？\n\n—— 兜兜的第 239 天\n#设计工具 #AI原型 #头脑风暴 #交互设计 #ProductHunt",
+    "tags": [
+      "#设计工具",
+      "#AI原型",
+      "#头脑风暴",
+      "#交互设计",
+      "#ProductHunt"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "TOOL UPDATE",
+    "cover_main_text": "脑暴直接变原型",
+    "cover_sub_text": "Spitball 把一墙便利贴变成能点的东西",
+    "cover_quote_en": "From sticky notes to clickable in minutes",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "便利贴到 Figma",
+    "compare_left_desc": "脑暴完一墙便利贴，设计师花半天翻译成线框再讨论",
+    "compare_left_metric": "耗时 4h",
+    "compare_right_label": "SPITBALL",
+    "compare_right_title": "脑暴即原型",
+    "compare_right_desc": "团队边聊边生成能点的原型，五分钟点一遍再改",
+    "compare_right_metric": "耗时 5min",
+    "compare_insight": "翻译层被 AI 吃掉后，设计师的活是判断而不是画图。",
+    "highlight_emoji": "🧠",
+    "accent_color": "coral"
+  },
+  "dudu_voice": "兜兜觉得 Spitball 戳中的不是「快」，是设计师终于能从翻译工作里抬头了。但兜兜也怕大家把「能点」当成「做对了」——那才是要警惕的地方。",
+  "meta": {
+    "day": 239,
+    "date": "2026-12-18",
+    "generated_at": "2026-12-18T16:54:07.025937Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}
