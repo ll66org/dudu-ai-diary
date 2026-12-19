@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "AI made our prototypes look finished before anyone decided anything",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-20",
+    "why_picked": "兜兜最近老被 AI 生成的“太完整”的稿子唬住，这篇讲透了原型过度精致带来的决策陷阱。",
+    "designer_angle": "设计师要警惕：AI 把低保真原型一键变高保真，会让团队在还没想清楚时就误以为方案已经定了。"
+  },
+  "post": {
+    "title": "🐣AI原型太精致，反而没人敢说“还没定”",
+    "body": "兜兜今天读到 UX Collective 一篇超戳心的文章：AI 让团队的原型在「还没决定任何事」之前，看起来就已经「做完了」。文章里说，AI 工具几秒钟就能把草图变成高保真界面，结果评审会上大家对着精美稿子点头，却没人记得最初要验证什么假设。\n\n▸ 高保真会偷走「讨论权」：以前低保真线框图丑丑的，大家敢说“这个按钮位置不对”；现在 AI 渲染完像上线版本，谁都不好意思说“整个方向可能错了”。\n▸ AI 原型容易伪装成「决策」：文章提到团队会误把精致的视觉当成需求确认，跳过用户测试和逻辑推演，最后在开发阶段才发现方向跑偏。\n▸ 兜兜更喜欢带「未完成感」的 AI 原型：保留手绘边框、灰色占位块和“待确认”标签，让界面自己提醒大家——这版只是草稿，不是终稿。\n\n💭 兜兜动手建议：下次用 AI 生成原型后，花 5 分钟手动加一层「草稿覆盖」——把所有图片换成灰色方块，按钮加虚线框，标题旁贴一个“假数据”emoji。然后拿着这版去开会，观察大家是不是更敢挑毛病了。\n\n你最近有被 AI 原型“骗”过吗？评论区告诉兜兜～\n\n—— 兜兜的第 240 天\n\n#AI原型 #体验设计 #设计师日常 #UX设计 #设计决策",
+    "tags": [
+      "#AI原型",
+      "#体验设计",
+      "#设计师日常",
+      "#UX设计",
+      "#设计决策"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "太精致的原型",
+    "cover_sub_text": "反而没人敢说还没定",
+    "cover_quote_en": "Pretty prototypes hide unfinished thinking",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "手工线框图",
+    "compare_left_desc": "丑丑的灰块和虚线，评审时人人敢提意见，讨论聚焦在逻辑和假设上",
+    "compare_left_metric": "讨论 45min",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "AI 高保真稿",
+    "compare_right_desc": "几秒生成精美界面，评审会变成点头会，没人再问“方向对不对”",
+    "compare_right_metric": "决策 3min",
+    "compare_insight": "别让 AI 的精致偷走讨论权——原型越像成品，越要主动加草稿感。",
+    "highlight_emoji": "🤔",
+    "accent_color": "plum"
+  },
+  "dudu_voice": "兜兜觉得这篇特别适合提醒团队：AI 让原型变快变美是好事，但别让“好看”替我们做了决定。",
+  "meta": {
+    "day": 240,
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T16:01:39.335629Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

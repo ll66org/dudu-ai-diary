@@ -1,71 +1,8 @@
 [
   {
-    "title": "Purrsuit",
-    "summary": "<p>\n            A cozy 3D cat-petting game you can play with friends\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/purrsuit-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1369117?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/purrsuit-2",
-    "published": "2026-12-17T23:42:38-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "TinySearch",
-    "summary": "<p>\n            Web search API built for agents\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/tinysearch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1368835?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/tinysearch",
-    "published": "2026-12-17T21:44:34-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Spitball",
-    "summary": "<p>\n            Turn team brainstorms into working prototypes\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/spitball?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1368776?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/spitball",
-    "published": "2026-12-17T21:07:35-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Snap by Brila",
-    "summary": "<p>\n            Build a website from a single video of your business\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/snap-by-brila?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1368016?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/snap-by-brila",
-    "published": "2026-12-17T11:11:12-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "NanoCorp",
-    "summary": "<p>\n            AI agents that build, launch and run your online business\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/nanocorp?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1367946?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/nanocorp",
-    "published": "2026-12-17T10:31:26-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Gemini Helium now available on AI Gateway",
-    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/google/gemini-helium\">Gemini Helium</a> from Google (<code>google/gemini-helium</code>) is now available on AI Gateway. It is the successor to Gemini Hydrogen, built for high-volume workflows, parallel subagents, and fast everyday coding with lower latency and cost.</p><ul><li><p><b>Coding and parallel subagents:</b> Handles scoped edits, bug fixes, backend PRs, UI iteration, and parallel subagent execution (research, lookups, implementation) alon",
-    "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "Workflow SDK now supports unlimited events per run",
-    "summary": "<p>Workflow SDK runs can now opt into the <a href=\"https://workflow-sdk.dev/docs/advanced/quickjs-runtime\">QuickJS runtime</a>, which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default <a href=\"https://vercel.com/docs/workflows/pricing#workflow-run-limits\">25,000-event limit</a> on Vercel no longer applies.</p><p>This fits runs that accumulate events without a natural end, like agents and chat s",
-    "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "Audited ZDR is now live on AI Gateway",
-    "summary": "<p><a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr\">Audited ZDR</a> is now live on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>. This new tier adds the option to route and fail over requests only to providers with published, independent <a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/zdr\">zero data retention (ZDR)</a> audits.</p><p>Enable Audited ZDR for your team in <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2F",
-    "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+    "title": "Token Pass now starts at $5 for up to $100 in tokens",
+    "summary": "<div></div><p><a href=\"https://vercel.com/get/token-pass\">Vercel Token Pass</a> is a monthly, per-team subscription for <a href=\"https://vercel.com/docs/ai-gateway/token-pass/models-and-routing#featured-models\">featured open-weight models</a> through <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>. It now comes in two tiers, available on Hobby and Pro:</p><ul><li><p><b>Token Pass ($5/month): </b>Up to $100 in monthly model usage, capped at 20% of your allowance per five-hour window (start",
+    "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
@@ -135,10 +72,10 @@
     "category": "design_communities"
   },
   {
-    "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1233/1*FGiSQx-wgXSOemg6lL3EUA.jpeg\" width=\"1233\" /></a></p><p class=\"medium-feed-snippet\">I went to Tokyo&#x2019;s international design conference. Almost every talk came back to AI.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/designing-with-ai",
-    "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
-    "published": "Mon, 14 Dec 2026 21:16:06 GMT",
+    "title": "DOJ’s ADA Title II web accessibility rule explained",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*0x5Ukjc62Z-sEvpV\" width=\"5496\" /></a></p><p class=\"medium-feed-snippet\">Deadlines, exceptions, and&#x2026; other exceptions</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-ru",
+    "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+    "published": "Fri, 18 Dec 2026 20:53:06 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

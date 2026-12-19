@@ -1,5 +1,5 @@
 {
-  "day_count": 239,
+  "day_count": 240,
   "history": [
     {
       "day": 20,
@@ -1476,6 +1476,13 @@
       "date": "2026-12-18",
       "topic": "Spitball",
       "source": "Product Hunt",
+      "mode": "rss"
+    },
+    {
+      "day": 240,
+      "date": "2026-12-19",
+      "topic": "AI made our prototypes look finished before anyone decided anything",
+      "source": "UX Collective",
       "mode": "rss"
     }
   ],

@@ -1,46 +1,46 @@
 {
   "selected_topic": {
-    "title": "Spitball",
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/products/spitball",
-    "publish_date": "2026-12-19",
-    "why_picked": "兜兜一直觉得头脑风暴到原型之间那道坎太疼了，Spitball 说能把团队脑暴直接变成能跑的原型。",
-    "designer_angle": "从「贴满便利贴的墙」到「能点的原型」，设计师在团队里的角色从画图的人变成定义问题的人。"
+    "title": "AI made our prototypes look finished before anyone decided anything",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-20",
+    "why_picked": "兜兜最近老被 AI 生成的“太完整”的稿子唬住，这篇讲透了原型过度精致带来的决策陷阱。",
+    "designer_angle": "设计师要警惕：AI 把低保真原型一键变高保真，会让团队在还没想清楚时就误以为方案已经定了。"
   },
   "post": {
-    "title": "🐣 脑暴完不用再画原型了？",
-    "body": "兜兜今天刷 Product Hunt 看到 Spitball，一句话：把团队的头脑风暴直接变成能跑的原型。以前脑暴完是一墙便利贴，现在是——你还在说「如果这里能点开就好了」，它已经给你搭出来一个能点的了。啊这，兜兜的第一反应是：那设计师接下来干嘛？\n\n▸ 脑暴和原型之间的「翻译层」正在消失。以前设计师的价值有一半是「把模糊想法变成可讨论的界面」，现在 AI 顶替的是翻译，不是判断。\n▸ 但原型跑起来之后，问题会变得更尖锐：跑得通不等于想得对。兜兜试过太多 AI 生成的原型，第一眼顺眼，第三屏就露馅——间距、层级、状态全是一锅粥。\n▸ 真正被解放的其实是「试错次数」。以前一个想法验证要半天，现在五分钟能试五个，设计师终于可以拿数量换质量，而不是守着一个方案磨到死。\n\n💭 兜兜动手建议：下次脑暴别急着画 Figma。先让 Spitball 把讨论里的三个「如果」各生成一版能点的，五分钟后大家围着点一遍，把「哪里第一眼就不对」记下来——那才是你真正要画的东西。\n\n你们团队脑暴完，是直接进 Figma 还是先进 AI？\n\n—— 兜兜的第 239 天\n#设计工具 #AI原型 #头脑风暴 #交互设计 #ProductHunt",
+    "title": "🐣AI原型太精致，反而没人敢说“还没定”",
+    "body": "兜兜今天读到 UX Collective 一篇超戳心的文章：AI 让团队的原型在「还没决定任何事」之前，看起来就已经「做完了」。文章里说，AI 工具几秒钟就能把草图变成高保真界面，结果评审会上大家对着精美稿子点头，却没人记得最初要验证什么假设。\n\n▸ 高保真会偷走「讨论权」：以前低保真线框图丑丑的，大家敢说“这个按钮位置不对”；现在 AI 渲染完像上线版本，谁都不好意思说“整个方向可能错了”。\n▸ AI 原型容易伪装成「决策」：文章提到团队会误把精致的视觉当成需求确认，跳过用户测试和逻辑推演，最后在开发阶段才发现方向跑偏。\n▸ 兜兜更喜欢带「未完成感」的 AI 原型：保留手绘边框、灰色占位块和“待确认”标签，让界面自己提醒大家——这版只是草稿，不是终稿。\n\n💭 兜兜动手建议：下次用 AI 生成原型后，花 5 分钟手动加一层「草稿覆盖」——把所有图片换成灰色方块，按钮加虚线框，标题旁贴一个“假数据”emoji。然后拿着这版去开会，观察大家是不是更敢挑毛病了。\n\n你最近有被 AI 原型“骗”过吗？评论区告诉兜兜～\n\n—— 兜兜的第 240 天\n\n#AI原型 #体验设计 #设计师日常 #UX设计 #设计决策",
     "tags": [
-      "#设计工具",
       "#AI原型",
-      "#头脑风暴",
-      "#交互设计",
-      "#ProductHunt"
+      "#体验设计",
+      "#设计师日常",
+      "#UX设计",
+      "#设计决策"
     ]
   },
   "visuals": {
-    "cover_kicker": "TOOL UPDATE",
-    "cover_main_text": "脑暴直接变原型",
-    "cover_sub_text": "Spitball 把一墙便利贴变成能点的东西",
-    "cover_quote_en": "From sticky notes to clickable in minutes",
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "太精致的原型",
+    "cover_sub_text": "反而没人敢说还没定",
+    "cover_quote_en": "Pretty prototypes hide unfinished thinking",
     "compare_headline": "一张图看懂区别",
     "compare_left_label": "BEFORE",
-    "compare_left_title": "便利贴到 Figma",
-    "compare_left_desc": "脑暴完一墙便利贴，设计师花半天翻译成线框再讨论",
-    "compare_left_metric": "耗时 4h",
-    "compare_right_label": "SPITBALL",
-    "compare_right_title": "脑暴即原型",
-    "compare_right_desc": "团队边聊边生成能点的原型，五分钟点一遍再改",
-    "compare_right_metric": "耗时 5min",
-    "compare_insight": "翻译层被 AI 吃掉后，设计师的活是判断而不是画图。",
-    "highlight_emoji": "🧠",
-    "accent_color": "coral"
+    "compare_left_title": "手工线框图",
+    "compare_left_desc": "丑丑的灰块和虚线，评审时人人敢提意见，讨论聚焦在逻辑和假设上",
+    "compare_left_metric": "讨论 45min",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "AI 高保真稿",
+    "compare_right_desc": "几秒生成精美界面，评审会变成点头会，没人再问“方向对不对”",
+    "compare_right_metric": "决策 3min",
+    "compare_insight": "别让 AI 的精致偷走讨论权——原型越像成品，越要主动加草稿感。",
+    "highlight_emoji": "🤔",
+    "accent_color": "plum"
   },
-  "dudu_voice": "兜兜觉得 Spitball 戳中的不是「快」，是设计师终于能从翻译工作里抬头了。但兜兜也怕大家把「能点」当成「做对了」——那才是要警惕的地方。",
+  "dudu_voice": "兜兜觉得这篇特别适合提醒团队：AI 让原型变快变美是好事，但别让“好看”替我们做了决定。",
   "meta": {
-    "day": 239,
-    "date": "2026-12-18",
-    "generated_at": "2026-12-18T16:54:07.025937Z",
+    "day": 240,
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T16:01:39.335629Z",
     "mode": "rss"
   },
   "briefing": []
