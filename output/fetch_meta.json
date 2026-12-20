@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-19T16:01:34.065510Z",
-  "total_candidates": 9,
+  "fetched_at": "2026-12-20T16:18:19.157990Z",
+  "total_candidates": 11,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 1,
+      "found": 0,
       "total": 100
     },
     "Cursor Changelog": {
@@ -51,8 +51,8 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 0,
-      "total": 0
+      "found": 4,
+      "total": 20
     },
     "Product Hunt": {
       "found": 0,
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 240,
-  "today_date": "2026-12-19",
+  "dudu_day": 241,
+  "today_date": "2026-12-20",
   "used_titles": [
-    "Meet Maturing Design Systems, A Brand-New Smashing Book",
     "Everybody is a sh*t designer: why design is being overlooked",
     "Show HN: Exopack – Make Claude Code Match the Figma Design",
     "How a 40-year-old design solution can help a new AI problem",
     "Show HN: Track what all your AI agents did in one feed",
     "Human-in-the-loop AI needs more than an “Approve” button",
-    "Spitball"
+    "Spitball",
+    "AI made our prototypes look finished before anyone decided anything"
   ],
   "used_tools": [
-    "Smashing Magazine",
     "UX Collective",
     "Hacker News (设计向)",
     "UX Collective",
     "Hacker News (设计向)",
     "UX Collective",
-    "Product Hunt"
+    "Product Hunt",
+    "UX Collective"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

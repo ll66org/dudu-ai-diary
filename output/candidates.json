@@ -1,27 +1,45 @@
 [
   {
-    "title": "Token Pass now starts at $5 for up to $100 in tokens",
-    "summary": "<div></div><p><a href=\"https://vercel.com/get/token-pass\">Vercel Token Pass</a> is a monthly, per-team subscription for <a href=\"https://vercel.com/docs/ai-gateway/token-pass/models-and-routing#featured-models\">featured open-weight models</a> through <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a>. It now comes in two tiers, available on Hobby and Pro:</p><ul><li><p><b>Token Pass ($5/month): </b>Up to $100 in monthly model usage, capped at 20% of your allowance per five-hour window (start",
-    "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
-    "published": "",
-    "source": "Vercel Blog (v0)",
+    "title": "ZeroKit: Direct-to-Metal UI for the Agentic Era",
+    "summary": "<p>Article URL: <a href=\"https://oskargroth.com/blog/zerokit-metal-ui\">https://oskargroth.com/blog/zerokit-metal-ui</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978349\">https://news.ycombinator.com/item?id=50978349</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://oskargroth.com/blog/zerokit-metal-ui",
+    "published": "Sun, 20 Dec 2026 16:10:36 +0000",
+    "source": "Hacker News (设计向)",
     "source_weight": "high",
-    "category": "design_tools"
+    "category": "ai_tech"
+  },
+  {
+    "title": "Ask HN: How should AI be developed?",
+    "summary": "<p>Since Anthropic's recent announcement, there has been so much protest and noise against their decisions yet I have not really seen anyone actually arguing _for_ a method of developing AI responsibly. Some people are completely against AI, some people are against Anthropic (but not OpenAI?), some against the non-open source AI (curious how people solve the accelerated bad actors problem), for regulated AI, and maybe some other positions I have missed. I want to ask to everyone: what is the rig",
+    "url": "https://news.ycombinator.com/item?id=50978187",
+    "published": "Sun, 20 Dec 2026 15:55:50 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Web Design Museum",
+    "summary": "<p>Article URL: <a href=\"https://www.webdesignmuseum.org/\">https://www.webdesignmuseum.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977906\">https://news.ycombinator.com/item?id=50977906</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://www.webdesignmuseum.org/",
+    "published": "Sun, 20 Dec 2026 15:29:54 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Show HN: Supreme Lead – a starter pack for AI agents",
+    "summary": "<p>I've been coding over 1.5 decades now, and I've seen that every new project I've picked up, I have to either start from scratch or through some cookie cutter, which were outdated packages, inclusive of some security vulnerabilities introduced already. One package or one framework broke a lot of the pieces that were there in the cookie cutter.<p>A lot of practices would change over time because the framework would have a newer version and newer way to do things better, and because of that the ",
+    "url": "https://github.com/Techcatchers/Supreme-Lead",
+    "published": "Sun, 20 Dec 2026 14:07:50 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
   },
   {
     "title": "Keeping a conversation honest",
     "summary": "<h4>I built an AI to remember a Yale symposium. The hard part was stopping it from making things up.</h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*O2-3pLjfbbxHhwwWpZmzCw.png\" /><figcaption>Four-panel diagram. Panel 1: a single audio waveform of a panel recording. Panel 2: the model splits it into four anonymous voices, A to D, shown as coloured blocks on a timeline. Panel 3: a person wearing headphones plays a clip of each voice. Panel 4: each voice is assigned a role (",
     "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
     "published": "Wed, 16 Dec 2026 22:42:22 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "AI made our prototypes look finished before anyone decided anything",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1067/1*n1-fPF743Qcr67mD0T0CmA.gif\" width=\"1067\" /></a></p><p class=\"medium-feed-snippet\">Why I stopped a test our rules seemed to win, and what we&#x2019;re trying instead of a better model.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/ai-",
-    "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
-    "published": "Wed, 16 Dec 2026 22:41:46 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -63,10 +81,10 @@
     "category": "design_communities"
   },
   {
-    "title": "Behind the curtain: the importance of transparency in gamification and AI",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1740/1*g-86T3F2UlGvCgNxPloBqw.png\" width=\"1740\" /></a></p><p class=\"medium-feed-snippet\">If people can&#x2019;t understand how your system works, they can&#x2019;t trust it, and they can&#x2019;t really choose it.</p><p class=\"medi",
-    "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
-    "published": "Mon, 14 Dec 2026 21:16:33 GMT",
+    "title": "The rules we cite but never read",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/800/0*Bcjpu6Sx6NVRFv2N.jpg\" width=\"800\" /></a></p><p class=\"medium-feed-snippet\">Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-rules-we-cite-but-never-",
+    "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+    "published": "Sun, 20 Dec 2026 10:44:24 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

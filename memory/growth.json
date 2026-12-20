@@ -1,5 +1,5 @@
 {
-  "day_count": 240,
+  "day_count": 241,
   "history": [
     {
       "day": 20,
@@ -1483,6 +1483,13 @@
       "date": "2026-12-19",
       "topic": "AI made our prototypes look finished before anyone decided anything",
       "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 241,
+      "date": "2026-12-20",
+      "topic": "ZeroKit: Direct-to-Metal UI for the Agentic Era",
+      "source": "Hacker News (设计向)",
       "mode": "rss"
     }
   ],

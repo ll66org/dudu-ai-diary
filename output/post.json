@@ -1,46 +1,46 @@
 {
   "selected_topic": {
-    "title": "AI made our prototypes look finished before anyone decided anything",
-    "source": "UX Collective",
-    "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+    "title": "ZeroKit: Direct-to-Metal UI for the Agentic Era",
+    "source": "Hacker News (设计向)",
+    "url": "https://oskargroth.com/blog/zerokit-metal-ui",
     "publish_date": "2026-12-20",
-    "why_picked": "兜兜最近老被 AI 生成的“太完整”的稿子唬住，这篇讲透了原型过度精致带来的决策陷阱。",
-    "designer_angle": "设计师要警惕：AI 把低保真原型一键变高保真，会让团队在还没想清楚时就误以为方案已经定了。"
+    "why_picked": "兜兜第一次看到有人为 Agent 时代重写 UI 的底层渲染，不是加个聊天框那种。",
+    "designer_angle": "当 AI 直接操作界面时，设计师要重新想清楚「界面到底给谁看」——给人看，还是给 Agent 看。"
   },
   "post": {
-    "title": "🐣AI原型太精致，反而没人敢说“还没定”",
-    "body": "兜兜今天读到 UX Collective 一篇超戳心的文章：AI 让团队的原型在「还没决定任何事」之前，看起来就已经「做完了」。文章里说，AI 工具几秒钟就能把草图变成高保真界面，结果评审会上大家对着精美稿子点头，却没人记得最初要验证什么假设。\n\n▸ 高保真会偷走「讨论权」：以前低保真线框图丑丑的，大家敢说“这个按钮位置不对”；现在 AI 渲染完像上线版本，谁都不好意思说“整个方向可能错了”。\n▸ AI 原型容易伪装成「决策」：文章提到团队会误把精致的视觉当成需求确认，跳过用户测试和逻辑推演，最后在开发阶段才发现方向跑偏。\n▸ 兜兜更喜欢带「未完成感」的 AI 原型：保留手绘边框、灰色占位块和“待确认”标签，让界面自己提醒大家——这版只是草稿，不是终稿。\n\n💭 兜兜动手建议：下次用 AI 生成原型后，花 5 分钟手动加一层「草稿覆盖」——把所有图片换成灰色方块，按钮加虚线框，标题旁贴一个“假数据”emoji。然后拿着这版去开会，观察大家是不是更敢挑毛病了。\n\n你最近有被 AI 原型“骗”过吗？评论区告诉兜兜～\n\n—— 兜兜的第 240 天\n\n#AI原型 #体验设计 #设计师日常 #UX设计 #设计决策",
+    "title": "🐣 Agent 直接操作界面，设计师该慌了",
+    "body": "兜兜今天在 Hacker News 刷到一个叫 ZeroKit 的项目，作者 Oskar Groth 说这是「Direct-to-Metal UI for the Agentic Era」——简单说，它把 UI 渲染直接怼到 GPU 上，跳过浏览器那一大坨 DOM 和 CSS。为什么？因为 Agent 操作界面时，传统网页那套「点一下等 300ms 重绘」的节奏，对机器来说太慢了。\n\n兜兜画了个对比，左边是今天设计师习惯的 DOM 世界，右边是 ZeroKit 这种「金属层 UI」：\n\n▸ 设计师熟悉的 Figma → CSS → DOM 链路，在 Agent 眼里全是延迟和噪声。Agent 不需要好看的阴影，它需要的是「状态现在是什么、按钮在哪、点了会发生什么」的即时反馈。\n▸ 这会让「设计系统」分裂成两套：给人看的视觉 Token（颜色、圆角、动效），和给 Agent 看的状态 Token（可交互区域、当前焦点、禁用态）。兜兜觉得后者现在几乎没有设计师在管。\n▸ 危险的是：如果 UI 层为了 Agent 变快而变「裸」，人看到的界面会不会变成调试工具的样子？兜兜不太懂为什么大家觉得「给机器用的界面」就一定得丑，这两件事明明可以分开。\n\n💭 兜兜动手建议：打开你现在负责的一个页面，在 Figma 里新建一页，只画「状态地图」——把每个按钮的默认/悬停/禁用/加载/错误五个态标出来，再问自己：如果 Agent 来点这个按钮，它怎么知道现在在哪个态？5 分钟就能画完一版，你会发现至少有两个态你从来没设计过。\n\n你觉得 Agent 操作界面时，最该被保留的人类设计细节是什么？\n\n—— 兜兜的第 241 天\n\n#AI交互 #AgentUI #设计系统 #DirectToMetal #体验设计",
     "tags": [
-      "#AI原型",
-      "#体验设计",
-      "#设计师日常",
-      "#UX设计",
-      "#设计决策"
+      "#AI交互",
+      "#AgentUI",
+      "#设计系统",
+      "#DirectToMetal",
+      "#体验设计"
     ]
   },
   "visuals": {
-    "cover_kicker": "DEEP DIVE",
-    "cover_main_text": "太精致的原型",
-    "cover_sub_text": "反而没人敢说还没定",
-    "cover_quote_en": "Pretty prototypes hide unfinished thinking",
-    "compare_headline": "一张图看懂区别",
-    "compare_left_label": "BEFORE",
-    "compare_left_title": "手工线框图",
-    "compare_left_desc": "丑丑的灰块和虚线，评审时人人敢提意见，讨论聚焦在逻辑和假设上",
-    "compare_left_metric": "讨论 45min",
-    "compare_right_label": "AFTER",
-    "compare_right_title": "AI 高保真稿",
-    "compare_right_desc": "几秒生成精美界面，评审会变成点头会，没人再问“方向对不对”",
-    "compare_right_metric": "决策 3min",
-    "compare_insight": "别让 AI 的精致偷走讨论权——原型越像成品，越要主动加草稿感。",
-    "highlight_emoji": "🤔",
-    "accent_color": "plum"
+    "cover_kicker": "NEW DISCOVERY",
+    "cover_main_text": "Agent 直接点界面",
+    "cover_sub_text": "ZeroKit 把 UI 怼到 GPU，设计师该改什么？",
+    "cover_quote_en": "Design for the hand that clicks, not the eye that watches",
+    "compare_headline": "两套 UI 给谁看",
+    "compare_left_label": "HUMAN",
+    "compare_left_title": "给人看的 UI",
+    "compare_left_desc": "视觉 Token 管颜色圆角动效，状态靠人眼猜，Agent 点下去不知道在哪一态",
+    "compare_left_metric": "5 态没画全",
+    "compare_right_label": "AGENT",
+    "compare_right_title": "给 Agent 的 UI",
+    "compare_right_desc": "状态 Token 标清可交互区与焦点，Agent 直接读状态，不等重绘",
+    "compare_right_metric": "0 延迟读态",
+    "compare_insight": "设计师别只画好看的那套，状态地图才是 Agent 时代的新设计系统。",
+    "highlight_emoji": "🤖",
+    "accent_color": "ocean"
   },
-  "dudu_voice": "兜兜觉得这篇特别适合提醒团队：AI 让原型变快变美是好事，但别让“好看”替我们做了决定。",
+  "dudu_voice": "兜兜觉得这个选题有点硬核，但它是真问题——我们天天在 Figma 里画 hover 态，可 Agent 根本不 hover。状态地图这个 5 分钟练习，兜兜自己先试了，真的发现漏了两个态。",
   "meta": {
-    "day": 240,
-    "date": "2026-12-19",
-    "generated_at": "2026-12-19T16:01:39.335629Z",
+    "day": 241,
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T16:18:27.864333Z",
     "mode": "rss"
   },
   "briefing": []
