@@ -1,39 +1,48 @@
 [
   {
-    "title": "ZeroKit: Direct-to-Metal UI for the Agentic Era",
-    "summary": "<p>Article URL: <a href=\"https://oskargroth.com/blog/zerokit-metal-ui\">https://oskargroth.com/blog/zerokit-metal-ui</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978349\">https://news.ycombinator.com/item?id=50978349</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://oskargroth.com/blog/zerokit-metal-ui",
-    "published": "Sun, 20 Dec 2026 16:10:36 +0000",
+    "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
+    "summary": "<p>Poros is an MIT-licensed, open-source job search engine and MCP server for AI agents. It searches across job APIs, web discovery and ATS boards, deduplicates listings across sources, and ranks results with explainable scores while retaining source evidence.<p>The same core can be used via CLI, local stdio MCP or a self-hosted remote MCP server. Local search doesn't require a database, web server or LLM key, though individual providers may require API keys. An optional gateway isolates upstrea",
+    "url": "https://poros-mcp.vercel.app/",
+    "published": "Mon, 21 Dec 2026 18:19:52 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Ask HN: How should AI be developed?",
-    "summary": "<p>Since Anthropic's recent announcement, there has been so much protest and noise against their decisions yet I have not really seen anyone actually arguing _for_ a method of developing AI responsibly. Some people are completely against AI, some people are against Anthropic (but not OpenAI?), some against the non-open source AI (curious how people solve the accelerated bad actors problem), for regulated AI, and maybe some other positions I have missed. I want to ask to everyone: what is the rig",
-    "url": "https://news.ycombinator.com/item?id=50978187",
-    "published": "Sun, 20 Dec 2026 15:55:50 +0000",
-    "source": "Hacker News (设计向)",
+    "title": "Cape",
+    "summary": "<p>\n            Visual canvas for agents + humans to design together\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/cape-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1373532?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/cape-2",
+    "published": "2026-12-20T13:28:27-08:00",
+    "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Web Design Museum",
-    "summary": "<p>Article URL: <a href=\"https://www.webdesignmuseum.org/\">https://www.webdesignmuseum.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977906\">https://news.ycombinator.com/item?id=50977906</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://www.webdesignmuseum.org/",
-    "published": "Sun, 20 Dec 2026 15:29:54 +0000",
-    "source": "Hacker News (设计向)",
+    "title": "Debug request latency with vercel httpstat",
+    "summary": "<p>You can now check how quickly your deployment responds with the Vercel CLI and <code>curl</code>. With CLI <code>69.5.0</code> or later, run this from a linked project directory:</p><div></div><p>If the standalone <code>httpstat</code> tool isn’t installed, the CLI automatically uses <code>curl</code>. Its output shows the HTTP status code and elapsed times in seconds for DNS lookup, connection, TLS setup, first byte, and completion.</p><p>These timings are measured from the start of the requ",
+    "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+    "published": "",
+    "source": "Vercel Blog (v0)",
     "source_weight": "high",
-    "category": "ai_tech"
+    "category": "design_tools"
   },
   {
-    "title": "Show HN: Supreme Lead – a starter pack for AI agents",
-    "summary": "<p>I've been coding over 1.5 decades now, and I've seen that every new project I've picked up, I have to either start from scratch or through some cookie cutter, which were outdated packages, inclusive of some security vulnerabilities introduced already. One package or one framework broke a lot of the pieces that were there in the cookie cutter.<p>A lot of practices would change over time because the framework would have a newer version and newer way to do things better, and because of that the ",
-    "url": "https://github.com/Techcatchers/Supreme-Lead",
-    "published": "Sun, 20 Dec 2026 14:07:50 +0000",
-    "source": "Hacker News (设计向)",
+    "title": "BotID checks now include reason categories",
+    "summary": "<p><a href=\"https://vercel.com/docs/botid\">Vercel BotID</a> now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include <code>ChallengeFailed</code>, <code>AutomationDetected</code>, and <code>VerifiedBot</code>. Reason categories are available on <a href=\"https://vercel.com/docs/vercel-firewall/priority-projects\">Priority projects</a>.</p><p>You can access reason categories in:</p><ul><li><p><b>SDK:</b> Read <code>classifica",
+    "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+    "published": "",
+    "source": "Vercel Blog (v0)",
     "source_weight": "high",
-    "category": "ai_tech"
+    "category": "design_tools"
+  },
+  {
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/anthropic/claude-opus-5.6\">Claude Opus 5.6</a> and <a href=\"https://vercel.com/ai-gateway/models/anthropic/claude-sonnet-5.6\">Claude Sonnet 5.6</a> from <a href=\"https://vercel.com/ai-gateway/models/providers/anthropic\">Anthropic</a> are now available on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a> at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-process",
+    "url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
   },
   {
     "title": "Keeping a conversation honest",
@@ -49,15 +58,6 @@
     "summary": "<h4><em>What a decade in AI taught me about who to blame.</em></h4><p>Every week brings a new AI headline: stolen artwork, deepfakes, data centers draining water supplies, jobs vanishing overnight. It’s easy to point at AI as the villain. But after a decade of working with AI products, I think we’re aiming outrage at the wrong target.</p><h3>Before the boom</h3><p>I’ve worked with AI products for almost 10 years. In 2016, most companies were still climbing the analytics maturity ladder. Few were",
     "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
     "published": "Wed, 16 Dec 2026 07:34:32 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "GTA 6 and what AI doesn’t design",
-    "summary": "<h4>Using AI is not why the design is good</h4><blockquote><em>❝ The only way we’re gonna get through this is by sticking together. Being a team.❞ <br />Lucia Caminos, </em>Grand Theft Auto VI</blockquote><figure><img alt=\"A wide shot of Vice City in GTA 6 at twilight: Traffic waits on both sides of a drawbridge as a speedboat skims toward the city’s skyline.\" src=\"https://cdn-images-1.medium.com/max/1024/1*R89nt6wy-i22xB6qxj02vw.avif\" /><figcaption>Leonida, GTA 6 <a href=\"https://www.rockstarga",
-    "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
-    "published": "Tue, 15 Dec 2026 23:04:40 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -85,6 +85,24 @@
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/800/0*Bcjpu6Sx6NVRFv2N.jpg\" width=\"800\" /></a></p><p class=\"medium-feed-snippet\">Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-rules-we-cite-but-never-",
     "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
     "published": "Sun, 20 Dec 2026 10:44:24 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "How to engineer brand visual design",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1040/1*JMs0R0OXqBHRRxOmwyJmjQ.gif\" width=\"1040\" /></a></p><p class=\"medium-feed-snippet\">When the branding rules live inside a generator, anyone can make something new that still belongs to the brand</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-to-engineer-brand-visu",
+    "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
+    "published": "Mon, 21 Dec 2026 07:56:42 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Speech is the next major frontier for UX and design",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2048/1*Li7d3jQKQqT3Idq3XK0CRA.png\" width=\"2048\" /></a></p><p class=\"medium-feed-snippet\">Why UIs may be shifting away from something you touch to something you talk to.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-",
+    "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+    "published": "Mon, 21 Dec 2026 07:55:56 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

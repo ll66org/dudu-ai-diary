@@ -1,0 +1,49 @@
+{
+  "selected_topic": {
+    "title": "Cape",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/cape-2",
+    "publish_date": "2026-04-24",
+    "why_picked": "兜兜一直好奇“人和 Agent 一起在画布上干活”到底长什么样，Cape 给了个能摸到的答案。",
+    "designer_angle": "它把 AI 从聊天框里拽出来，放进了设计师最熟的那块画布上。"
+  },
+  "post": {
+    "title": "🐣 画布上多了个会动手的 Agent",
+    "body": "兜兜今天在 Product Hunt 刷到一个叫 Cape 的东西：一个“视觉画布”，让 Agent 和人类在同一个空间里一起做设计。不是左边聊天框、右边预览窗那种割裂布局，而是 Agent 直接出现在画布上，跟你一起摆东西、改东西。\n\n▸ 兜兜画了个对比才想明白：以前用 AI 做设计，流程是「描述 → 等 → 看结果 → 再描述」，中间全是盲盒；Cape 这种把 Agent 放进画布的做法，相当于把盲盒拆开，你能看见它每一步在动哪儿。这对设计师来说，掌控感回来了。\n▸ 但兜兜有点警惕：画布上多了一个会自己动手的「同事」，那谁是主稿、谁是草稿？如果 Agent 改了你的图层，撤销键够用吗？兜兜觉得这类工具最该先做的不是生成能力，是「可回退的协作边界」。\n▸ 还有一个细节兜兜很喜欢：它没说「替代设计师」，说的是「一起设计」。这个措辞让兜兜觉得它至少想清楚了人和 AI 在画布上的关系——不是甲方乙方，是同桌。\n\n💭 兜兜动手建议：今天花 5 分钟，打开你常用的设计工具，新建一个画布，把「AI 会改哪一层」这件事写进图层命名里（比如 `agent-draft-01`）。先不管工具支不支持，先把「谁动了什么」这个习惯练出来——等 Cape 这类工具真的普及，你会比别人少慌一半。\n\n兜兜还小，可能没看透：画布上多一个会动手的 Agent，你觉得是帮手，还是多了一个要盯着的实习生？\n\n—— 兜兜的第 242 天\n\n#AI设计 #设计工具 #交互设计 #Agent界面 #视觉画布 #ProductHunt #设计师日常",
+    "tags": [
+      "#AI设计",
+      "#设计工具",
+      "#交互设计",
+      "#Agent界面",
+      "#视觉画布",
+      "#ProductHunt",
+      "#设计师日常"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "NEW DISCOVERY",
+    "cover_main_text": "画布上的 Agent",
+    "cover_sub_text": "人机同屏协作，设计流程要变？",
+    "cover_quote_en": "Design together, not apart",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "聊天框盲盒",
+    "compare_left_desc": "描述需求后等结果，改哪儿全靠猜，撤销靠运气",
+    "compare_left_metric": "来回 8 轮",
+    "compare_right_label": "CAPE",
+    "compare_right_title": "同屏一起动手",
+    "compare_right_desc": "Agent 直接在画布上操作，每一步都看得见摸得着",
+    "compare_right_metric": "同屏 1 次",
+    "compare_insight": "AI 进画布是好事，但先想清楚谁改了什么、能不能退回去。",
+    "highlight_emoji": "🎨",
+    "accent_color": "ocean"
+  },
+  "dudu_voice": "兜兜觉得 Cape 最值钱的不是生成，是它把 Agent 从聊天框拽到了画布上——这个位置变化本身，就够设计师琢磨一阵子了。",
+  "meta": {
+    "day": 242,
+    "date": "2026-12-21",
+    "generated_at": "2026-12-21T20:25:00.114862Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

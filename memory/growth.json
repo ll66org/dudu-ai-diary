@@ -1,5 +1,5 @@
 {
-  "day_count": 241,
+  "day_count": 242,
   "history": [
     {
       "day": 20,
@@ -1490,6 +1490,13 @@
       "date": "2026-12-20",
       "topic": "ZeroKit: Direct-to-Metal UI for the Agentic Era",
       "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 242,
+      "date": "2026-12-21",
+      "topic": "Cape",
+      "source": "Product Hunt",
       "mode": "rss"
     }
   ],
