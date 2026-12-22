@@ -1,44 +1,35 @@
 [
   {
-    "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-    "summary": "<p>Poros is an MIT-licensed, open-source job search engine and MCP server for AI agents. It searches across job APIs, web discovery and ATS boards, deduplicates listings across sources, and ranks results with explainable scores while retaining source evidence.<p>The same core can be used via CLI, local stdio MCP or a self-hosted remote MCP server. Local search doesn't require a database, web server or LLM key, though individual providers may require API keys. An optional gateway isolates upstrea",
-    "url": "https://poros-mcp.vercel.app/",
-    "published": "Mon, 21 Dec 2026 18:19:52 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Cape",
-    "summary": "<p>\n            Visual canvas for agents + humans to design together\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/cape-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1373532?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/cape-2",
-    "published": "2026-12-20T13:28:27-08:00",
+    "title": "Claude Opus 5.6",
+    "summary": "<p>\n            Anthropic's new model for coding, design and 3D builds\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/claude",
+    "published": "2026-12-21T12:08:49-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Debug request latency with vercel httpstat",
-    "summary": "<p>You can now check how quickly your deployment responds with the Vercel CLI and <code>curl</code>. With CLI <code>69.5.0</code> or later, run this from a linked project directory:</p><div></div><p>If the standalone <code>httpstat</code> tool isn’t installed, the CLI automatically uses <code>curl</code>. Its output shows the HTTP status code and elapsed times in seconds for DNS lookup, connection, TLS setup, first byte, and completion.</p><p>These timings are measured from the start of the requ",
-    "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+    "title": "Google Antigravity Mobile",
+    "summary": "<p>\n            Build, monitor and control AI agents from your phone\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/google-antigravity?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1375338?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/google-antigravity",
+    "published": "2026-12-21T11:08:42-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Web Analytics custom events now support up to 64 properties",
+    "summary": "<p><a href=\"https://vercel.com/docs/analytics/custom-events\">Custom events</a> in Vercel <a href=\"https://vercel.com/docs/analytics\">Web Analytics</a> now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). </p><p>Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event descri",
+    "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
     "category": "design_tools"
   },
   {
-    "title": "BotID checks now include reason categories",
-    "summary": "<p><a href=\"https://vercel.com/docs/botid\">Vercel BotID</a> now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include <code>ChallengeFailed</code>, <code>AutomationDetected</code>, and <code>VerifiedBot</code>. Reason categories are available on <a href=\"https://vercel.com/docs/vercel-firewall/priority-projects\">Priority projects</a>.</p><p>You can access reason categories in:</p><ul><li><p><b>SDK:</b> Read <code>classifica",
-    "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
-    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/anthropic/claude-opus-5.6\">Claude Opus 5.6</a> and <a href=\"https://vercel.com/ai-gateway/models/anthropic/claude-sonnet-5.6\">Claude Sonnet 5.6</a> from <a href=\"https://vercel.com/ai-gateway/models/providers/anthropic\">Anthropic</a> are now available on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a> at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-process",
-    "url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+    "title": "Vercel CI now supports Grok Origin repositories",
+    "summary": "<p><a href=\"https://vercel.com/docs/ci\">Vercel CI</a> now supports projects connected to <a href=\"https://docs.grok.com/build/agents-window/origin\">Grok Origin</a> (formerly Cursor Origin) repositories.</p><p>Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pull requests. Use Origin rulesets to require the check to pass before merging.</p><div></div><p>Vercel CI is in beta. Learn more in the <a href=\"https://vercel.com/doc",
+    "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
@@ -54,13 +45,31 @@
     "category": "design_communities"
   },
   {
-    "title": "AI isn’t to blame. The people who own it are.",
-    "summary": "<h4><em>What a decade in AI taught me about who to blame.</em></h4><p>Every week brings a new AI headline: stolen artwork, deepfakes, data centers draining water supplies, jobs vanishing overnight. It’s easy to point at AI as the villain. But after a decade of working with AI products, I think we’re aiming outrage at the wrong target.</p><h3>Before the boom</h3><p>I’ve worked with AI products for almost 10 years. In 2016, most companies were still climbing the analytics maturity ladder. Few were",
-    "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
-    "published": "Wed, 16 Dec 2026 07:34:32 GMT",
-    "source": "UX Collective",
+    "title": "Designing AI Recommendations Users Can Own",
+    "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+    "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+    "published": "Tue, 22 Dec 2026 13:00:00 GMT",
+    "source": "Smashing Magazine",
     "source_weight": "medium",
     "category": "design_communities"
+  },
+  {
+    "title": "Every Lovable preview now runs on OJ",
+    "summary": "The migration from Vite to OJ is complete. Every Lovable preview is now served by our Rust-native dev server. Here is how the rollout went, and how OJ is built today.",
+    "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+    "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "source": "Lovable Blog",
+    "source_weight": "medium",
+    "category": "design_tools"
+  },
+  {
+    "title": "How I built my pottery studio's booking system and website with Lovable",
+    "summary": "Olivia runs Bumii, a pottery studio in Bali. Here's how she built her own pottery studio booking system and website with Lovable, with the prompts she'd share with other small businesses.",
+    "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+    "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+    "source": "Lovable Blog",
+    "source_weight": "medium",
+    "category": "design_tools"
   },
   {
     "title": "The “jigglenomics” of GTA VI",
@@ -85,6 +94,24 @@
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/800/0*Bcjpu6Sx6NVRFv2N.jpg\" width=\"800\" /></a></p><p class=\"medium-feed-snippet\">Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-rules-we-cite-but-never-",
     "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
     "published": "Sun, 20 Dec 2026 10:44:24 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Why fashion designers sketch in fabric, not pixels",
+    "summary": "<h4><em>The medium you prototype in shapes the solutions you can imagine. Fashion’s draping studio knows this. Product design is catching up.</em></h4><figure><img alt=\"Intricately pleated fabric draped over a black half-scale dress form, set against a raw concrete wall with moody blue-toned lighting. The pleats spiral and fan across the bodice, showing how fabric creates structure through its own material behavior rather than by following a flat pattern.\" src=\"https://cdn-images-1.medium.com/ma",
+    "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
+    "published": "Mon, 21 Dec 2026 22:01:16 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Ego, not AI, will be the downfall of the designer",
+    "summary": "<h4>How artificial intelligence is exposing a problem the design profession has long ignored</h4><figure><img alt=\"A green apple rests in front of a mirror, with a red and green wall behind it.\" src=\"https://cdn-images-1.medium.com/max/1024/1*QK6qY07B3AyKU0QdBRgQVA.jpeg\" /><figcaption>Image source: Getty Images</figcaption></figure><p>Much of the criticism surrounding generative AI within the design community centers on the quality of its output. Designers have become particularly fond of the te",
+    "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
+    "published": "Mon, 21 Dec 2026 22:00:53 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-21T20:24:55.568114Z",
-  "total_candidates": 13,
+  "fetched_at": "2026-12-22T18:10:54.234093Z",
+  "total_candidates": 16,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 3,
+      "found": 2,
       "total": 100
     },
     "Cursor Changelog": {
@@ -23,15 +23,15 @@
       "total": 0
     },
     "Lovable Blog": {
-      "found": 0,
-      "total": 184
+      "found": 2,
+      "total": 186
     },
     "Bolt (StackBlitz) Blog": {
       "found": 0,
       "total": 66
     },
     "Smashing Magazine": {
-      "found": 1,
+      "found": 2,
       "total": 40
     },
     "UX Collective": {
@@ -44,18 +44,18 @@
     },
     "CSS-Tricks": {
       "found": 0,
-      "total": 0
+      "total": 15
     },
     "A List Apart": {
       "found": 0,
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 1,
-      "total": 20
+      "found": 0,
+      "total": 0
     },
     "Product Hunt": {
-      "found": 1,
+      "found": 2,
       "total": 50
     },
     "Designer News (AI Design)": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 242,
-  "today_date": "2026-12-21",
+  "dudu_day": 243,
+  "today_date": "2026-12-22",
   "used_titles": [
-    "Show HN: Exopack – Make Claude Code Match the Figma Design",
     "How a 40-year-old design solution can help a new AI problem",
     "Show HN: Track what all your AI agents did in one feed",
     "Human-in-the-loop AI needs more than an “Approve” button",
     "Spitball",
     "AI made our prototypes look finished before anyone decided anything",
-    "ZeroKit: Direct-to-Metal UI for the Agentic Era"
+    "ZeroKit: Direct-to-Metal UI for the Agentic Era",
+    "Cape"
   ],
   "used_tools": [
-    "Hacker News (设计向)",
     "UX Collective",
     "Hacker News (设计向)",
     "UX Collective",
     "Product Hunt",
     "UX Collective",
-    "Hacker News (设计向)"
+    "Hacker News (设计向)",
+    "Product Hunt"
   ],
   "briefing_total": 0,
   "briefing_design": 0,
