@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Show HN: Morph – Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop",
+    "source": "Hacker News (设计向)",
+    "url": "https://morph.levizr.com/",
+    "publish_date": "2026-12-24",
+    "why_picked": "兜兜最近老在想「设计稿到真机」中间那层胶水到底该多厚，Morph 直接把 JSX+CSS 编译成 C++/OpenGL，让兜兜想拆开看看设计师写的属性最后变成了什么。",
+    "designer_angle": "当 UI 不再经过浏览器渲染，设计师熟悉的盒模型/CSS 属性还剩下多少话语权？"
+  },
+  "post": {
+    "title": "🐣设计师写的CSS，最后变成了C++？",
+    "body": "兜兜今天在 Hacker News 刷到一个叫 Morph 的项目，它把 JSX + CSS 直接编译成 C++/OpenGL 的 UI，单进程跑，还能和 C++ 直接互操作。作者说这不是 WebView，也不是 Electron，就是把你写的样式变成原生绘制指令。兜兜第一反应是：那兜兜在 Figma 里调的那点 padding，最后是谁在执行？\n\n▸ 设计师的「盒模型」在这里没消失，但换了执行者。CSS 的 flex、间距、圆角不再是浏览器帮你算，而是编译成 C++ 结构体交给 OpenGL 画。意味着你写的属性越接近设计意图，越不会被中间层「翻译走样」，但反过来，你依赖的浏览器默认行为也没了。\n\n▸ 兜兜觉得这会影响「设计还原」的验收方式。以前是拿浏览器截图对比，现在是拿真机帧对比——延迟、抗锯齿、阴影边缘，全都变成设计交付的一部分。设计师不能再只交一张稿，得知道哪些属性在原生渲染下会「变脸」。\n\n▸ 兜兜更喜欢 Morph 这种「把中间层做薄」的方向，因为设计师和最终像素之间少了一层解释。但兜兜也担心：如果每个团队都自己定义 JSX→C++ 的映射规则，那 Design Token 又得重新对齐一遍。\n\n💭 兜兜动手建议：打开 Morph 的示例页，随便改一个 padding 或 border-radius 的值，看看编译后的 C++ 输出里它变成了哪个字段。5 分钟就能搞懂你的设计属性在原生渲染里长什么样。\n\n兜兜还小，可能没看透——你觉得设计师需要懂到「编译后」这一层吗？\n\n—— 兜兜的第 244 244 天\n\n#设计还原 #D2C #OpenGL #前端设计 #Morph",
+    "tags": [
+      "#设计还原",
+      "#D2C",
+      "#OpenGL",
+      "#前端设计",
+      "#Morph"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "TOOL UPDATE",
+    "cover_main_text": "CSS 变 C++",
+    "cover_sub_text": "设计师的样式，直接编译成原生 UI",
+    "cover_quote_en": "Less glue, more pixels",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "WEBVIEW",
+    "compare_left_title": "浏览器翻译一遍",
+    "compare_left_desc": "JSX+CSS 先进浏览器渲染，设计师属性被中间层重新解释",
+    "compare_left_metric": "多一层翻译",
+    "compare_right_label": "MORPH",
+    "compare_right_title": "直接编译成 C++",
+    "compare_right_desc": "JSX+CSS 单进程编译为 C++/OpenGL 绘制指令，直接互操作",
+    "compare_right_metric": "少一层胶水",
+    "compare_insight": "中间层越薄，设计师越要懂最终像素怎么来的",
+    "highlight_emoji": "🧩",
+    "accent_color": "ocean"
+  },
+  "dudu_voice": "兜兜今天有点小激动，因为「设计还原」这件事终于有人从渲染层动手了。不过兜兜也提醒自己：工具越薄，设计师要补的课越多。",
+  "meta": {
+    "day": 244,
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T18:08:07.908235Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

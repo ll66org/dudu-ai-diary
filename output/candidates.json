@@ -1,81 +1,81 @@
 [
   {
-    "title": "Claude Opus 5.6",
-    "summary": "<p>\n            Anthropic's new model for coding, design and 3D builds\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/claude",
-    "published": "2026-12-21T12:08:49-08:00",
+    "title": "Show HN: CatBox – Build your own local AI workspace (Claude, Codex, Gemini)",
+    "summary": "<p>Article URL: <a href=\"https://github.com/guigulaoshi/catbox\">https://github.com/guigulaoshi/catbox</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51026523\">https://news.ycombinator.com/item?id=51026523</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://github.com/guigulaoshi/catbox",
+    "published": "Wed, 23 Dec 2026 18:02:10 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Show HN: StillSafe – Check what keys and source maps your AI-built app ships",
+    "summary": "<p>Article URL: <a href=\"https://stillsafe.galgrodetzki.workers.dev/\">https://stillsafe.galgrodetzki.workers.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51026199\">https://news.ycombinator.com/item?id=51026199</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://stillsafe.galgrodetzki.workers.dev/",
+    "published": "Wed, 23 Dec 2026 17:37:15 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Show HN: Morph – Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop",
+    "summary": "<p>Article URL: <a href=\"https://morph.levizr.com/\">https://morph.levizr.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51026034\">https://news.ycombinator.com/item?id=51026034</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://morph.levizr.com/",
+    "published": "Wed, 23 Dec 2026 17:23:41 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+    "summary": "<p>My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev to classify if a thing is AI, what type of event it is, sub type and severity and if it is a duplicate event.<p>On top of the events (In Indicators) are two draft indices, where 1.0 is a usual year. Pace measures how f",
+    "url": "https://singularityrecord.com",
+    "published": "Wed, 23 Dec 2026 17:11:26 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Show HN: Bureau – Write your C++ game UI with React",
+    "summary": "<p>I originally wrote Microlandia[1] as a web game in TypeScript. Some time ago ago, I embarked on the very fun project of bringing it to tvOS, and it became clear to me that in order to be truly cross-platform, the game had to be rewritten in C++.<p>That’s when I started having nightmares about porting my beautiful React components to C++ (kind of a true story, I did have at least one nightmare about coding the game).<p>So I decided to study how React Native works try and see if Flexbox primiti",
+    "url": "https://bureau.tubatuba.net/",
+    "published": "Wed, 23 Dec 2026 15:47:01 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Lelu",
+    "summary": "<p>\n            Guardrails for Claude Code, Codex and AI Agents\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/lelu-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1378161?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/lelu-ai",
+    "published": "2026-12-22T22:23:35-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Google Antigravity Mobile",
-    "summary": "<p>\n            Build, monitor and control AI agents from your phone\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/google-antigravity?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1375338?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/google-antigravity",
-    "published": "2026-12-21T11:08:42-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Web Analytics custom events now support up to 64 properties",
-    "summary": "<p><a href=\"https://vercel.com/docs/analytics/custom-events\">Custom events</a> in Vercel <a href=\"https://vercel.com/docs/analytics\">Web Analytics</a> now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). </p><p>Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event descri",
-    "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "Vercel CI now supports Grok Origin repositories",
-    "summary": "<p><a href=\"https://vercel.com/docs/ci\">Vercel CI</a> now supports projects connected to <a href=\"https://docs.grok.com/build/agents-window/origin\">Grok Origin</a> (formerly Cursor Origin) repositories.</p><p>Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pull requests. Use Origin rulesets to require the check to pass before merging.</p><div></div><p>Vercel CI is in beta. Learn more in the <a href=\"https://vercel.com/doc",
-    "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "Keeping a conversation honest",
-    "summary": "<h4>I built an AI to remember a Yale symposium. The hard part was stopping it from making things up.</h4><figure><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/1*O2-3pLjfbbxHhwwWpZmzCw.png\" /><figcaption>Four-panel diagram. Panel 1: a single audio waveform of a panel recording. Panel 2: the model splits it into four anonymous voices, A to D, shown as coloured blocks on a timeline. Panel 3: a person wearing headphones plays a clip of each voice. Panel 4: each voice is assigned a role (",
-    "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
-    "published": "Wed, 16 Dec 2026 22:42:22 GMT",
+    "title": "How to get an design approved that still holds two weeks later",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*-Nn6TGz_dOOgFH9xuEqHDw.jpeg\" width=\"5152\" /></a></p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4\">Continue reading on UX Collective »<",
+    "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+    "published": "Tue, 22 Dec 2026 22:26:46 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "Designing AI Recommendations Users Can Own",
-    "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
-    "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-    "published": "Tue, 22 Dec 2026 13:00:00 GMT",
-    "source": "Smashing Magazine",
+    "title": "How to survive (and thrive) in content in 2027",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*43QQ_Sf0SwTbWfjXGt9DaQ.png\" width=\"2876\" /></a></p><p class=\"medium-feed-snippet\">Becoming a more successful writer next year will have little to do with writing. Here&#x2019;s a plan, and a little help from Aristotle.</p><p class=\"medium-feed-link\"><a href=\"https://uxd",
+    "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
+    "published": "Tue, 22 Dec 2026 22:25:09 GMT",
+    "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "Every Lovable preview now runs on OJ",
-    "summary": "The migration from Vite to OJ is complete. Every Lovable preview is now served by our Rust-native dev server. Here is how the rollout went, and how OJ is built today.",
-    "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
-    "published": "Tue, 22 Dec 2026 12:00:00 GMT",
-    "source": "Lovable Blog",
-    "source_weight": "medium",
-    "category": "design_tools"
-  },
-  {
-    "title": "How I built my pottery studio's booking system and website with Lovable",
-    "summary": "Olivia runs Bumii, a pottery studio in Bali. Here's how she built her own pottery studio booking system and website with Lovable, with the prompts she'd share with other small businesses.",
-    "url": "https://lovable.dev/blog/pottery-studio-booking-system",
-    "published": "Tue, 22 Dec 2026 08:00:00 GMT",
-    "source": "Lovable Blog",
-    "source_weight": "medium",
-    "category": "design_tools"
-  },
-  {
-    "title": "The “jigglenomics” of GTA VI",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1400/0*l9kcPmTS6ck2WVTf\" width=\"1400\" /></a></p><p class=\"medium-feed-snippet\">The unique competencies of Scotland in potted, digital form</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4\">Continue reading on UX Co",
-    "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
-    "published": "Thu, 17 Dec 2026 22:06:21 GMT",
+    "title": "Goodbye Arc",
+    "summary": "<h4>Why the little details made Arc feel like mine</h4><figure><img alt=\"Pixel-art illustration of the Arc Browser logo on a gravestone\" src=\"https://cdn-images-1.medium.com/max/1024/0*vw5R5DXq_Z3NhhTO.jpg\" /></figure><p>The Browser Company announced that <a href=\"https://arc.net/farewell\">Arc for Mac and Windows will stop working</a> on today, 22 December 2026. I started using Arc 4 years ago. When I sat down to write this, I kept writing down what I love about Arc. I keep wanting to write down",
+    "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+    "published": "Tue, 22 Dec 2026 22:23:53 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

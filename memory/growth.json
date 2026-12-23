@@ -1,5 +1,5 @@
 {
-  "day_count": 243,
+  "day_count": 244,
   "history": [
     {
       "day": 20,
@@ -1504,6 +1504,13 @@
       "date": "2026-12-22",
       "topic": "Designing AI Recommendations Users Can Own",
       "source": "Smashing Magazine",
+      "mode": "rss"
+    },
+    {
+      "day": 244,
+      "date": "2026-12-23",
+      "topic": "Show HN: Morph – Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop",
+      "source": "Hacker News (设计向)",
       "mode": "rss"
     }
   ],
