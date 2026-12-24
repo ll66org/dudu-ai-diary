@@ -1,57 +1,48 @@
 [
   {
-    "title": "Show HN: CatBox – Build your own local AI workspace (Claude, Codex, Gemini)",
-    "summary": "<p>Article URL: <a href=\"https://github.com/guigulaoshi/catbox\">https://github.com/guigulaoshi/catbox</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51026523\">https://news.ycombinator.com/item?id=51026523</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://github.com/guigulaoshi/catbox",
-    "published": "Wed, 23 Dec 2026 18:02:10 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Show HN: StillSafe – Check what keys and source maps your AI-built app ships",
-    "summary": "<p>Article URL: <a href=\"https://stillsafe.galgrodetzki.workers.dev/\">https://stillsafe.galgrodetzki.workers.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51026199\">https://news.ycombinator.com/item?id=51026199</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://stillsafe.galgrodetzki.workers.dev/",
-    "published": "Wed, 23 Dec 2026 17:37:15 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Show HN: Morph – Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop",
-    "summary": "<p>Article URL: <a href=\"https://morph.levizr.com/\">https://morph.levizr.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51026034\">https://news.ycombinator.com/item?id=51026034</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://morph.levizr.com/",
-    "published": "Wed, 23 Dec 2026 17:23:41 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
-    "summary": "<p>My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev to classify if a thing is AI, what type of event it is, sub type and severity and if it is a duplicate event.<p>On top of the events (In Indicators) are two draft indices, where 1.0 is a usual year. Pace measures how f",
-    "url": "https://singularityrecord.com",
-    "published": "Wed, 23 Dec 2026 17:11:26 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Show HN: Bureau – Write your C++ game UI with React",
-    "summary": "<p>I originally wrote Microlandia[1] as a web game in TypeScript. Some time ago ago, I embarked on the very fun project of bringing it to tvOS, and it became clear to me that in order to be truly cross-platform, the game had to be rewritten in C++.<p>That’s when I started having nightmares about porting my beautiful React components to C++ (kind of a true story, I did have at least one nightmare about coding the game).<p>So I decided to study how React Native works try and see if Flexbox primiti",
-    "url": "https://bureau.tubatuba.net/",
-    "published": "Wed, 23 Dec 2026 15:47:01 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Lelu",
-    "summary": "<p>\n            Guardrails for Claude Code, Codex and AI Agents\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/lelu-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1378161?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/lelu-ai",
-    "published": "2026-12-22T22:23:35-08:00",
+    "title": "Skylight",
+    "summary": "<p>\n            The best open source dynamic island for Windows, Mac & Linux\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/skylight-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1379889?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/skylight-5",
+    "published": "2026-12-23T19:10:34-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
+  },
+  {
+    "title": "PlainReq",
+    "summary": "<p>\n            Local Git-native .http API client for VS Code & Cursor\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/plainreq?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1379819?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/plainreq",
+    "published": "2026-12-23T17:44:01-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Clips Collect",
+    "summary": "<p>\n            Chord diagrams that sync to your guitar videos\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/clips-collect?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1379497?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/clips-collect",
+    "published": "2026-12-23T12:02:40-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Monitor delivery health for Vercel Drains",
+    "summary": "<p><a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fsettings%2Fdrains&amp;title=Go+to+Drains+settings\">Drains settings</a> now show a live status for each drain based on its deliveries in the last 24 hours.</p><div></div><p>In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days.</p><div></div><p>Drain statuses are also available via CLI with <code>vercel dra",
+    "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
+  },
+  {
+    "title": "Vercel Drives are now accessible without a Sandbox",
+    "summary": "<p>You can now read and write files in <a href=\"https://vercel.com/docs/drives\">Vercel Drives</a> without starting a sandbox.</p><h2>Access Files with the SDK</h2><p>Use the <a href=\"https://vercel.com/docs/rest-api/drives/write-a-drive-file\">REST API</a>, JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directories, and check file sizes and types.</p><p>The JavaScript SDK (<cod",
+    "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+    "published": "",
+    "source": "Vercel Blog (v0)",
+    "source_weight": "high",
+    "category": "design_tools"
   },
   {
     "title": "How to get an design approved that still holds two weeks later",
@@ -81,19 +72,19 @@
     "category": "design_communities"
   },
   {
-    "title": "The Accessibility Debt Of Vibe Coding",
-    "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-    "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-    "published": "Thu, 17 Dec 2026 08:00:00 GMT",
-    "source": "Smashing Magazine",
+    "title": "What happens when our tools start thinking with us?",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1536/1*c2d_zmZLF0G00YlWLWNWGw.png\" width=\"1536\" /></a></p><p class=\"medium-feed-snippet\">On the things we think with, the conditions in which ideas emerge, and the kinds of creators we might become.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/what-happens",
+    "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+    "published": "Thu, 24 Dec 2026 16:51:28 GMT",
+    "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "The rules we cite but never read",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/800/0*Bcjpu6Sx6NVRFv2N.jpg\" width=\"800\" /></a></p><p class=\"medium-feed-snippet\">Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-rules-we-cite-but-never-",
-    "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
-    "published": "Sun, 20 Dec 2026 10:44:24 GMT",
+    "title": "Good enough for whom?",
+    "summary": "<h4>We usually measure enough against our own constraints. The people using the work measure it against what they had before.</h4><figure><img alt=\"Photo of a window sill halfway through a repair. The old paint is partly scraped off, leaving bare plaster and brown patches. A thin line of old silicone runs along the front edge, and a metal scraper rests on the sill next to the window frame.\" src=\"https://cdn-images-1.medium.com/max/1024/1*UjYbX1vJPSChWjIook01CQ.jpeg\" /><figcaption>The old window ",
+    "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+    "published": "Thu, 24 Dec 2026 10:01:50 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -121,24 +112,6 @@
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1040/1*JMs0R0OXqBHRRxOmwyJmjQ.gif\" width=\"1040\" /></a></p><p class=\"medium-feed-snippet\">When the branding rules live inside a generator, anyone can make something new that still belongs to the brand</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-to-engineer-brand-visu",
     "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
     "published": "Mon, 21 Dec 2026 07:56:42 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Speech is the next major frontier for UX and design",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2048/1*Li7d3jQKQqT3Idq3XK0CRA.png\" width=\"2048\" /></a></p><p class=\"medium-feed-snippet\">Why UIs may be shifting away from something you touch to something you talk to.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-",
-    "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
-    "published": "Mon, 21 Dec 2026 07:55:56 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "DOJ’s ADA Title II web accessibility rule explained",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*0x5Ukjc62Z-sEvpV\" width=\"5496\" /></a></p><p class=\"medium-feed-snippet\">Deadlines, exceptions, and&#x2026; other exceptions</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-ru",
-    "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
-    "published": "Fri, 18 Dec 2026 20:53:06 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

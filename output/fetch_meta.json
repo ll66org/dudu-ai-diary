@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-23T18:08:02.441532Z",
-  "total_candidates": 16,
+  "fetched_at": "2026-12-24T17:54:31.491895Z",
+  "total_candidates": 13,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 0,
+      "found": 2,
       "total": 100
     },
     "Cursor Changelog": {
@@ -31,11 +31,11 @@
       "total": 66
     },
     "Smashing Magazine": {
-      "found": 2,
+      "found": 1,
       "total": 40
     },
     "UX Collective": {
-      "found": 9,
+      "found": 8,
       "total": 10
     },
     "Designer News": {
@@ -51,11 +51,11 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 5,
-      "total": 20
+      "found": 0,
+      "total": 0
     },
     "Product Hunt": {
-      "found": 1,
+      "found": 3,
       "total": 50
     },
     "Designer News (AI Design)": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 244,
-  "today_date": "2026-12-23",
+  "dudu_day": 245,
+  "today_date": "2026-12-24",
   "used_titles": [
-    "Show HN: Track what all your AI agents did in one feed",
     "Human-in-the-loop AI needs more than an “Approve” button",
     "Spitball",
     "AI made our prototypes look finished before anyone decided anything",
     "ZeroKit: Direct-to-Metal UI for the Agentic Era",
     "Cape",
-    "Designing AI Recommendations Users Can Own"
+    "Designing AI Recommendations Users Can Own",
+    "Show HN: Morph – Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop"
   ],
   "used_tools": [
-    "Hacker News (设计向)",
     "UX Collective",
     "Product Hunt",
     "UX Collective",
     "Hacker News (设计向)",
     "Product Hunt",
-    "Smashing Magazine"
+    "Smashing Magazine",
+    "Hacker News (设计向)"
   ],
   "briefing_total": 0,
   "briefing_design": 0,
