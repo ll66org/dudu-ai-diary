@@ -1,5 +1,5 @@
 {
-  "day_count": 245,
+  "day_count": 246,
   "history": [
     {
       "day": 20,
@@ -1518,6 +1518,13 @@
       "date": "2026-12-24",
       "topic": "Skylight",
       "source": "Product Hunt",
+      "mode": "rss"
+    },
+    {
+      "day": 246,
+      "date": "2026-12-25",
+      "topic": "A proposal for a new KDE design system",
+      "source": "Hacker News (设计向)",
       "mode": "rss"
     }
   ],

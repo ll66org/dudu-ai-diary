@@ -1,44 +1,35 @@
 [
   {
-    "title": "Skylight",
-    "summary": "<p>\n            The best open source dynamic island for Windows, Mac & Linux\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/skylight-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1379889?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/skylight-5",
-    "published": "2026-12-23T19:10:34-08:00",
-    "source": "Product Hunt",
+    "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+    "summary": "<p>Article URL: <a href=\"https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051727\">https://news.ycombinator.com/item?id=51051727</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "published": "Fri, 25 Dec 2026 17:35:19 +0000",
+    "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "PlainReq",
-    "summary": "<p>\n            Local Git-native .http API client for VS Code & Cursor\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/plainreq?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1379819?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/plainreq",
-    "published": "2026-12-23T17:44:01-08:00",
-    "source": "Product Hunt",
+    "title": "A proposal for a new KDE design system",
+    "summary": "<p>Article URL: <a href=\"https://thelibre.news/a-proposal-for-a-new-kde-styling-system/\">https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050863\">https://news.ycombinator.com/item?id=51050863</a></p>\n<p>Points: 9</p>\n<p># Comments: 2</p>",
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "published": "Fri, 25 Dec 2026 16:09:19 +0000",
+    "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Clips Collect",
-    "summary": "<p>\n            Chord diagrams that sync to your guitar videos\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/clips-collect?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1379497?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/clips-collect",
-    "published": "2026-12-23T12:02:40-08:00",
-    "source": "Product Hunt",
+    "title": "The LLM Stack: A Practical Guide to Understanding AI",
+    "summary": "<p>Article URL: <a href=\"https://llmstack-book.hitzel.net/\">https://llmstack-book.hitzel.net/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050382\">https://news.ycombinator.com/item?id=51050382</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://llmstack-book.hitzel.net/",
+    "published": "Fri, 25 Dec 2026 15:19:04 +0000",
+    "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "Monitor delivery health for Vercel Drains",
-    "summary": "<p><a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fsettings%2Fdrains&amp;title=Go+to+Drains+settings\">Drains settings</a> now show a live status for each drain based on its deliveries in the last 24 hours.</p><div></div><p>In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days.</p><div></div><p>Drain statuses are also available via CLI with <code>vercel dra",
-    "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
-  },
-  {
-    "title": "Vercel Drives are now accessible without a Sandbox",
-    "summary": "<p>You can now read and write files in <a href=\"https://vercel.com/docs/drives\">Vercel Drives</a> without starting a sandbox.</p><h2>Access Files with the SDK</h2><p>Use the <a href=\"https://vercel.com/docs/rest-api/drives/write-a-drive-file\">REST API</a>, JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directories, and check file sizes and types.</p><p>The JavaScript SDK (<cod",
-    "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+    "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/zai/glm-5.4\">GLM 5.4</a> from Z.ai is now available on <a href=\"https://vercel.com/docs/ai-gateway/token-pass\">Vercel Token Pass</a>. It runs as <code>zai/glm-5.4</code>, Z.ai's flagship coding and agentic model built on its Loop Transformer architecture.</p><p>GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context cach",
+    "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
     "published": "",
     "source": "Vercel Blog (v0)",
     "source_weight": "high",
@@ -108,10 +99,10 @@
     "category": "design_communities"
   },
   {
-    "title": "How to engineer brand visual design",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1040/1*JMs0R0OXqBHRRxOmwyJmjQ.gif\" width=\"1040\" /></a></p><p class=\"medium-feed-snippet\">When the branding rules live inside a generator, anyone can make something new that still belongs to the brand</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-to-engineer-brand-visu",
-    "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
-    "published": "Mon, 21 Dec 2026 07:56:42 GMT",
+    "title": "From glossy buttons to Liquid Glass",
+    "summary": "<h4>How Apple’s Human Interface Guidelines changed over the years.</h4><figure><img alt=\"From Glossy Buttons to Liquid Glass — banner image.\" src=\"https://cdn-images-1.medium.com/max/1024/1*QDetJ2W16CnPivPLKcjMlw.png\" /><figcaption>From Glossy Buttons to Liquid Glass — banner image.</figcaption></figure><p>Apple’s HIG (Human Interface Guidelines) is a gold mine for App Developers, Product Designers, hobbyists and enthusiasts alike.</p><p>Lately we saw it updated with many iPhone Duo-specific fea",
+    "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
+    "published": "Fri, 25 Dec 2026 00:34:56 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
