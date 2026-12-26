@@ -1,39 +1,30 @@
 [
   {
-    "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-    "summary": "<p>Article URL: <a href=\"https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051727\">https://news.ycombinator.com/item?id=51051727</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-    "published": "Fri, 25 Dec 2026 17:35:19 +0000",
+    "title": "Show HN: Hench, a crew of AI bots working with you",
+    "summary": "<p>Grok bot had a problem. I couldn't do much after I hit my usage limit.<p>I created my own agent, with a mac mini I already own as the server.<p>I created Hench, a crew of little guys working alongside you, with you, for you. It can work while you are gone, it can work from multiple devices.<p>With Hench, I code a lot with Claude code. Instead of having to SSH into my Mac Mini to run Claude, I use Hench to run Claude Code and tell me when it's done.<p>One of the annoying parts of Hench was tha",
+    "url": "http://github.com/carbongotfound/hench",
+    "published": "Sat, 26 Dec 2026 16:38:12 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "A proposal for a new KDE design system",
-    "summary": "<p>Article URL: <a href=\"https://thelibre.news/a-proposal-for-a-new-kde-styling-system/\">https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050863\">https://news.ycombinator.com/item?id=51050863</a></p>\n<p>Points: 9</p>\n<p># Comments: 2</p>",
-    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-    "published": "Fri, 25 Dec 2026 16:09:19 +0000",
+    "title": "Building a True AI Max CPU",
+    "summary": "<p>Article URL: <a href=\"https://armaangomes.com/blogs/ai-cpu/\">https://armaangomes.com/blogs/ai-cpu/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062757\">https://news.ycombinator.com/item?id=51062757</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "url": "https://armaangomes.com/blogs/ai-cpu/",
+    "published": "Sat, 26 Dec 2026 16:11:51 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "The LLM Stack: A Practical Guide to Understanding AI",
-    "summary": "<p>Article URL: <a href=\"https://llmstack-book.hitzel.net/\">https://llmstack-book.hitzel.net/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050382\">https://news.ycombinator.com/item?id=51050382</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://llmstack-book.hitzel.net/",
-    "published": "Fri, 25 Dec 2026 15:19:04 +0000",
+    "title": "Build vs. Buy for AI SRE: Trade Offs to Consider",
+    "summary": "<p>Article URL: <a href=\"https://fixbugs.ai/blog/build-vs-buy-ai-engineering-velocity\">https://fixbugs.ai/blog/build-vs-buy-ai-engineering-velocity</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061778\">https://news.ycombinator.com/item?id=51061778</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://fixbugs.ai/blog/build-vs-buy-ai-engineering-velocity",
+    "published": "Sat, 26 Dec 2026 15:01:39 +0000",
     "source": "Hacker News (设计向)",
     "source_weight": "high",
     "category": "ai_tech"
-  },
-  {
-    "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-    "summary": "<p><a href=\"https://vercel.com/ai-gateway/models/zai/glm-5.4\">GLM 5.4</a> from Z.ai is now available on <a href=\"https://vercel.com/docs/ai-gateway/token-pass\">Vercel Token Pass</a>. It runs as <code>zai/glm-5.4</code>, Z.ai's flagship coding and agentic model built on its Loop Transformer architecture.</p><p>GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context cach",
-    "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-    "published": "",
-    "source": "Vercel Blog (v0)",
-    "source_weight": "high",
-    "category": "design_tools"
   },
   {
     "title": "How to get an design approved that still holds two weeks later",
@@ -90,10 +81,10 @@
     "category": "design_communities"
   },
   {
-    "title": "Ego, not AI, will be the downfall of the designer",
-    "summary": "<h4>How artificial intelligence is exposing a problem the design profession has long ignored</h4><figure><img alt=\"A green apple rests in front of a mirror, with a red and green wall behind it.\" src=\"https://cdn-images-1.medium.com/max/1024/1*QK6qY07B3AyKU0QdBRgQVA.jpeg\" /><figcaption>Image source: Getty Images</figcaption></figure><p>Much of the criticism surrounding generative AI within the design community centers on the quality of its output. Designers have become particularly fond of the te",
-    "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
-    "published": "Mon, 21 Dec 2026 22:00:53 GMT",
+    "title": "Human-led is a losing brand",
+    "summary": "<figure><img alt=\"A bland gray app interface being marked up by a human hand with bold blue correction notes.\" src=\"https://cdn-images-1.medium.com/max/1024/1*Pnzb_AhzMH-xsLJLrNQP2w.jpeg\" /><figcaption><em>The tool gets you the competent version. The hour that makes it good is the part nobody can download.</em></figcaption></figure><h4><em>Your clients are building their own prototypes now. Make them good, or get out of the way.</em></h4><p>An inevitable question from a client finally came up re",
+    "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+    "published": "Fri, 25 Dec 2026 19:20:31 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

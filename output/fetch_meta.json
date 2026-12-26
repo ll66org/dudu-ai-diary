@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-25T17:54:56.010587Z",
-  "total_candidates": 12,
+  "fetched_at": "2026-12-26T16:57:48.074937Z",
+  "total_candidates": 11,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
       "total": 0
     },
     "Vercel Blog (v0)": {
-      "found": 1,
+      "found": 0,
       "total": 100
     },
     "Cursor Changelog": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 246,
-  "today_date": "2026-12-25",
+  "dudu_day": 247,
+  "today_date": "2026-12-26",
   "used_titles": [
-    "Spitball",
     "AI made our prototypes look finished before anyone decided anything",
     "ZeroKit: Direct-to-Metal UI for the Agentic Era",
     "Cape",
     "Designing AI Recommendations Users Can Own",
     "Show HN: Morph – Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop",
-    "Skylight"
+    "Skylight",
+    "A proposal for a new KDE design system"
   ],
   "used_tools": [
-    "Product Hunt",
     "UX Collective",
     "Hacker News (设计向)",
     "Product Hunt",
     "Smashing Magazine",
     "Hacker News (设计向)",
-    "Product Hunt"
+    "Product Hunt",
+    "Hacker News (设计向)"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

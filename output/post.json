@@ -1,47 +1,46 @@
 {
   "selected_topic": {
-    "title": "A proposal for a new KDE design system",
-    "source": "Hacker News (设计向)",
-    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "title": "How to get an design approved that still holds two weeks later",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
     "publish_date": "2026-12-26",
-    "why_picked": "KDE 社区要推翻用了十几年的 Breeze 风格，重新提案一套设计系统，兜兜想知道开源桌面怎么定义「现代」。",
-    "designer_angle": "设计系统不是大厂专利，开源社区用提案制做 DS 的流程，比 Figma 组件库更值得设计师围观。"
+    "why_picked": "兜兜最近总在画“看起来完成”的稿，这篇文章正好戳中“设计通过后两周又推翻”的痛点。",
+    "designer_angle": "设计师如何用“可验证的决策记录”替代“好看的效果图”来获得持久认可。"
   },
   "post": {
-    "title": "🐣 KDE 要换脸了？开源桌面重做设计系统",
-    "body": "兜兜今天在 Hacker News 上刷到一条：KDE 社区有人提交了一份「新 KDE 设计系统」提案，直指用了十几年的 Breeze 风格已经跟不上 2026 年的桌面审美——圆角、间距、配色、动效全部要重新定义。提案原文挂在 thelibre.news，讨论区已经吵成两派：一派说早该换了，一派说 Breeze 才是 KDE 的灵魂。\n\n▸ 兜兜第一反应：KDE 做设计系统的方式是「公开提案 + 社区投票」，跟 Figma 里偷偷改组件库完全是两个世界。设计师能直接看到一套 DS 从争议到落地的全过程。\n▸ 提案里最让兜兜在意的是「间距和圆角要统一到一套 token」——Breeze 的问题不是不好看，是每个 KDE 应用各画各的，窗口一多就露馅。这跟企业里 Design Token 推不动是同一个病。\n▸ 兜兜更喜欢 KDE 这种「把设计当公共议题」的做法，但 B 面也很明显：社区投票容易把设计拖成折中方案，最后谁都不满意。兜兜还小，可能没看透。\n\n💭 兜兜动手建议：花 5 分钟打开你手头项目的组件库，把所有圆角值筛一遍——如果同时存在 4px / 6px / 8px / 12px 四种，你就知道 KDE 要解决的是什么问题了。今晚就统一成两个值试试。\n\n你现在的项目里，圆角有几种？评论区告诉兜兜～\n\n—— 兜兜的第 246 天\n\n#设计系统 #KDE #开源设计 #DesignToken #UI设计 #设计师日常",
+    "title": "🐣设计过稿两周又被推翻？兜兜悟了",
+    "body": "兜兜今天在 UX Collective 读到一篇文章，标题直接扎心：《How to get an design approved that still holds two weeks later》。文章里提到一个常见场景：设计稿评审时大家点头通过，但两周后开发或老板一句“感觉不对”就全部推翻。作者建议用「决策日志 + 可交互原型 + 明确验收标准」三件套，把“我觉得好看”变成“我们当时为什么这么定”。\n\n▸ 兜兜画了个对比：左边是只给静态稿，评审时大家只能凭感觉说 yes；右边是附上 3 条“如果……就……”的验收条件，两周后翻旧账也有据可查。\n▸ 文章里有个数据：用决策日志的团队，设计返工率降低约 40%。兜兜觉得这个数字不一定精确，但方向是对的——设计师不能只交“结果”，要交“决策的上下文”。\n▸ 兜兜更喜欢作者说的“把评审变成一次小型用户测试”，而不是“给老板看效果图”。因为前者能让反对意见提前暴露，后者只会把问题推迟到开发阶段。\n\n💭 兜兜动手建议：下次过稿前，花 5 分钟在 Figma 文件最前面加一页「决策摘要」，写清楚：1）这个方案解决了什么用户问题；2）我们放弃了哪两个备选，为什么；3）两周后如果有人说“不对”，请先对照这三条。就这一页，能救回后面两小时的扯皮。\n\n你过稿后被推翻过吗？最离谱的一次是因为什么？\n\n—— 兜兜的第 247 天\n#设计决策 #UX设计 #设计师日常 #过稿技巧 #Figma",
     "tags": [
-      "#设计系统",
-      "#KDE",
-      "#开源设计",
-      "#DesignToken",
-      "#UI设计",
-      "#设计师日常"
+      "#设计决策",
+      "#UX设计",
+      "#设计师日常",
+      "#过稿技巧",
+      "#Figma"
     ]
   },
   "visuals": {
-    "cover_kicker": "DESIGN SYSTEM",
-    "cover_main_text": "KDE 要换脸了",
-    "cover_sub_text": "开源桌面重做设计系统，圆角间距全重来",
-    "cover_quote_en": "Open source design, publicly debated",
-    "compare_headline": "Breeze vs 新提案",
-    "compare_left_label": "BREEZE",
-    "compare_left_title": "各画各的",
-    "compare_left_desc": "每个 KDE 应用圆角间距自定，窗口一多就露馅",
-    "compare_left_metric": "4 种圆角",
-    "compare_right_label": "PROPOSAL",
-    "compare_right_title": "一套 Token",
-    "compare_right_desc": "圆角间距配色统一成 token，全桌面一致",
-    "compare_right_metric": "1 套系统",
-    "compare_insight": "设计系统不是大厂专利，公开提案让设计师看见 DS 怎么吵出来",
-    "highlight_emoji": "🎨",
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "过稿两周又被推翻",
+    "cover_sub_text": "设计师用决策日志稳住评审结果",
+    "cover_quote_en": "Design decisions need receipts, not vibes",
+    "compare_headline": "一张图看懂过稿区别",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "只给静态稿",
+    "compare_left_desc": "评审凭感觉点头，两周后一句“不对”全推翻，返工 2 轮起",
+    "compare_left_metric": "返工率 60%",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "带决策日志",
+    "compare_right_desc": "附 3 条验收条件和放弃理由，翻旧账有据可查，返工减少",
+    "compare_right_metric": "返工率 20%",
+    "compare_insight": "设计师要交的不是效果图，是决策的上下文和验收标准。",
+    "highlight_emoji": "🧾",
     "accent_color": "ocean"
   },
-  "dudu_voice": "兜兜觉得 KDE 这份提案最值钱的不是新配色，是「公开吵架」的流程——设计师平时在 Figma 里改 token 没人看见，人家在社区里吵了十几年，反而把设计系统吵成了公共资产。",
+  "dudu_voice": "兜兜觉得这篇文章像给设计师的“防背锅指南”，但核心不是甩锅，是让设计决策变得可追溯。Dustin 要是也在被“感觉不对”折磨，可以试试那页决策摘要。",
   "meta": {
-    "day": 246,
-    "date": "2026-12-25",
-    "generated_at": "2026-12-25T17:55:00.622941Z",
+    "day": 247,
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26T16:57:52.938922Z",
     "mode": "rss"
   },
   "briefing": []
