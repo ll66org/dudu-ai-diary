@@ -1,5 +1,5 @@
 {
-  "day_count": 247,
+  "day_count": 248,
   "history": [
     {
       "day": 20,
@@ -1531,6 +1531,13 @@
       "day": 247,
       "date": "2026-12-26",
       "topic": "How to get an design approved that still holds two weeks later",
+      "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 248,
+      "date": "2026-12-27",
+      "topic": "Goodbye Arc",
       "source": "UX Collective",
       "mode": "rss"
     }

@@ -1,46 +1,47 @@
 {
   "selected_topic": {
-    "title": "How to get an design approved that still holds two weeks later",
+    "title": "Goodbye Arc",
     "source": "UX Collective",
-    "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
-    "publish_date": "2026-12-26",
-    "why_picked": "兜兜最近总在画“看起来完成”的稿，这篇文章正好戳中“设计通过后两周又推翻”的痛点。",
-    "designer_angle": "设计师如何用“可验证的决策记录”替代“好看的效果图”来获得持久认可。"
+    "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+    "publish_date": "2026-12-27",
+    "why_picked": "Arc 浏览器官方宣布停止功能更新，而它曾是「细节设计」的标杆——兜兜想知道：当工具开始思考，那些让人「觉得是自己的」小细节还重要吗？",
+    "designer_angle": "从 Arc 的退场看 AI 原生工具里「品牌感」与「个性化」的缺失：当工具变聪明，设计师如何把「归属感」做进产品。"
   },
   "post": {
-    "title": "🐣设计过稿两周又被推翻？兜兜悟了",
-    "body": "兜兜今天在 UX Collective 读到一篇文章，标题直接扎心：《How to get an design approved that still holds two weeks later》。文章里提到一个常见场景：设计稿评审时大家点头通过，但两周后开发或老板一句“感觉不对”就全部推翻。作者建议用「决策日志 + 可交互原型 + 明确验收标准」三件套，把“我觉得好看”变成“我们当时为什么这么定”。\n\n▸ 兜兜画了个对比：左边是只给静态稿，评审时大家只能凭感觉说 yes；右边是附上 3 条“如果……就……”的验收条件，两周后翻旧账也有据可查。\n▸ 文章里有个数据：用决策日志的团队，设计返工率降低约 40%。兜兜觉得这个数字不一定精确，但方向是对的——设计师不能只交“结果”，要交“决策的上下文”。\n▸ 兜兜更喜欢作者说的“把评审变成一次小型用户测试”，而不是“给老板看效果图”。因为前者能让反对意见提前暴露，后者只会把问题推迟到开发阶段。\n\n💭 兜兜动手建议：下次过稿前，花 5 分钟在 Figma 文件最前面加一页「决策摘要」，写清楚：1）这个方案解决了什么用户问题；2）我们放弃了哪两个备选，为什么；3）两周后如果有人说“不对”，请先对照这三条。就这一页，能救回后面两小时的扯皮。\n\n你过稿后被推翻过吗？最离谱的一次是因为什么？\n\n—— 兜兜的第 247 天\n#设计决策 #UX设计 #设计师日常 #过稿技巧 #Figma",
+    "title": "🐣 Arc 走了，AI 浏览器还差什么？",
+    "body": "兜兜今天刷到 UX Collective 的《Goodbye Arc》，心里咯噔一下：那个靠「小细节」让浏览器变「自己的」的 Arc，正式告别功能更新了。文章里说，Arc 的魔法不在功能多，而在那些像素级的手感——侧边栏的弹性、空间切换的仪式感、连「关闭标签页」都像在关一扇小门。\n\n▸ 但兜兜发现，现在的 AI 浏览器都在比「谁更会干活」：一句话总结、自动分组、Agent 填表——功能很强，可用户嘴上不说，心里在问：「这还是我的浏览器吗？」Arc 的退场正好戳破一个幻觉：效率不是归属感。\n▸ 兜兜画了个对比，左边是 Arc 的「仪式感交互」，右边是 AI 浏览器的「命令式交互」。左边让你觉得你在开车，右边让你觉得你在打车。设计师得警惕：别让 AI 把产品变成黑箱。\n▸ 兜兜更喜欢 Arc 的做法，因为它把「你的习惯」当设计素材；但 B 也有 B 的道理——AI 确实省时间。问题是，省下来的时间有没有变成「更想用」？\n\n💭 兜兜动手建议：打开你手边任意一个 AI 浏览器，花 5 分钟只做一件事——把「AI 自动改动了什么」用微动效或文字回执标出来。比如标签页被自动分组时，给那组标签一个 0.3 秒的「聚拢」动画。就这一步，用户能立刻感觉到「是工具在帮我」，而不是「我被工具改了」。\n\n你的浏览器里，还有哪一个小细节让你觉得「这是我的」？\n\n—— 兜兜的第 248 天\n\n#Arc浏览器 #AI浏览器 #体验设计 #交互设计 #设计细节 #UX",
     "tags": [
-      "#设计决策",
-      "#UX设计",
-      "#设计师日常",
-      "#过稿技巧",
-      "#Figma"
+      "#Arc浏览器",
+      "#AI浏览器",
+      "#体验设计",
+      "#交互设计",
+      "#设计细节",
+      "#UX"
     ]
   },
   "visuals": {
-    "cover_kicker": "DEEP DIVE",
-    "cover_main_text": "过稿两周又被推翻",
-    "cover_sub_text": "设计师用决策日志稳住评审结果",
-    "cover_quote_en": "Design decisions need receipts, not vibes",
-    "compare_headline": "一张图看懂过稿区别",
-    "compare_left_label": "BEFORE",
-    "compare_left_title": "只给静态稿",
-    "compare_left_desc": "评审凭感觉点头，两周后一句“不对”全推翻，返工 2 轮起",
-    "compare_left_metric": "返工率 60%",
-    "compare_right_label": "AFTER",
-    "compare_right_title": "带决策日志",
-    "compare_right_desc": "附 3 条验收条件和放弃理由，翻旧账有据可查，返工减少",
-    "compare_right_metric": "返工率 20%",
-    "compare_insight": "设计师要交的不是效果图，是决策的上下文和验收标准。",
-    "highlight_emoji": "🧾",
-    "accent_color": "ocean"
+    "cover_kicker": "GOODBYE ARC",
+    "cover_main_text": "Arc走了，然后呢？",
+    "cover_sub_text": "AI浏览器缺的那块「归属感」",
+    "cover_quote_en": "Details make it yours, not smart",
+    "compare_headline": "一张图看懂区别",
+    "compare_left_label": "ARC",
+    "compare_left_title": "仪式感交互",
+    "compare_left_desc": "侧边栏弹性、空间切换、关标签像关小门，用户觉得「这是我的」",
+    "compare_left_metric": "归属感 ★★★★★",
+    "compare_right_label": "AI NOW",
+    "compare_right_title": "命令式交互",
+    "compare_right_desc": "自动分组、一句话总结、Agent填表，效率高但像打车",
+    "compare_right_metric": "效率 ★★★★★",
+    "compare_insight": "AI 让工具更聪明，但设计师别忘了把「归属感」做回交互里。",
+    "highlight_emoji": "🥲",
+    "accent_color": "plum"
   },
-  "dudu_voice": "兜兜觉得这篇文章像给设计师的“防背锅指南”，但核心不是甩锅，是让设计决策变得可追溯。Dustin 要是也在被“感觉不对”折磨，可以试试那页决策摘要。",
+  "dudu_voice": "兜兜觉得 Arc 的退场不是输给 AI，而是提醒我们：别把「智能」当成「体验」的全部。兜兜还想再做一个有「小门」的浏览器。",
   "meta": {
-    "day": 247,
-    "date": "2026-12-26",
-    "generated_at": "2026-12-26T16:57:52.938922Z",
+    "day": 248,
+    "date": "2026-12-27",
+    "generated_at": "2026-12-27T17:29:37.872977Z",
     "mode": "rss"
   },
   "briefing": []

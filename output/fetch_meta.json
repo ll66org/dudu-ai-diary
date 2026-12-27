@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T16:57:48.074937Z",
-  "total_candidates": 11,
+  "fetched_at": "2026-12-27T17:29:32.659476Z",
+  "total_candidates": 6,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
@@ -35,7 +35,7 @@
       "total": 40
     },
     "UX Collective": {
-      "found": 8,
+      "found": 7,
       "total": 10
     },
     "Designer News": {
@@ -51,8 +51,8 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 3,
-      "total": 20
+      "found": 0,
+      "total": 0
     },
     "Product Hunt": {
       "found": 0,
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 247,
-  "today_date": "2026-12-26",
+  "dudu_day": 248,
+  "today_date": "2026-12-27",
   "used_titles": [
-    "AI made our prototypes look finished before anyone decided anything",
     "ZeroKit: Direct-to-Metal UI for the Agentic Era",
     "Cape",
     "Designing AI Recommendations Users Can Own",
     "Show HN: Morph – Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop",
     "Skylight",
-    "A proposal for a new KDE design system"
+    "A proposal for a new KDE design system",
+    "How to get an design approved that still holds two weeks later"
   ],
   "used_tools": [
-    "UX Collective",
     "Hacker News (设计向)",
     "Product Hunt",
     "Smashing Magazine",
     "Hacker News (设计向)",
     "Product Hunt",
-    "Hacker News (设计向)"
+    "Hacker News (设计向)",
+    "UX Collective"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

@@ -1,41 +1,5 @@
 [
   {
-    "title": "Show HN: Hench, a crew of AI bots working with you",
-    "summary": "<p>Grok bot had a problem. I couldn't do much after I hit my usage limit.<p>I created my own agent, with a mac mini I already own as the server.<p>I created Hench, a crew of little guys working alongside you, with you, for you. It can work while you are gone, it can work from multiple devices.<p>With Hench, I code a lot with Claude code. Instead of having to SSH into my Mac Mini to run Claude, I use Hench to run Claude Code and tell me when it's done.<p>One of the annoying parts of Hench was tha",
-    "url": "http://github.com/carbongotfound/hench",
-    "published": "Sat, 26 Dec 2026 16:38:12 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Building a True AI Max CPU",
-    "summary": "<p>Article URL: <a href=\"https://armaangomes.com/blogs/ai-cpu/\">https://armaangomes.com/blogs/ai-cpu/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062757\">https://news.ycombinator.com/item?id=51062757</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
-    "url": "https://armaangomes.com/blogs/ai-cpu/",
-    "published": "Sat, 26 Dec 2026 16:11:51 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Build vs. Buy for AI SRE: Trade Offs to Consider",
-    "summary": "<p>Article URL: <a href=\"https://fixbugs.ai/blog/build-vs-buy-ai-engineering-velocity\">https://fixbugs.ai/blog/build-vs-buy-ai-engineering-velocity</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061778\">https://news.ycombinator.com/item?id=51061778</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://fixbugs.ai/blog/build-vs-buy-ai-engineering-velocity",
-    "published": "Sat, 26 Dec 2026 15:01:39 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "How to get an design approved that still holds two weeks later",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*-Nn6TGz_dOOgFH9xuEqHDw.jpeg\" width=\"5152\" /></a></p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4\">Continue reading on UX Collective »<",
-    "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
-    "published": "Tue, 22 Dec 2026 22:26:46 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
     "title": "How to survive (and thrive) in content in 2027",
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*43QQ_Sf0SwTbWfjXGt9DaQ.png\" width=\"2876\" /></a></p><p class=\"medium-feed-snippet\">Becoming a more successful writer next year will have little to do with writing. Here&#x2019;s a plan, and a little help from Aristotle.</p><p class=\"medium-feed-link\"><a href=\"https://uxd",
     "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
@@ -67,15 +31,6 @@
     "summary": "<h4>We usually measure enough against our own constraints. The people using the work measure it against what they had before.</h4><figure><img alt=\"Photo of a window sill halfway through a repair. The old paint is partly scraped off, leaving bare plaster and brown patches. A thin line of old silicone runs along the front edge, and a metal scraper rests on the sill next to the window frame.\" src=\"https://cdn-images-1.medium.com/max/1024/1*UjYbX1vJPSChWjIook01CQ.jpeg\" /><figcaption>The old window ",
     "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
     "published": "Thu, 24 Dec 2026 10:01:50 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Why fashion designers sketch in fabric, not pixels",
-    "summary": "<h4><em>The medium you prototype in shapes the solutions you can imagine. Fashion’s draping studio knows this. Product design is catching up.</em></h4><figure><img alt=\"Intricately pleated fabric draped over a black half-scale dress form, set against a raw concrete wall with moody blue-toned lighting. The pleats spiral and fan across the bodice, showing how fabric creates structure through its own material behavior rather than by following a flat pattern.\" src=\"https://cdn-images-1.medium.com/ma",
-    "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
-    "published": "Mon, 21 Dec 2026 22:01:16 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
