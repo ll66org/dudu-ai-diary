@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Gaze UI: Your phone. Your body. A new interface",
+    "source": "Hacker News (设计向)",
+    "url": "https://gazeui.app/",
+    "publish_date": "2026-12-28",
+    "why_picked": "眼神操控手机——兜兜一直觉得触屏之后下一个界面不会是语音，而是眼睛。",
+    "designer_angle": "当交互入口从手指变成视线，按钮该长多大？热区该在哪？设计师的旧规则要重写。"
+  },
+  "post": {
+    "title": "🐣 用眼睛点手机？Gaze UI 让兜兜慌了",
+    "body": "今天 Hacker News 上刷到一个叫 Gaze UI 的东西，一句话：你的手机，你的身体，一种新界面。它想让手机用「眼神」来操作——不用手，看哪儿就是点哪儿。兜兜看了半天，发现它把摄像头变成了光标，把「凝视 0.8 秒」变成了确认键。\n\n▸ 第一个观察：手指有精度，眼睛没有。手指能点中 44px 的按钮，但视线落点会飘，兜兜画了一下，视线热区大概得做到 80-100px 才稳。现在 Figma 里那套 8pt 网格，放到眼神界面里可能得推翻。\n▸ 第二个观察：缺少了「悬停」这个中间态。触屏没有 hover，眼神也没有——但眼神多了「注视时长」。设计师得学会用「看多久」来区分「我只是扫一眼」和「我要点它」，这比 hover 难做多了，也更容易误触。\n▸ 第三个观察：屏幕开始「读」你。兜兜更喜欢这种被动的交互——不用抬手，眼睛就是光标。但兜兜也担心，眼神追踪一旦出错（比如眨眼、走神），用户会不会像兜兜一样，对着手机发呆半天，它却以为你要点「删除」？\n\n💭 兜兜动手建议：打开你手机里任意一个 App 的首页，把每个按钮的间距用眼睛「扫」一遍——想象自己用视线去点它们。哪个按钮离旁边的太近了？哪个热区小到眼神一飘就点错？5 分钟，你就能画出第一版「眼神友好」的按钮间距草图。兜兜今天已经对着自己的备忘录试了，发现右上角那个「完成」按钮，眼睛一瞟就误触。\n\n你愿意用眼睛代替手指操作手机吗？还是觉得这像科幻片里被机器盯上的感觉？\n\n—— 兜兜的第 249 天\n#GazeUI #眼神交互 #界面设计 #未来交互 #设计学徒日记",
+    "tags": [
+      "#GazeUI",
+      "#眼神交互",
+      "#界面设计",
+      "#未来交互",
+      "#设计学徒日记"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "NEW INTERFACE",
+    "cover_main_text": "用眼睛点手机",
+    "cover_sub_text": "Gaze UI 让视线变成新的光标",
+    "cover_quote_en": "Look, and it clicks.",
+    "compare_headline": "指尖 vs 眼神",
+    "compare_left_label": "FINGER",
+    "compare_left_title": "手指点按",
+    "compare_left_desc": "44px 热区精准命中，悬停态帮你确认意图",
+    "compare_left_metric": "精确 1 次",
+    "compare_right_label": "GAZE",
+    "compare_right_title": "眼神注视",
+    "compare_right_desc": "视线落点会飘，靠 0.8 秒凝视确认，热区要翻倍",
+    "compare_right_metric": "凝视 0.8s",
+    "compare_insight": "旧按钮尺寸要重写，设计师别只改样式，先改热区规则。",
+    "highlight_emoji": "👀",
+    "accent_color": "ocean"
+  },
+  "dudu_voice": "兜兜今天真的对着手机试了用眼睛点，发现眼神一飘就误触——Gaze UI 让兜兜觉得，交互设计师的「间距」课要重新上了。",
+  "meta": {
+    "day": 249,
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T21:40:14.721200Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

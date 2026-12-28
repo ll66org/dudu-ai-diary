@@ -1,18 +1,54 @@
 [
   {
+    "title": "Bern UI – A cross-platform native UI framework for Rust",
+    "summary": "<p>Article URL: <a href=\"https://github.com/AimesSoft/Bern\">https://github.com/AimesSoft/Bern</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093581\">https://news.ycombinator.com/item?id=51093581</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://github.com/AimesSoft/Bern",
+    "published": "Mon, 28 Dec 2026 20:21:10 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+    "summary": "<p>Article URL: <a href=\"https://github.com/SOCRAMbt/AI-OFFICE\">https://github.com/SOCRAMbt/AI-OFFICE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093298\">https://news.ycombinator.com/item?id=51093298</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://github.com/SOCRAMbt/AI-OFFICE",
+    "published": "Mon, 28 Dec 2026 20:02:54 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Design with FontForge",
+    "summary": "<p>Article URL: <a href=\"http://designwithfontforge.com/en-US/index.html\">http://designwithfontforge.com/en-US/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093233\">https://news.ycombinator.com/item?id=51093233</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "http://designwithfontforge.com/en-US/index.html",
+    "published": "Mon, 28 Dec 2026 19:58:36 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Mojo Language Design: The Case for enum and union",
+    "summary": "<p>Article URL: <a href=\"https://www.modular.com/blog/mojo-language-design-the-case-for-enum-and-union\">https://www.modular.com/blog/mojo-language-design-the-case-for-enum-and-union</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092738\">https://news.ycombinator.com/item?id=51092738</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "url": "https://www.modular.com/blog/mojo-language-design-the-case-for-enum-and-union",
+    "published": "Mon, 28 Dec 2026 19:22:10 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Gaze UI: Your phone. Your body. A new interface",
+    "summary": "<p>Article URL: <a href=\"https://gazeui.app/\">https://gazeui.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092719\">https://news.ycombinator.com/item?id=51092719</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "url": "https://gazeui.app/",
+    "published": "Mon, 28 Dec 2026 19:20:43 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
     "title": "How to survive (and thrive) in content in 2027",
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*43QQ_Sf0SwTbWfjXGt9DaQ.png\" width=\"2876\" /></a></p><p class=\"medium-feed-snippet\">Becoming a more successful writer next year will have little to do with writing. Here&#x2019;s a plan, and a little help from Aristotle.</p><p class=\"medium-feed-link\"><a href=\"https://uxd",
     "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
     "published": "Tue, 22 Dec 2026 22:25:09 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Goodbye Arc",
-    "summary": "<h4>Why the little details made Arc feel like mine</h4><figure><img alt=\"Pixel-art illustration of the Arc Browser logo on a gravestone\" src=\"https://cdn-images-1.medium.com/max/1024/0*vw5R5DXq_Z3NhhTO.jpg\" /></figure><p>The Browser Company announced that <a href=\"https://arc.net/farewell\">Arc for Mac and Windows will stop working</a> on today, 22 December 2026. I started using Arc 4 years ago. When I sat down to write this, I kept writing down what I love about Arc. I keep wanting to write down",
-    "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
-    "published": "Tue, 22 Dec 2026 22:23:53 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -31,6 +67,15 @@
     "summary": "<h4>We usually measure enough against our own constraints. The people using the work measure it against what they had before.</h4><figure><img alt=\"Photo of a window sill halfway through a repair. The old paint is partly scraped off, leaving bare plaster and brown patches. A thin line of old silicone runs along the front edge, and a metal scraper rests on the sill next to the window frame.\" src=\"https://cdn-images-1.medium.com/max/1024/1*UjYbX1vJPSChWjIook01CQ.jpeg\" /><figcaption>The old window ",
     "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
     "published": "Thu, 24 Dec 2026 10:01:50 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "My favorite design in the Japanese New Year",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*6m1d4kJcJ-i-bL6IL6gZQg.png\" width=\"14473\" /></a></p><p class=\"medium-feed-snippet\">On not asking &#x201c;Why?&#x201d; five times</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c",
+    "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+    "published": "Mon, 28 Dec 2026 10:23:59 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
