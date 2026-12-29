@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-28T21:40:09.242695Z",
-  "total_candidates": 11,
+  "fetched_at": "2026-12-29T19:01:28.845688Z",
+  "total_candidates": 8,
   "source_stats": {
     "Figma Blog": {
       "found": 0,
@@ -31,7 +31,7 @@
       "total": 66
     },
     "Smashing Magazine": {
-      "found": 1,
+      "found": 0,
       "total": 40
     },
     "UX Collective": {
@@ -51,11 +51,11 @@
       "total": 20
     },
     "Hacker News (设计向)": {
-      "found": 5,
-      "total": 20
+      "found": 0,
+      "total": 0
     },
     "Product Hunt": {
-      "found": 0,
+      "found": 1,
       "total": 50
     },
     "Designer News (AI Design)": {
@@ -64,25 +64,25 @@
     }
   },
   "mode": "rss",
-  "dudu_day": 249,
-  "today_date": "2026-12-28",
+  "dudu_day": 250,
+  "today_date": "2026-12-29",
   "used_titles": [
-    "Cape",
     "Designing AI Recommendations Users Can Own",
     "Show HN: Morph – Single-process JSX+CSS to C++/OpenGL UI with direct C++ interop",
     "Skylight",
     "A proposal for a new KDE design system",
     "How to get an design approved that still holds two weeks later",
-    "Goodbye Arc"
+    "Goodbye Arc",
+    "Gaze UI: Your phone. Your body. A new interface"
   ],
   "used_tools": [
-    "Product Hunt",
     "Smashing Magazine",
     "Hacker News (设计向)",
     "Product Hunt",
     "Hacker News (设计向)",
     "UX Collective",
-    "UX Collective"
+    "UX Collective",
+    "Hacker News (设计向)"
   ],
   "briefing_total": 0,
   "briefing_design": 0,

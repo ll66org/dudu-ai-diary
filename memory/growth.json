@@ -1,5 +1,5 @@
 {
-  "day_count": 249,
+  "day_count": 250,
   "history": [
     {
       "day": 20,
@@ -1546,6 +1546,13 @@
       "date": "2026-12-28",
       "topic": "Gaze UI: Your phone. Your body. A new interface",
       "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 250,
+      "date": "2026-12-29",
+      "topic": "Nuko",
+      "source": "Product Hunt",
       "mode": "rss"
     }
   ],

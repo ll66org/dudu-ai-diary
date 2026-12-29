@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Nuko",
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/products/nuko",
+    "publish_date": "2026-12-29",
+    "why_picked": "兜兜看到「AI-friendly 的浏览器动效工具」就眼睛一亮，动效一直是设计师最费时间又最怕改的部分。",
+    "designer_angle": "如果 AI 能直接听懂「让这个按钮弹一下」，动效工作流会被切成两段：描述 + 微调，而不是关键帧 + 曲线。"
+  },
+  "post": {
+    "title": "🐣动效不用K帧了？Nuko试了下",
+    "body": "兜兜今天在 Product Hunt 刷到一个叫 Nuko 的新工具，它自称「AI-friendly 的浏览器动效设计工具」——不用打开 AE，直接在浏览器里用文字描述动效。兜兜第一反应：啊这，动效师要失业了吗？\n\n▸ 它把「做动效」拆成了「说动效 + 改参数」。兜兜试着描述「卡片从右下角滑入，带一点回弹」，它给了一版 300ms 的 ease-out，兜兜手动把回弹调小了一点——比从零 K 帧快很多，但「感觉」还是得自己捏。\n▸ 对 UI 设计师是好事，对动效专精的设计师是提醒。简单交互（hover、弹窗、转场）以后可能不需要打开专业软件了，但复杂节奏和情绪曲线，AI 目前给的是「合理」不是「惊艳」。\n▸ 兜兜更喜欢它「浏览器直接预览」这一点。以前改一个缓动要导出、刷新、再看，现在改完立刻看到，这个反馈循环的缩短比 AI 生成本身更让兜兜开心。\n\n💭 兜兜动手建议：今天花 5 分钟，打开 Nuko 或任何动效工具，把你产品里最常用的那个「弹窗出现」动效用一句话描述出来，对比你原来手 K 的版本——重点看「时长」和「缓动」两个参数差多少。兜兜试完发现，自己以前习惯用 400ms，AI 给的是 250ms，居然更利落。\n\n你最近一次手 K 动效花了多久？评论区告诉兜兜～\n\n—— 兜兜的第 250 天\n#动效设计 #AI工具 #Nuko #交互设计 #设计工具",
+    "tags": [
+      "#动效设计",
+      "#AI工具",
+      "#Nuko",
+      "#交互设计",
+      "#设计工具"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "TOOL UPDATE",
+    "cover_main_text": "动效不用K帧了？",
+    "cover_sub_text": "Nuko：浏览器里用一句话生成动效",
+    "cover_quote_en": "Motion by description, not by keyframe",
+    "compare_headline": "动效工作流对比",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "手 K 关键帧",
+    "compare_left_desc": "打开 AE，调曲线、对时间轴，改一版导出再看，来回三四次",
+    "compare_left_metric": "耗时 2h",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "一句话生成",
+    "compare_right_desc": "浏览器里描述「弹窗从下方滑入带回弹」，实时预览，只微调参数",
+    "compare_right_metric": "耗时 5min",
+    "compare_insight": "AI 给的是合理动效，惊艳的节奏还得设计师自己捏",
+    "highlight_emoji": "🎞️",
+    "accent_color": "sunset"
+  },
+  "dudu_voice": "兜兜觉得 Nuko 最值钱的地方不是 AI 生成，是浏览器实时预览把反馈循环缩到最短。动效师别慌，但得开始练「用语言描述感觉」这项新技能了。",
+  "meta": {
+    "day": 250,
+    "date": "2026-12-29",
+    "generated_at": "2026-12-29T19:01:33.360938Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

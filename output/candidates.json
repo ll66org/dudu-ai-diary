@@ -1,54 +1,27 @@
 [
   {
-    "title": "Bern UI – A cross-platform native UI framework for Rust",
-    "summary": "<p>Article URL: <a href=\"https://github.com/AimesSoft/Bern\">https://github.com/AimesSoft/Bern</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093581\">https://news.ycombinator.com/item?id=51093581</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://github.com/AimesSoft/Bern",
-    "published": "Mon, 28 Dec 2026 20:21:10 +0000",
-    "source": "Hacker News (设计向)",
+    "title": "Nuko",
+    "summary": "<p>\n            AI-friendly browser-based motion design tool\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/nuko?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1388941?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/nuko",
+    "published": "2026-12-28T22:38:25-08:00",
+    "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
   },
   {
-    "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
-    "summary": "<p>Article URL: <a href=\"https://github.com/SOCRAMbt/AI-OFFICE\">https://github.com/SOCRAMbt/AI-OFFICE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093298\">https://news.ycombinator.com/item?id=51093298</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://github.com/SOCRAMbt/AI-OFFICE",
-    "published": "Mon, 28 Dec 2026 20:02:54 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
+    "title": "Decoding the future: The evolution of human experience",
+    "summary": "<h4>What happens when ubiquitous intelligence expands what we can experience, what we can create, and what we can imagine?</h4><figure><img alt=\"A woman in a red coat stands between towering bronze arches. In the water below, her reflection is already a step ahead.\" src=\"https://cdn-images-1.medium.com/max/1024/1*dyo0mNLJuHOMEljkB6sDZw.png\" /><figcaption><em>A Few Beats Ahead · kobewan × OpenAI, AI-generated, 2026</em></figcaption></figure><p><em>At the end of </em><a href=\"https://uxdesign.cc/d",
+    "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+    "published": "Tue, 29 Dec 2026 10:29:05 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
   },
   {
-    "title": "Design with FontForge",
-    "summary": "<p>Article URL: <a href=\"http://designwithfontforge.com/en-US/index.html\">http://designwithfontforge.com/en-US/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093233\">https://news.ycombinator.com/item?id=51093233</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "http://designwithfontforge.com/en-US/index.html",
-    "published": "Mon, 28 Dec 2026 19:58:36 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Mojo Language Design: The Case for enum and union",
-    "summary": "<p>Article URL: <a href=\"https://www.modular.com/blog/mojo-language-design-the-case-for-enum-and-union\">https://www.modular.com/blog/mojo-language-design-the-case-for-enum-and-union</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092738\">https://news.ycombinator.com/item?id=51092738</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "url": "https://www.modular.com/blog/mojo-language-design-the-case-for-enum-and-union",
-    "published": "Mon, 28 Dec 2026 19:22:10 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Gaze UI: Your phone. Your body. A new interface",
-    "summary": "<p>Article URL: <a href=\"https://gazeui.app/\">https://gazeui.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092719\">https://news.ycombinator.com/item?id=51092719</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
-    "url": "https://gazeui.app/",
-    "published": "Mon, 28 Dec 2026 19:20:43 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "How to survive (and thrive) in content in 2027",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*43QQ_Sf0SwTbWfjXGt9DaQ.png\" width=\"2876\" /></a></p><p class=\"medium-feed-snippet\">Becoming a more successful writer next year will have little to do with writing. Here&#x2019;s a plan, and a little help from Aristotle.</p><p class=\"medium-feed-link\"><a href=\"https://uxd",
-    "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
-    "published": "Tue, 22 Dec 2026 22:25:09 GMT",
+    "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
+    "summary": "<h4>Two live AI demos, evals, and new respect for every teacher who ever planned a lesson for me</h4><p>When my <a href=\"https://uxdesign.cc/how-i-stopped-dreading-ai-and-started-studying-it-full-time-fee7afc2b967\">last article</a> went up in late October, I was three weeks into an AI learning plan that I planned to finish by Nov 22 so I could get my job applications out the door. It’s now the end of December. Ask any teacher or manager what happens to focus around the holidays, and you’ll under",
+    "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+    "published": "Tue, 29 Dec 2026 10:28:35 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
