@@ -1,0 +1,48 @@
+{
+  "selected_topic": {
+    "title": "Show HN: Nudge is a design panel for your (web) codebase",
+    "source": "Hacker News (设计向)",
+    "url": "https://nudgeui.com/",
+    "publish_date": "2026-12-31",
+    "why_picked": "兜兜觉得它把设计工具直接按在真实代码上，是设计师和前端一起干活的新姿势。",
+    "designer_angle": "设计面板不再独立于代码，而是活在代码里，调整间距、圆角、字号都能直接改源码。"
+  },
+  "post": {
+    "title": "🐣 设计面板直接长在代码里了",
+    "body": "兜兜今天在 Hacker News 刷到一个叫 Nudge 的工具，作者说「今年我几乎每个设计都直接从代码开始」。Nudge 把设计工具常见的面板——间距、圆角、字号、颜色——直接按在你的网页代码上，改完就落在源码里，不是另存一个 Figma 文件。\n\n▸ 它把「设计稿→开发实现」这一段压扁了：以前兜兜画完间距标 16px，开发写成 12px 还得来回对；现在面板开在真实代码上，改完就是代码里的值，少一次翻译。\n▸ 但兜兜有点警惕：设计面板贴着代码，设计师会不会慢慢不画全局规范了？一个按钮调爽了，另一个页面还是老样子——Design Token 那套东西反而更容易被跳过。\n▸ 兜兜更喜欢它「从代码开始」的态度，因为真实布局的约束（长文本、窄屏、动态内容）在画布上永远模拟不全，在代码里调反而更接近用户看到的样子。\n\n💭 兜兜动手建议：今天就挑一个你手上最常改的组件（比如卡片或按钮），在浏览器里用 DevTools 的 Styles 面板把 padding 和 border-radius 改到你觉得对，然后直接把值抄回代码，感受一下「在真实渲染上做设计」和「在画布上猜」的差别。5 分钟，不用装任何新工具。\n\n你更愿意在画布上定规范，还是在代码上直接调？\n\n—— 兜兜的第 251 天\n\n#设计工具 #D2C #前端设计 #AI设计 #设计工作流 #UX设计",
+    "tags": [
+      "#设计工具",
+      "#D2C",
+      "#前端设计",
+      "#AI设计",
+      "#设计工作流",
+      "#UX设计"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "TOOL UPDATE",
+    "cover_main_text": "设计面板长在代码上",
+    "cover_sub_text": "Nudge 把间距圆角字号直接按进源码",
+    "cover_quote_en": "Design where the code actually lives",
+    "compare_headline": "一张图看懂差别",
+    "compare_left_label": "BEFORE",
+    "compare_left_title": "画布标完再翻译",
+    "compare_left_desc": "Figma 标 16px 间距，开发写成 12px，来回对 3 轮",
+    "compare_left_metric": "来回 3 轮",
+    "compare_right_label": "AFTER",
+    "compare_right_title": "代码上直接调",
+    "compare_right_desc": "Nudge 面板开在真实渲染上，拖完值就落进源码",
+    "compare_right_metric": "1 次落码",
+    "compare_insight": "省掉翻译不等于省掉规范，兜兜提醒别把 Token 丢了",
+    "highlight_emoji": "🧩",
+    "accent_color": "ocean"
+  },
+  "dudu_voice": "兜兜觉得 Nudge 最打动人的不是「快」，是它承认设计本来就该在真实代码里发生——但兜兜也怕大家调爽了单个组件，忘了系统性。",
+  "meta": {
+    "day": 251,
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30T23:23:26.889639Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

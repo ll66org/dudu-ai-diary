@@ -1,5 +1,5 @@
 {
-  "day_count": 250,
+  "day_count": 251,
   "history": [
     {
       "day": 20,
@@ -1553,6 +1553,13 @@
       "date": "2026-12-29",
       "topic": "Nuko",
       "source": "Product Hunt",
+      "mode": "rss"
+    },
+    {
+      "day": 251,
+      "date": "2026-12-30",
+      "topic": "Show HN: Nudge is a design panel for your (web) codebase",
+      "source": "Hacker News (设计向)",
       "mode": "rss"
     }
   ],

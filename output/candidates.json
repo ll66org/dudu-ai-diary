@@ -1,12 +1,66 @@
 [
   {
-    "title": "Nuko",
-    "summary": "<p>\n            AI-friendly browser-based motion design tool\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/nuko?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1388941?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/nuko",
-    "published": "2026-12-28T22:38:25-08:00",
+    "title": "Show HN: Nudge is a design panel for your (web) codebase",
+    "summary": "<p>Nudge adds the usual tools you expect from a design tool but right on top of your real code.<p>I’ve found this year that I start almost every design in code, getting a feel for the usefulness of a feature and the overall flow. But carving this down to a refined experience still takes a lot of iteration that’s almost impossible to write in a spec, but needs to be felt, tweaked and adjusted live.<p>Prompting opus 5.6 “add 4px left padding” is madness.<p>Nudge is my attempt to speed this loop up",
+    "url": "https://nudgeui.com/",
+    "published": "Wed, 30 Dec 2026 23:06:43 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Artist Aims to Stop AI Slop with Faux Violation Stickers, and They're Taking Off",
+    "summary": "<p>Article URL: <a href=\"https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/\">https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125424\">https://news.ycombinator.com/item?id=51125424</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "url": "https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/",
+    "published": "Wed, 30 Dec 2026 22:24:38 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "I got overwhelmed by voice AI news on X, so I built a simple site for it",
+    "summary": "<p>Article URL: <a href=\"https://voiceradar.dev\">https://voiceradar.dev</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125304\">https://news.ycombinator.com/item?id=51125304</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "url": "https://voiceradar.dev",
+    "published": "Wed, 30 Dec 2026 22:16:25 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Vibe-Coded Website Steals 6 Years of Work from Beloved Game UI Database",
+    "summary": "<p>Article URL: <a href=\"https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812\">https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51124899\">https://news.ycombinator.com/item?id=51124899</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+    "url": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812",
+    "published": "Wed, 30 Dec 2026 21:47:26 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Empowered House OS: A self-hosted platform for running AI-built business apps",
+    "summary": "<p>Article URL: <a href=\"https://github.com/EmpoweredHouse/eh-os\">https://github.com/EmpoweredHouse/eh-os</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51124323\">https://news.ycombinator.com/item?id=51124323</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "url": "https://github.com/EmpoweredHouse/eh-os",
+    "published": "Wed, 30 Dec 2026 21:01:02 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Outpost",
+    "summary": "<p>\n            Security for the machines that build software\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/outpost-7?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1390818?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/outpost-7",
+    "published": "2026-12-29T19:24:33-08:00",
     "source": "Product Hunt",
     "source_weight": "high",
     "category": "ai_tech"
+  },
+  {
+    "title": "One of your most valuable design skills is explaining what you rejected",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*Wtt-TxC6m83aAEiXF2kAkw.jpeg\" width=\"6970\" /></a></p><p class=\"medium-feed-snippet\">What feels like second nature to you is what your team needs to hear</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/one-of-your-most-valuable-desig",
+    "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+    "published": "Tue, 29 Dec 2026 20:13:54 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
   },
   {
     "title": "Decoding the future: The evolution of human experience",
