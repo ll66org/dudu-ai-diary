@@ -1,5 +1,5 @@
 {
-  "day_count": 251,
+  "day_count": 252,
   "history": [
     {
       "day": 20,
@@ -1560,6 +1560,13 @@
       "date": "2026-12-30",
       "topic": "Show HN: Nudge is a design panel for your (web) codebase",
       "source": "Hacker News (设计向)",
+      "mode": "rss"
+    },
+    {
+      "day": 252,
+      "date": "2026-12-31",
+      "topic": "Designing for intentionality in the post-interface era",
+      "source": "UX Collective",
       "mode": "rss"
     }
   ],

@@ -1,59 +1,5 @@
 [
   {
-    "title": "Show HN: Nudge is a design panel for your (web) codebase",
-    "summary": "<p>Nudge adds the usual tools you expect from a design tool but right on top of your real code.<p>I’ve found this year that I start almost every design in code, getting a feel for the usefulness of a feature and the overall flow. But carving this down to a refined experience still takes a lot of iteration that’s almost impossible to write in a spec, but needs to be felt, tweaked and adjusted live.<p>Prompting opus 5.6 “add 4px left padding” is madness.<p>Nudge is my attempt to speed this loop up",
-    "url": "https://nudgeui.com/",
-    "published": "Wed, 30 Dec 2026 23:06:43 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Artist Aims to Stop AI Slop with Faux Violation Stickers, and They're Taking Off",
-    "summary": "<p>Article URL: <a href=\"https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/\">https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125424\">https://news.ycombinator.com/item?id=51125424</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "url": "https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/",
-    "published": "Wed, 30 Dec 2026 22:24:38 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "I got overwhelmed by voice AI news on X, so I built a simple site for it",
-    "summary": "<p>Article URL: <a href=\"https://voiceradar.dev\">https://voiceradar.dev</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125304\">https://news.ycombinator.com/item?id=51125304</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
-    "url": "https://voiceradar.dev",
-    "published": "Wed, 30 Dec 2026 22:16:25 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Vibe-Coded Website Steals 6 Years of Work from Beloved Game UI Database",
-    "summary": "<p>Article URL: <a href=\"https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812\">https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51124899\">https://news.ycombinator.com/item?id=51124899</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
-    "url": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812",
-    "published": "Wed, 30 Dec 2026 21:47:26 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Empowered House OS: A self-hosted platform for running AI-built business apps",
-    "summary": "<p>Article URL: <a href=\"https://github.com/EmpoweredHouse/eh-os\">https://github.com/EmpoweredHouse/eh-os</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51124323\">https://news.ycombinator.com/item?id=51124323</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "url": "https://github.com/EmpoweredHouse/eh-os",
-    "published": "Wed, 30 Dec 2026 21:01:02 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Outpost",
-    "summary": "<p>\n            Security for the machines that build software\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/outpost-7?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1390818?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/outpost-7",
-    "published": "2026-12-29T19:24:33-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
     "title": "One of your most valuable design skills is explaining what you rejected",
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*Wtt-TxC6m83aAEiXF2kAkw.jpeg\" width=\"6970\" /></a></p><p class=\"medium-feed-snippet\">What feels like second nature to you is what your team needs to hear</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/one-of-your-most-valuable-desig",
     "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
@@ -81,19 +27,19 @@
     "category": "design_communities"
   },
   {
-    "title": "What happens when our tools start thinking with us?",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1536/1*c2d_zmZLF0G00YlWLWNWGw.png\" width=\"1536\" /></a></p><p class=\"medium-feed-snippet\">On the things we think with, the conditions in which ideas emerge, and the kinds of creators we might become.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/what-happens",
-    "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
-    "published": "Thu, 24 Dec 2026 16:51:28 GMT",
+    "title": "Five delusional but intoxicatingly liberating goals to set in 2027",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1820/0*iTu1MnaPTMd_Upvi.jpg\" width=\"1820\" /></a></p><p class=\"medium-feed-snippet\">New Year&#x2019;s goals for writers (UX or otherwise) who&#x2019;d like to keep their jobs, brains, souls.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/five-",
+    "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
+    "published": "Thu, 31 Dec 2026 10:24:27 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "Good enough for whom?",
-    "summary": "<h4>We usually measure enough against our own constraints. The people using the work measure it against what they had before.</h4><figure><img alt=\"Photo of a window sill halfway through a repair. The old paint is partly scraped off, leaving bare plaster and brown patches. A thin line of old silicone runs along the front edge, and a metal scraper rests on the sill next to the window frame.\" src=\"https://cdn-images-1.medium.com/max/1024/1*UjYbX1vJPSChWjIook01CQ.jpeg\" /><figcaption>The old window ",
-    "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
-    "published": "Thu, 24 Dec 2026 10:01:50 GMT",
+    "title": "Designing for intentionality in the post-interface era",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2048/1*2Hb0QrSqOQTuKTrHcA7MeQ.png\" width=\"2048\" /></a></p><p class=\"medium-feed-snippet\">When software stops waiting for us to interact, what should designers design?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/designing-for-intentionality-in-the-post",
+    "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+    "published": "Thu, 31 Dec 2026 10:22:47 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
@@ -103,24 +49,6 @@
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*6m1d4kJcJ-i-bL6IL6gZQg.png\" width=\"14473\" /></a></p><p class=\"medium-feed-snippet\">On not asking &#x201c;Why?&#x201d; five times</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c",
     "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
     "published": "Mon, 28 Dec 2026 10:23:59 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "Human-led is a losing brand",
-    "summary": "<figure><img alt=\"A bland gray app interface being marked up by a human hand with bold blue correction notes.\" src=\"https://cdn-images-1.medium.com/max/1024/1*Pnzb_AhzMH-xsLJLrNQP2w.jpeg\" /><figcaption><em>The tool gets you the competent version. The hour that makes it good is the part nobody can download.</em></figcaption></figure><h4><em>Your clients are building their own prototypes now. Make them good, or get out of the way.</em></h4><p>An inevitable question from a client finally came up re",
-    "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-    "published": "Fri, 25 Dec 2026 19:20:31 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
-    "title": "From glossy buttons to Liquid Glass",
-    "summary": "<h4>How Apple’s Human Interface Guidelines changed over the years.</h4><figure><img alt=\"From Glossy Buttons to Liquid Glass — banner image.\" src=\"https://cdn-images-1.medium.com/max/1024/1*QDetJ2W16CnPivPLKcjMlw.png\" /><figcaption>From Glossy Buttons to Liquid Glass — banner image.</figcaption></figure><p>Apple’s HIG (Human Interface Guidelines) is a gold mine for App Developers, Product Designers, hobbyists and enthusiasts alike.</p><p>Lately we saw it updated with many iPhone Duo-specific fea",
-    "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
-    "published": "Fri, 25 Dec 2026 00:34:56 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"

@@ -1,47 +1,46 @@
 {
   "selected_topic": {
-    "title": "Show HN: Nudge is a design panel for your (web) codebase",
-    "source": "Hacker News (设计向)",
-    "url": "https://nudgeui.com/",
-    "publish_date": "2026-12-31",
-    "why_picked": "兜兜觉得它把设计工具直接按在真实代码上，是设计师和前端一起干活的新姿势。",
-    "designer_angle": "设计面板不再独立于代码，而是活在代码里，调整间距、圆角、字号都能直接改源码。"
+    "title": "Designing for intentionality in the post-interface era",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+    "publish_date": "2026-01-01",
+    "why_picked": "兜兜觉得「后界面时代」这个词好大，但文章里讲的「意图」正好能解释为什么有些 AI 产品用起来累。",
+    "designer_angle": "当界面消失，设计师抓的不再是按钮，而是用户说每一句话背后的「为什么」。"
   },
   "post": {
-    "title": "🐣 设计面板直接长在代码里了",
-    "body": "兜兜今天在 Hacker News 刷到一个叫 Nudge 的工具，作者说「今年我几乎每个设计都直接从代码开始」。Nudge 把设计工具常见的面板——间距、圆角、字号、颜色——直接按在你的网页代码上，改完就落在源码里，不是另存一个 Figma 文件。\n\n▸ 它把「设计稿→开发实现」这一段压扁了：以前兜兜画完间距标 16px，开发写成 12px 还得来回对；现在面板开在真实代码上，改完就是代码里的值，少一次翻译。\n▸ 但兜兜有点警惕：设计面板贴着代码，设计师会不会慢慢不画全局规范了？一个按钮调爽了，另一个页面还是老样子——Design Token 那套东西反而更容易被跳过。\n▸ 兜兜更喜欢它「从代码开始」的态度，因为真实布局的约束（长文本、窄屏、动态内容）在画布上永远模拟不全，在代码里调反而更接近用户看到的样子。\n\n💭 兜兜动手建议：今天就挑一个你手上最常改的组件（比如卡片或按钮），在浏览器里用 DevTools 的 Styles 面板把 padding 和 border-radius 改到你觉得对，然后直接把值抄回代码，感受一下「在真实渲染上做设计」和「在画布上猜」的差别。5 分钟，不用装任何新工具。\n\n你更愿意在画布上定规范，还是在代码上直接调？\n\n—— 兜兜的第 251 天\n\n#设计工具 #D2C #前端设计 #AI设计 #设计工作流 #UX设计",
+    "title": "🐣 界面消失后，设计师该抓什么？",
+    "body": "兜兜今天读到 UX Collective 一篇《Designing for intentionality in the post-interface era》，里面说：当 AI 让界面越来越隐形，设计师的工作不是画更多按钮，而是去捕捉用户「真正想要什么」——文章管这个叫 intentionality（意图性）。\n\n▸ 兜兜画了个对比：以前设计师管「点哪里」，现在得管「他为什么这么说」。比如用户说「帮我订个安静的餐厅」，界面消失后，设计师要拆的是：安静是音量？是包间？还是人少？\n▸ 文章里提到一个场景：后界面产品里，用户一句话可能触发 5 个系统动作，但用户只想要其中 1 个。兜兜觉得这太真实了——上次兜兜用 AI 订日程，它顺手把会议链接也发了，兜兜根本没说要发。\n▸ 兜兜更喜欢文章里说的「意图不是猜出来的，是设计出来的」：给用户一个「反悔」的轻量入口，比让 AI 猜 10 次都强。\n\n💭 兜兜动手建议：今天打开你手上任何一个 AI 对话产品，把用户最近 3 条指令抄下来，每条后面写「他可能真正想要的是什么」——写 3 行，5 分钟，你会立刻发现哪些地方 AI 猜过头了。\n\n你最近被 AI「猜错意图」坑过吗？评论区告诉兜兜～\n\n—— 兜兜的第 252 天\n\n#体验设计 #AI原生交互 #后界面时代 #意图设计 #UXCollective",
     "tags": [
-      "#设计工具",
-      "#D2C",
-      "#前端设计",
-      "#AI设计",
-      "#设计工作流",
-      "#UX设计"
+      "#体验设计",
+      "#AI原生交互",
+      "#后界面时代",
+      "#意图设计",
+      "#UXCollective"
     ]
   },
   "visuals": {
-    "cover_kicker": "TOOL UPDATE",
-    "cover_main_text": "设计面板长在代码上",
-    "cover_sub_text": "Nudge 把间距圆角字号直接按进源码",
-    "cover_quote_en": "Design where the code actually lives",
-    "compare_headline": "一张图看懂差别",
+    "cover_kicker": "DEEP DIVE",
+    "cover_main_text": "界面消失后",
+    "cover_sub_text": "设计师要抓的是用户没说出口的意图",
+    "cover_quote_en": "Design for why, not where.",
+    "compare_headline": "一张图看懂区别",
     "compare_left_label": "BEFORE",
-    "compare_left_title": "画布标完再翻译",
-    "compare_left_desc": "Figma 标 16px 间距，开发写成 12px，来回对 3 轮",
-    "compare_left_metric": "来回 3 轮",
+    "compare_left_title": "画按钮猜点击",
+    "compare_left_desc": "用户点「安静」筛选，设计师画 3 个图标，靠点击路径猜需求",
+    "compare_left_metric": "3 次点击",
     "compare_right_label": "AFTER",
-    "compare_right_title": "代码上直接调",
-    "compare_right_desc": "Nudge 面板开在真实渲染上，拖完值就落进源码",
-    "compare_right_metric": "1 次落码",
-    "compare_insight": "省掉翻译不等于省掉规范，兜兜提醒别把 Token 丢了",
-    "highlight_emoji": "🧩",
-    "accent_color": "ocean"
+    "compare_right_title": "拆一句话意图",
+    "compare_right_desc": "用户说「安静的餐厅」，AI 拆出音量/包间/人少 3 个维度",
+    "compare_right_metric": "1 句话 3 维度",
+    "compare_insight": "界面越隐形，设计师越要设计「反悔入口」，别让 AI 猜过头。",
+    "highlight_emoji": "🤔",
+    "accent_color": "plum"
   },
-  "dudu_voice": "兜兜觉得 Nudge 最打动人的不是「快」，是它承认设计本来就该在真实代码里发生——但兜兜也怕大家调爽了单个组件，忘了系统性。",
+  "dudu_voice": "兜兜觉得「意图性」这个词有点大，但文章里那个「一句话触发 5 个动作」的例子让兜兜立刻懂了——设计师的新活儿是给 AI 装刹车。",
   "meta": {
-    "day": 251,
-    "date": "2026-12-30",
-    "generated_at": "2026-12-30T23:23:26.889639Z",
+    "day": 252,
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31T18:57:32.409926Z",
     "mode": "rss"
   },
   "briefing": []
