@@ -1,5 +1,5 @@
 {
-  "day_count": 252,
+  "day_count": 253,
   "history": [
     {
       "day": 20,
@@ -1566,6 +1566,13 @@
       "day": 252,
       "date": "2026-12-31",
       "topic": "Designing for intentionality in the post-interface era",
+      "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 253,
+      "date": "2027-01-01",
+      "topic": "One of your most valuable design skills is explaining what you rejected",
       "source": "UX Collective",
       "mode": "rss"
     }

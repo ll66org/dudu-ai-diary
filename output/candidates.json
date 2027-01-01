@@ -1,5 +1,41 @@
 [
   {
+    "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+    "summary": "<p>TLDR: For people who genuinely care about _how_ the work is done, what are you doing to get the speed of LLMs without compromising the quality of your own coding standards?<p>--<p>I left Claude models at the end of November, before all of the recent negative sentiment, because they consistently ignored my requests and boundaries. I watched it slowly devolve starting around April until it was impossible for me to work with.<p>I moved to Gemini and loved that it genuinely followed instructions ",
+    "url": "https://news.ycombinator.com/item?id=51150064",
+    "published": "Fri, 01 Jan 2027 18:25:29 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Can a company staffed by AI build post-quantum hosted auth? Yes",
+    "summary": "<p>Article URL: <a href=\"https://zanhosting.com/blog/can-a-company-entirely-staffed-by-ai-build-post-quantum-hosted-auth-yes\">https://zanhosting.com/blog/can-a-company-entirely-staffed-by-ai-build-post-quantum-hosted-auth-yes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51149035\">https://news.ycombinator.com/item?id=51149035</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "url": "https://zanhosting.com/blog/can-a-company-entirely-staffed-by-ai-build-post-quantum-hosted-auth-yes",
+    "published": "Fri, 01 Jan 2027 17:15:50 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+    "summary": "<p>Article URL: <a href=\"https://awfulaitools.com/blog2\">https://awfulaitools.com/blog2</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148096\">https://news.ycombinator.com/item?id=51148096</a></p>\n<p>Points: 24</p>\n<p># Comments: 3</p>",
+    "url": "https://awfulaitools.com/blog2",
+    "published": "Fri, 01 Jan 2027 15:59:54 +0000",
+    "source": "Hacker News (设计向)",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
+    "title": "DoTell",
+    "summary": "<p>\n            An endless canvas where AI maps out your ideas\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/dotell?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1394471?app_id=339\">Link</a>\n          </p>",
+    "url": "https://www.producthunt.com/products/dotell",
+    "published": "2026-12-31T15:26:03-08:00",
+    "source": "Product Hunt",
+    "source_weight": "high",
+    "category": "ai_tech"
+  },
+  {
     "title": "One of your most valuable design skills is explaining what you rejected",
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*Wtt-TxC6m83aAEiXF2kAkw.jpeg\" width=\"6970\" /></a></p><p class=\"medium-feed-snippet\">What feels like second nature to you is what your team needs to hear</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/one-of-your-most-valuable-desig",
     "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
@@ -27,19 +63,19 @@
     "category": "design_communities"
   },
   {
-    "title": "Five delusional but intoxicatingly liberating goals to set in 2027",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1820/0*iTu1MnaPTMd_Upvi.jpg\" width=\"1820\" /></a></p><p class=\"medium-feed-snippet\">New Year&#x2019;s goals for writers (UX or otherwise) who&#x2019;d like to keep their jobs, brains, souls.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/five-",
-    "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
-    "published": "Thu, 31 Dec 2026 10:24:27 GMT",
+    "title": "Gems, games and guilt: my year of Duolingo",
+    "summary": "<h4>A UX designer gives a critical account of their first year using the Duolingo mobile app, sharing their thoughts on how the design balances learning with engagement.</h4><figure><img alt=\"Three angled phone screens on a bright green background showing Duolingo: an Epic Winter Bundle offer on the left, the “Falstaff’s Snow Day” event in the centre, and puzzle-piece event progress on the right.\" src=\"https://cdn-images-1.medium.com/max/1024/1*F7k6OQKhq13KJ62-gxThcw.jpeg\" /><figcaption>App imag",
+    "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+    "published": "Thu, 31 Dec 2026 22:56:45 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
   },
   {
-    "title": "Designing for intentionality in the post-interface era",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2048/1*2Hb0QrSqOQTuKTrHcA7MeQ.png\" width=\"2048\" /></a></p><p class=\"medium-feed-snippet\">When software stops waiting for us to interact, what should designers design?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/designing-for-intentionality-in-the-post",
-    "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
-    "published": "Thu, 31 Dec 2026 10:22:47 GMT",
+    "title": "Five delusional but intoxicatingly liberating goals to set in 2027",
+    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1820/0*iTu1MnaPTMd_Upvi.jpg\" width=\"1820\" /></a></p><p class=\"medium-feed-snippet\">New Year&#x2019;s goals for writers (UX or otherwise) who&#x2019;d like to keep their jobs, brains, souls.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/five-",
+    "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
+    "published": "Thu, 31 Dec 2026 10:24:27 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
