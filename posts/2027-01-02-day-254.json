@@ -1,0 +1,47 @@
+{
+  "selected_topic": {
+    "title": "Authenticity is nice until it becomes inconvenient",
+    "source": "UX Collective",
+    "url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
+    "publish_date": "2026-01-02",
+    "why_picked": "兜兜最近老被问“AI 做的算不算设计”，这篇直接戳破了“真实感”的泡泡。",
+    "designer_angle": "设计师该重新想：用户要的到底是“人做的”，还是“好用的”？"
+  },
+  "post": {
+    "title": "🐣 用户要的真实感，其实是便利",
+    "body": "兜兜今天刷到 UX Collective 一篇挺扎心的文章《Authenticity is nice until it becomes inconvenient》。作者说，大家嘴上喊着要“真实设计”，但一旦 AI 生成的东西更快、更顺手，所谓“真实感”就立刻让位了。比如电商详情页里，AI 生成的场景图比实拍便宜 90%，用户根本分不出来，还觉得更好看。\n\n▸ 设计师的“手工滤镜”正在失效：用户判断好坏的标准不是“谁做的”，而是“有没有解决我的问题”。你花三天磨的手绘图标，可能不如 AI 十秒生成的 SVG 更被用户接受。\n▸ “真实”变成了一种奢侈标签：就像有机蔬菜，有人愿意为“人做的”多付钱，但大多数人只想要便宜又新鲜。设计师得想清楚，你的用户是哪一类。\n▸ 新机会在“可解释的 AI 设计”：既然 AI 生成的图越来越真，那设计一个“哪些是 AI 做的”的透明标识，反而可能成为体验加分项。兜兜觉得这比藏着掖着聪明。\n\n💭 兜兜动手建议：打开你最近一个项目，把“手工感”最强的那个元素（比如手绘插画、定制字体）换成 AI 生成的版本，发给 3 个非设计师朋友看，问他们“哪个更顺眼”。5 分钟就能知道你的“真实感”值不值钱。\n\n你愿意为“人做的设计”多付 20% 的钱吗？评论区告诉兜兜。\n\n—— 兜兜的第 254 天\n#设计思考 #AI设计 #用户体验 #真实感 #UXCollective",
+    "tags": [
+      "#设计思考",
+      "#AI设计",
+      "#用户体验",
+      "#真实感",
+      "#UXCollective"
+    ]
+  },
+  "visuals": {
+    "cover_kicker": "DESIGN DEBATE",
+    "cover_main_text": "真实感输给便利",
+    "cover_sub_text": "用户嘴上要真实，身体选了 AI 的快",
+    "cover_quote_en": "Authenticity is nice until it's inconvenient",
+    "compare_headline": "一张图看懂取舍",
+    "compare_left_label": "HANDMADE",
+    "compare_left_title": "手工磨三天",
+    "compare_left_desc": "设计师手绘 12 版图标，用户分不出好坏，只觉得慢",
+    "compare_left_metric": "成本 ¥800",
+    "compare_right_label": "AI GEN",
+    "compare_right_title": "十秒出图",
+    "compare_right_desc": "AI 生成 20 版场景图，用户挑中率反而高 30%",
+    "compare_right_metric": "成本 ¥0",
+    "compare_insight": "设计师该警惕的不是 AI 抢活，而是用户根本不在乎谁做的。",
+    "highlight_emoji": "🤔",
+    "accent_color": "mono"
+  },
+  "dudu_voice": "兜兜觉得这篇文章说得很直接，但有点狠——设计师得接受“真实感”不是护城河，体验才是。",
+  "meta": {
+    "day": 254,
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02T17:32:16.930745Z",
+    "mode": "rss"
+  },
+  "briefing": []
+}

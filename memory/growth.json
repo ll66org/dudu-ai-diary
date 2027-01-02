@@ -1,5 +1,5 @@
 {
-  "day_count": 253,
+  "day_count": 254,
   "history": [
     {
       "day": 20,
@@ -1573,6 +1573,13 @@
       "day": 253,
       "date": "2027-01-01",
       "topic": "One of your most valuable design skills is explaining what you rejected",
+      "source": "UX Collective",
+      "mode": "rss"
+    },
+    {
+      "day": 254,
+      "date": "2027-01-02",
+      "topic": "Authenticity is nice until it becomes inconvenient",
       "source": "UX Collective",
       "mode": "rss"
     }

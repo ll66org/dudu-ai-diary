@@ -1,50 +1,5 @@
 [
   {
-    "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
-    "summary": "<p>TLDR: For people who genuinely care about _how_ the work is done, what are you doing to get the speed of LLMs without compromising the quality of your own coding standards?<p>--<p>I left Claude models at the end of November, before all of the recent negative sentiment, because they consistently ignored my requests and boundaries. I watched it slowly devolve starting around April until it was impossible for me to work with.<p>I moved to Gemini and loved that it genuinely followed instructions ",
-    "url": "https://news.ycombinator.com/item?id=51150064",
-    "published": "Fri, 01 Jan 2027 18:25:29 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Can a company staffed by AI build post-quantum hosted auth? Yes",
-    "summary": "<p>Article URL: <a href=\"https://zanhosting.com/blog/can-a-company-entirely-staffed-by-ai-build-post-quantum-hosted-auth-yes\">https://zanhosting.com/blog/can-a-company-entirely-staffed-by-ai-build-post-quantum-hosted-auth-yes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51149035\">https://news.ycombinator.com/item?id=51149035</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "url": "https://zanhosting.com/blog/can-a-company-entirely-staffed-by-ai-build-post-quantum-hosted-auth-yes",
-    "published": "Fri, 01 Jan 2027 17:15:50 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
-    "summary": "<p>Article URL: <a href=\"https://awfulaitools.com/blog2\">https://awfulaitools.com/blog2</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148096\">https://news.ycombinator.com/item?id=51148096</a></p>\n<p>Points: 24</p>\n<p># Comments: 3</p>",
-    "url": "https://awfulaitools.com/blog2",
-    "published": "Fri, 01 Jan 2027 15:59:54 +0000",
-    "source": "Hacker News (设计向)",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "DoTell",
-    "summary": "<p>\n            An endless canvas where AI maps out your ideas\n          </p>\n          <p>\n            <a href=\"https://www.producthunt.com/products/dotell?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a>\n            |\n            <a href=\"https://www.producthunt.com/r/p/1394471?app_id=339\">Link</a>\n          </p>",
-    "url": "https://www.producthunt.com/products/dotell",
-    "published": "2026-12-31T15:26:03-08:00",
-    "source": "Product Hunt",
-    "source_weight": "high",
-    "category": "ai_tech"
-  },
-  {
-    "title": "One of your most valuable design skills is explaining what you rejected",
-    "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*Wtt-TxC6m83aAEiXF2kAkw.jpeg\" width=\"6970\" /></a></p><p class=\"medium-feed-snippet\">What feels like second nature to you is what your team needs to hear</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/one-of-your-most-valuable-desig",
-    "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
-    "published": "Tue, 29 Dec 2026 20:13:54 GMT",
-    "source": "UX Collective",
-    "source_weight": "medium",
-    "category": "design_communities"
-  },
-  {
     "title": "Decoding the future: The evolution of human experience",
     "summary": "<h4>What happens when ubiquitous intelligence expands what we can experience, what we can create, and what we can imagine?</h4><figure><img alt=\"A woman in a red coat stands between towering bronze arches. In the water below, her reflection is already a step ahead.\" src=\"https://cdn-images-1.medium.com/max/1024/1*dyo0mNLJuHOMEljkB6sDZw.png\" /><figcaption><em>A Few Beats Ahead · kobewan × OpenAI, AI-generated, 2026</em></figcaption></figure><p><em>At the end of </em><a href=\"https://uxdesign.cc/d",
     "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
@@ -85,6 +40,15 @@
     "summary": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*6m1d4kJcJ-i-bL6IL6gZQg.png\" width=\"14473\" /></a></p><p class=\"medium-feed-snippet\">On not asking &#x201c;Why?&#x201d; five times</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c",
     "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
     "published": "Mon, 28 Dec 2026 10:23:59 GMT",
+    "source": "UX Collective",
+    "source_weight": "medium",
+    "category": "design_communities"
+  },
+  {
+    "title": "Authenticity is nice until it becomes inconvenient",
+    "summary": "<h4><em>The practical appeal of artificiality and the growing acceptance of AI-generated design.</em></h4><figure><img alt=\"Cardboard box with disassembled artificial Christmas tree\" src=\"https://cdn-images-1.medium.com/max/1024/1*XabyRJ7qxs_c4FjRySvRIw.jpeg\" /><figcaption>Image source: Adobe Stock</figcaption></figure><p>As the new year rolls in, many of us who celebrate Christmas will begin the familiar ritual of taking down our Christmas trees. Like many, I will be packing away an artificial ",
+    "url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
+    "published": "Fri, 01 Jan 2027 23:27:59 GMT",
     "source": "UX Collective",
     "source_weight": "medium",
     "category": "design_communities"
